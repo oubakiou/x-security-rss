@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "date": "2026-11-28",
+  "snapshots": [
+    {
+      "name": "2026-11-28-03.json",
+      "sha256": "dfc73fa2084e4c62287018d49d943c1d7017a26102ddd5b37b03b6662b1145bb",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-11-28T03:56:33Z",
+        "window": {
+          "from": "2026-11-26T21:54:54.068Z",
+          "to": "2026-11-28T03:54:54.068Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "9 件を取得しました",
+          "checked_at": "2026-11-28T03:56:33Z",
+          "dropped_unverified": 0
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 9550,
+            "input_tokens_details": {
+              "cached_tokens": 2048
+            },
+            "output_tokens": 2292,
+            "output_tokens_details": {
+              "reasoning_tokens": 1842
+            },
+            "total_tokens": 11842,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 1055171000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 18,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 7598,
+              "output_tokens": 1154
+            }
+          },
+          "general": {
+            "input_tokens": 12979,
+            "input_tokens_details": {
+              "cached_tokens": 256
+            },
+            "output_tokens": 3613,
+            "output_tokens_details": {
+              "reasoning_tokens": 1614
+            },
+            "total_tokens": 16592,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 1249874500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 20,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 10753,
+              "output_tokens": 2367
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2126406492567781433",
+            "url": "https://x.com/i/status/2126406492567781433",
+            "title": "CISAがGeoServerとDrupalの脆弱性をKEVに追加",
+            "author": "CISA Cyber (@CISACyber)",
+            "posted_at": "2026-11-27T20:03:09Z",
+            "summary": "CISAがOSGeo GeoServerのCVE-2026-120705とCVE-2026-129243、Drupal CoreのCVE-2026-136716をKEV Catalogに追加。組織はhttps://go.dhs.gov/Z3Qを訪問し、緩和策を適用して保護せよ。",
+            "quote": "🛡️ We added OSGeo GeoServer vulnerabilities CVE-2026-120705 & CVE-2026-129243, & Drupal Core vulnerability CVE-2026-136716 to our KEV Catalog. Visit https://go.dhs.gov/Z3Q & apply mitigations to prot…",
+            "tags": [
+              "CVE-2026-120705",
+              "CVE-2026-129243",
+              "CVE-2026-136716",
+              "KEV",
+              "GeoServer",
+              "Drupal"
+            ],
+            "collected_at": "2026-11-28T03:55:30Z",
+            "category": "vulnerability",
+            "author_handle": "cisacyber",
+            "quote_match": true
+          },
+          {
+            "id": "2126465420324733147",
+            "url": "https://x.com/i/status/2126465420324733147",
+            "title": "CVE-2026-138003: TRENDnetルーターに脆弱性",
+            "author": "BLACKOUT.NETWORK (@BLKOUTNTW)",
+            "posted_at": "2026-11-27T23:57:18Z",
+            "summary": "CVE-2026-138003 (CVSS critical): TRENDnet TEW-751DR 1.03B01に脆弱性。PoCや悪用情報は未記載だが、リンク付きで一次情報源として報告。",
+            "quote": "CVE-2026-138003 (CVSS critical): A weakness has been identified in TRENDnet TEW-751DR 1.03B01 #CVE #Cybersecurity #Hacking",
+            "tags": [
+              "CVE-2026-138003",
+              "TRENDnet",
+              "vulnerability"
+            ],
+            "collected_at": "2026-11-28T03:56:32Z",
+            "category": "vulnerability",
+            "author_handle": "blkoutntw",
+            "quote_match": true
+          },
+          {
+            "id": "2126465062177235425",
+            "url": "https://x.com/i/status/2126465062177235425",
+            "title": "ミツモアで脆弱性悪用、住所・電話番号漏えい",
+            "author": "アカウントの片づけ｜退会・整理ガイド (@accountkatazuk)",
+            "posted_at": "2026-11-27T23:55:53Z",
+            "summary": "ミツモア公式発表: 11月16日、空き状況表示機能の脆弱性が悪用され、予定登録の住所・電話番号などが漏えいした可能性。201アカウント不正ログインも確認。",
+            "quote": "【公式発表】ミツモアは11月16日、空き状況表示機能の脆弱性が悪用され、予定に登録された住所・電話番号などが漏えいした可能性があると公表しました。",
+            "tags": [
+              "ミツモア",
+              "脆弱性",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-11-28T03:56:32Z",
+            "category": "incident",
+            "author_handle": "accountkatazuk",
+            "quote_match": true
+          },
+          {
+            "id": "2126464839522369911",
+            "url": "https://x.com/i/status/2126464839522369911",
+            "title": "ソフマップ不正アクセス、15万件超対象",
+            "author": "ツイッター速報〜BreakingNews (@tweetsoku1)",
+            "posted_at": "2026-11-27T23:55:00Z",
+            "summary": "ソフマップに不正アクセス、どんな変態スケベ商品を買ったかが漏洩。漏洩未確定だが15万件超が対象。一次報道リンク付き。",
+            "quote": "ソフマップに不正アクセス、どんな変態スケベ商品を買ったかが漏洩\n\n漏洩は未確定ですが15万件超が対象です。",
+            "tags": [
+              "ソフマップ",
+              "不正アクセス",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-11-28T03:56:32Z",
+            "category": "incident",
+            "author_handle": "tweetsoku1",
+            "quote_match": true
+          },
+          {
+            "id": "2126464246582325403",
+            "url": "https://x.com/i/status/2126464246582325403",
+            "title": "日経読者情報540万件漏洩、委託先不正アクセス",
+            "author": "connect24h (@connect24h)",
+            "posted_at": "2026-11-27T23:52:38Z",
+            "summary": "日経読者情報、540万件漏洩 委託先への不正アクセスで。プレイド案件の委託先明記を指摘。",
+            "quote": "自分の時だけ、ちゃんと委託先からと明記するのどうなの。プレイド案件。\n日経読者情報、540万件漏洩　委託先への不正アクセスで - 日本経済新聞",
+            "tags": [
+              "日経",
+              "情報漏えい",
+              "不正アクセス"
+            ],
+            "collected_at": "2026-11-28T03:56:32Z",
+            "category": "incident",
+            "author_handle": "connect24h",
+            "quote_match": true
+          },
+          {
+            "id": "2126463407088194001",
+            "url": "https://x.com/i/status/2126463407088194001",
+            "title": "ZOZOTOWNとWEARに不正アクセス、漏えい確認",
+            "author": "Into the Program｜セキュリティ・AI・Web開発 (@itp_media)",
+            "posted_at": "2026-11-27T23:49:18Z",
+            "summary": "ZOZOTOWNとWEARに不正アクセス｜漏えい確認と個別通知の対象。#情報漏洩 #不正アクセス",
+            "quote": "ZOZOTOWNとWEARに不正アクセス｜漏えい確認と個別通知の対象\n#情報漏洩 #不正アクセス",
+            "tags": [
+              "ZOZOTOWN",
+              "WEAR",
+              "不正アクセス",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-11-28T03:56:32Z",
+            "category": "incident",
+            "author_handle": "itp_media",
+            "quote_match": true
+          },
+          {
+            "id": "2126464006034772399",
+            "url": "https://x.com/i/status/2126464006034772399",
+            "title": "Adobe Dreamweaver 21.8.2セキュリティアップデート",
+            "author": "お～まち@自動組版＆InDesign＆Affinity (@CS5_omachi)",
+            "posted_at": "2026-11-27T23:51:41Z",
+            "summary": "Dreamweaverのバージョン21.8.2アップデート。セキュリティ優先度2。Node.js 24.14.1→26.13.1で11月11日緊急アップデート対応。Adobe公式リンク。",
+            "quote": "Dreamweaverのバージョン21.8.2アップデートが来ています。バグ修正もありますが、最重要点はセキュリティです。Adobeの評価は「優先度2」",
+            "tags": [
+              "Adobe",
+              "Dreamweaver",
+              "patch",
+              "security advisory"
+            ],
+            "collected_at": "2026-11-28T03:56:32Z",
+            "category": "vulnerability",
+            "author_handle": "cs5_omachi",
+            "quote_match": true
+          },
+          {
+            "id": "2126464791308911044",
+            "url": "https://x.com/i/status/2126464791308911044",
+            "title": "SoftwareOK供給チェーン攻撃、公式ダウンロードにマルウェア",
+            "author": "Undercode News (@undercode_news)",
+            "posted_at": "2026-11-27T23:54:48Z",
+            "summary": "SoftwareOK Supply Chain Attack: Official Q-Dir and DesktopOK Downloads Turned Into Malware Delivery Channels。公式サイト経由でマルウェア配信。",
+            "quote": "⚠️ SoftwareOK Supply Chain Attack: Official Q-Dir and DesktopOK Downloads Turned Into #Malware Delivery Channels + Video",
+            "tags": [
+              "SoftwareOK",
+              "supply chain",
+              "malware"
+            ],
+            "collected_at": "2026-11-28T03:56:32Z",
+            "category": "campaign",
+            "author_handle": "undercode_news",
+            "quote_match": true
+          },
+          {
+            "id": "2126463583571578888",
+            "url": "https://x.com/i/status/2126463583571578888",
+            "title": "PolinRiderマルウェア、GitHub7609リポジトリに感染",
+            "author": "OneLike (@OneLikeApp)",
+            "posted_at": "2026-11-27T23:50:00Z",
+            "summary": "PolinRider Malware Found in at Least 7,609 GitHub Repositories。古いコミット書き換え、ビルド時に実行。Ethereumサーバ隠蔽。",
+            "quote": "🛡️ PolinRider Malware Found in at Least 7,609 GitHub Repositories\n\nStolen access was used to rewrite old commits.",
+            "tags": [
+              "PolinRider",
+              "malware",
+              "GitHub"
+            ],
+            "collected_at": "2026-11-28T03:56:32Z",
+            "category": "campaign",
+            "author_handle": "onelikeapp",
+            "quote_match": true
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      }
+    }
+  ]
+}
