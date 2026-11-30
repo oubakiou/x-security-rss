@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "snapshots": [
+    {
+      "name": "2026-11-29-03.json",
+      "sha256": "711357368e5afe782255b428ea8843cdbcb645f12b033fce07a21fcf2e6c1ad4",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-11-29T03:05:12Z",
+        "window": {
+          "from": "2026-11-27T21:03:46.363Z",
+          "to": "2026-11-29T03:03:46.363Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "17 件を取得しました",
+          "checked_at": "2026-11-29T03:05:12Z",
+          "dropped_unverified": 1
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 9569,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 3314,
+            "output_tokens_details": {
+              "reasoning_tokens": 1500
+            },
+            "total_tokens": 12883,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 2,
+            "cost_in_usd_ticks": 939022500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 2,
+              "x_posts_fetched": 15,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 7617,
+              "output_tokens": 2362
+            }
+          },
+          "general": {
+            "input_tokens": 19577,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 3501,
+            "output_tokens_details": {
+              "reasoning_tokens": 1450
+            },
+            "total_tokens": 23078,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2180893500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 37,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 17351,
+              "output_tokens": 2312
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2126623249945837804",
+            "url": "https://x.com/i/status/2126623249945837804",
+            "title": "Erlang/OTPにTLSなりすまし脆弱性、CVE-2026-124286",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-11-28T10:24:28Z",
+            "summary": "Erlang/OTPにTLS 1.2クライアントを対象とした重大脆弱性CVE-2026-124286（CVSS 9.1）が発見。サーバー証明書検証有効でも悪用可能で、通信内容の盗聴・改ざんリスク。OTP 17.0以降影響、修正版は29.0.3など。更新不可時はTLS 1.3制限推奨。",
+            "quote": "Erlang/OTPに、正規のTLSサーバーになりすまし、暗号化通信の内容を盗聴・改ざんできる重大な脆弱性が見つかった。TLS 1.2を利用するクライアントが対象で、サーバーの証明書を検証する設定を有効にしていても悪用される恐れがある。",
+            "tags": [
+              "CVE-2026-124286",
+              "Erlang",
+              "TLS"
+            ],
+            "collected_at": "2026-11-29T03:04:29Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2126734751381823585",
+            "url": "https://x.com/i/status/2126734751381823585",
+            "title": "College BoardでAI悪用データ侵害、学生パスワードリセット",
+            "author": "BleepingComputer (@BleepinComputer)",
+            "posted_at": "2026-11-28T17:47:32Z",
+            "summary": "College BoardがAIツールで脆弱性を発見した脅威アクターによるデータ侵害を確認。個人情報アクセスと学生パスワードリセットが発生。金融支援データ保存ベンダーも侵害され、機密金融情報露出の懸念。",
+            "quote": "🚨 SCOOP: College Board, the organization that develops and administers AP and SAT exams, confirms a data breach after threat actors used AI tools to discover a vulnerability in its professional accou…",
+            "tags": [
+              "data breach",
+              "AI",
+              "College Board"
+            ],
+            "collected_at": "2026-11-29T03:04:29Z",
+            "category": "incident",
+            "author_handle": "bleepincomputer",
+            "quote_match": true
+          },
+          {
+            "id": "2126450160196784572",
+            "url": "https://x.com/i/status/2126450160196784572",
+            "title": "WeaveLotus攻撃キャンペーン、東南アジア政府標的",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-11-27T22:56:40Z",
+            "summary": "WeaveLotusグループが東南アジア政府・軍を標的とした攻撃キャンペーン「RedOps」を確認。GeoServer CVE-2024-36401やosTicket CVE-2021-42235を悪用し、機密データ34万件超を窃取。ベトナム関連疑い。",
+            "quote": "ベトナムとの関連が疑われる攻撃集団「WeaveLotus」が、南シナ海の防衛・軍事協定に関する情報収集を目的に、東南アジアの政府や軍、立法機関を標的にしていた。",
+            "tags": [
+              "WeaveLotus",
+              "campaign",
+              "CVE-2024-36401"
+            ],
+            "collected_at": "2026-11-29T03:04:29Z",
+            "category": "campaign",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2126829444392460503",
+            "url": "https://x.com/i/status/2126829444392460503",
+            "title": "ファンケル肌測定サービスで8万8千人個人情報漏洩",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-11-29T00:03:48Z",
+            "summary": "ファンケルの肌測定サービス「スキンチェックスコープ」で委託先データベース不正アクセスにより8万8,477人の個人情報漏洩を確認。緊急対応中。",
+            "quote": "ファンケルの肌測定サービス「スキンチェックスコープ」で8万8,477人の個人情報漏洩-委託先データベースへの不正アクセスで",
+            "tags": [
+              "data breach",
+              "Fancl"
+            ],
+            "collected_at": "2026-11-29T03:04:29Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2126493338673287364",
+            "url": "https://x.com/i/status/2126493338673287364",
+            "title": "登山届サービスコンパスで不正アクセス、個人情報漏洩",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-11-28T01:48:14Z",
+            "summary": "登山届サービス「コンパス」で不正アクセスにより個人情報漏洩を確認。緊急連絡先の氏名・電話番号も対象で、認証コード通知メールが相次ぐ。",
+            "quote": "登山届サービス「コンパス」、不正アクセスで個人情報漏洩を確認　緊急連絡先の氏名・電話番号も対象、認証コード通知メールが相次ぐ",
+            "tags": [
+              "data breach",
+              "Compass"
+            ],
+            "collected_at": "2026-11-29T03:04:29Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2126452487142183295",
+            "url": "https://x.com/i/status/2126452487142183295",
+            "title": "ロリポップ！情報漏えい、11/27公表",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-11-27T23:05:55Z",
+            "summary": "ロリポップ！の情報漏えい（11/27公表）。公式発表に基づく利用者対応と開発者点検の詳細が解説されている。",
+            "quote": "ロリポップ！の情報漏えい（11/27公表）：公式発表で分かっていること、利用者の対応、開発者の点検｜勝文のAI現場",
+            "tags": [
+              "data breach",
+              "Lolipop"
+            ],
+            "collected_at": "2026-11-29T03:04:29Z",
+            "category": "incident",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2126654844995874888",
+            "url": "https://x.com/i/status/2126654844995874888",
+            "title": "Coloradoで10万人規模データ侵害の可能性",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-11-28T12:30:01Z",
+            "summary": "Coloradoで10万人規模のデータ侵害が発生した可能性。詳細はSecurityWeek記事で確認可能。",
+            "quote": "100,000 Potentially Impacted by Colorado Data Breach https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
+            "tags": [
+              "data breach",
+              "Colorado"
+            ],
+            "collected_at": "2026-11-29T03:04:29Z",
+            "category": "incident",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2126454839630844160",
+            "url": "https://x.com/i/status/2126454839630844160",
+            "title": "AWS Security Agent、37件中33件の脆弱性悪用に成功",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-11-27T23:15:16Z",
+            "summary": "AWSが自律型AIペネトレーションテストツール「AWS Security Agent」を発表。2025-2026年公開CVE37件中33件（89.2%）の悪用に成功。RCEやXSSなど全件成功事例あり。",
+            "quote": "AWSは、自律型ペネトレーションテスト用AI「AWS Security Agent」が、実際に公表された37件の脆弱性のうち33件（89.2％）の悪用に成功したと発表した。",
+            "tags": [
+              "AWS",
+              "AI",
+              "vulnerability"
+            ],
+            "collected_at": "2026-11-29T03:04:29Z",
+            "category": "campaign",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2126874399760425185",
+            "url": "https://x.com/i/status/2126874399760425185",
+            "title": "Tenda AC10UにCVSS 10.0のRCE脆弱性",
+            "author": "cve.now (@cvedotnow)",
+            "posted_at": "2026-11-29T03:02:26Z",
+            "summary": "Tenda AC10Uに2件のCVE。CVE-2026-138090はATE Serviceのremote command executionでCVSS 10.0。ベンダーアドバイザリ参照を推奨。",
+            "quote": "🔴 CRITICAL · Tenda AC10U: 2 new CVEs\n\nWorst (10.0): remote command execution in ATE Service (CVE-2026-138090)",
+            "tags": [
+              "CVE-2026-138090",
+              "Tenda",
+              "RCE"
+            ],
+            "collected_at": "2026-11-29T03:05:09Z",
+            "category": "vulnerability",
+            "author_handle": "cvedotnow",
+            "quote_match": true
+          },
+          {
+            "id": "2126873348097626569",
+            "url": "https://x.com/i/status/2126873348097626569",
+            "title": "Tenda AC10Uにout-of-bounds write脆弱性",
+            "author": "cve.new (@cvedotnew)",
+            "posted_at": "2026-11-29T02:58:16Z",
+            "summary": "Tenda AC10U v1.18.6のATE Service readUsb関数にout-of-bounds write。リモートからメモリ破壊可能、CVSS 8.7。",
+            "quote": "CVE-2026-138099 · HIGH · CVSS 8.7\n\nTenda AC10U version 1.18.6 has an out-of-bounds write vulnerability in the ATE Service's readUsb function",
+            "tags": [
+              "CVE-2026-138099",
+              "Tenda"
+            ],
+            "collected_at": "2026-11-29T03:05:09Z",
+            "category": "vulnerability",
+            "author_handle": "cvedotnew",
+            "quote_match": true
+          },
+          {
+            "id": "2126874063620784519",
+            "url": "https://x.com/i/status/2126874063620784519",
+            "title": "Adobe Experience Managerに重大Hotfix",
+            "author": "Into the Program｜セキュリティ・AI・Web開発 (@itp_media)",
+            "posted_at": "2026-11-29T03:01:06Z",
+            "summary": "Adobe Experience Managerに重大な修正。系列別のHotfixと稼働版を確認を推奨。",
+            "quote": "Adobe Experience Managerに重大な修正｜系列別のHotfixと稼働版を確認",
+            "tags": [
+              "Adobe",
+              "Hotfix"
+            ],
+            "collected_at": "2026-11-29T03:05:09Z",
+            "category": "vulnerability",
+            "author_handle": "itp_media",
+            "quote_match": true
+          },
+          {
+            "id": "2126873539135361073",
+            "url": "https://x.com/i/status/2126873539135361073",
+            "title": "ライドオンエクスプレス不正アクセスで210万件漏えい",
+            "author": "B-SON (@IBIPOLICE)",
+            "posted_at": "2026-11-29T02:59:01Z",
+            "summary": "ライドオンエクスプレス、不正アクセスによる個人情報漏えいの可能性。第4報で対象を最大約210万件に縮小。",
+            "quote": "📢 ライドオンエクスプレス、不正アクセスによる個人情報漏えいの可能性に関する第4報を公表。対象件数を最大約650万件から約210万件に縮小",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい",
+              "ライドオンエクスプレス"
+            ],
+            "collected_at": "2026-11-29T03:05:09Z",
+            "category": "incident",
+            "author_handle": "ibipolice",
+            "quote_match": true
+          },
+          {
+            "id": "2126872693517770891",
+            "url": "https://x.com/i/status/2126872693517770891",
+            "title": "JINS外部委託先不正アクセスで個人情報漏えい",
+            "author": "Today's Something (@karenevil)",
+            "posted_at": "2026-11-29T02:55:40Z",
+            "summary": "JINS、外部委託先への不正アクセスによるお客さまの個人情報漏えいに関するお詫びとお知らせ。",
+            "quote": "外部委託先への不正アクセスによるお客さまの個人情報漏えいに関するお詫びとお知らせ【2026年11月25日更新】",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい",
+              "JINS"
+            ],
+            "collected_at": "2026-11-29T03:05:09Z",
+            "category": "incident",
+            "author_handle": "karenevil",
+            "quote_match": true
+          },
+          {
+            "id": "2126871627338277230",
+            "url": "https://x.com/i/status/2126871627338277230",
+            "title": "フェリシモメールアドレス166万件漏えい",
+            "author": "ハチ＠つよパス (@AntonetteT14165)",
+            "posted_at": "2026-11-29T02:51:25Z",
+            "summary": "フェリシモが情報漏洩を発表。メールアドレス最大約166万件、住所や電話番号も漏えい。",
+            "quote": "フェリシモが情報漏洩を発表！メールアドレス最大約166万件！住所や電話番号まで漏えい",
+            "tags": [
+              "情報漏えい",
+              "フェリシモ"
+            ],
+            "collected_at": "2026-11-29T03:05:09Z",
+            "category": "incident",
+            "author_handle": "antonettet14165",
+            "quote_match": true
+          },
+          {
+            "id": "2126871383582093787",
+            "url": "https://x.com/i/status/2126871383582093787",
+            "title": "みんかぶ口座連携先19万件漏えい",
+            "author": "COOL07💙💛 (@cool077)",
+            "posted_at": "2026-11-29T02:50:27Z",
+            "summary": "みんかぶで口座連携先と金額1万9000件、メール15万3000件漏えいの可能性。",
+            "quote": "資産情報も？「みんかぶ」で口座連携先と金額1万9000件漏えいか、メール15万3000件も",
+            "tags": [
+              "情報漏えい",
+              "みんかぶ"
+            ],
+            "collected_at": "2026-11-29T03:05:09Z",
+            "category": "incident",
+            "author_handle": "cool077",
+            "quote_match": true
+          },
+          {
+            "id": "2126868183663726842",
+            "url": "https://x.com/i/status/2126868183663726842",
+            "title": "MCP serverに5件のCVE公開",
+            "author": "ThreatAft (@ThreatAft)",
+            "posted_at": "2026-11-29T02:37:44Z",
+            "summary": "MCP serverに5件CVE。npmパッケージのcredentials露出など。パッチを推奨。",
+            "quote": "5 MCP server CVEs this week:\n\n138026 — credentials in npm packages",
+            "tags": [
+              "CVE",
+              "MCP",
+              "npm"
+            ],
+            "collected_at": "2026-11-29T03:05:09Z",
+            "category": "vulnerability",
+            "author_handle": "threataft",
+            "quote_match": true
+          },
+          {
+            "id": "2126867030045249856",
+            "url": "https://x.com/i/status/2126867030045249856",
+            "title": "Hugging Faceに悪意あるGGUFモデル5件",
+            "author": "Gaurav Manola · Building Azeno (@gauravsmanola)",
+            "posted_at": "2026-11-29T02:33:09Z",
+            "summary": "MalsparkがHFリポジトリをスキャン。悪意あるGGUFモデル5件発見。サプライチェーン攻撃の可能性。",
+            "quote": "Malspark scanned 3.27M public HF repos: 5 malicious GGUF model repos, 2,428 downloads",
+            "tags": [
+              "malware",
+              "supply chain",
+              "Hugging Face"
+            ],
+            "collected_at": "2026-11-29T03:05:09Z",
+            "category": "campaign",
+            "author_handle": "gauravsmanola",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2126870269675335860",
+            "posted_at": "2026-11-29T02:46:02Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
