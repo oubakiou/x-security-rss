@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "snapshots": [
+    {
+      "name": "2026-11-30-03.json",
+      "sha256": "312221b4ec22ebf3cdab70c6c9fdc96109c65a9d662c1c2009e82cf0f9079b9c",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-11-30T03:28:44Z",
+        "window": {
+          "from": "2026-11-28T21:27:54.618Z",
+          "to": "2026-11-30T03:27:54.618Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "6 件を取得しました",
+          "checked_at": "2026-11-30T03:28:44Z",
+          "dropped_unverified": 2
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 5528,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 1686,
+            "output_tokens_details": {
+              "reasoning_tokens": 1559
+            },
+            "total_tokens": 7214,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 5,
+            "cost_in_usd_ticks": 109906000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 5,
+              "x_posts_fetched": 0,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 3576,
+              "output_tokens": 99
+            }
+          },
+          "general": {
+            "input_tokens": 20956,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 3236,
+            "output_tokens_details": {
+              "reasoning_tokens": 1362
+            },
+            "total_tokens": 24192,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2229410000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 38,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 18730,
+              "output_tokens": 2253
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2127188725742567744",
+            "url": "https://x.com/i/status/2127188725742567744",
+            "title": "NFSv4.1/4.2 overflow脆弱性 CVE-2026-99362",
+            "author": "Muh Awal (@zolatona)",
+            "posted_at": "2026-11-29T23:51:28Z",
+            "summary": "NFSv4.1/4.2のsession slot overflow (80 byte limit)、read-only port 2049 audit、mitigation via nfs.conf。CVE-2026-99362、kernelパッチ済みバージョン一覧。",
+            "quote": "Membongkar overflow sl_data[] pada session slot NFSv4.1/4.2 (batas 80 byte), lalu memberi alur audit read-only port 2049/versi NFS, daftar versi kernel yang sudah ditambal, dan mitigasi sementara via…",
+            "tags": [
+              "CVE-2026-99362",
+              "NFS",
+              "vulnerability"
+            ],
+            "collected_at": "2026-11-30T03:28:44Z",
+            "category": "vulnerability",
+            "author_handle": "zolatona",
+            "quote_match": true
+          },
+          {
+            "id": "2127186369047077007",
+            "url": "https://x.com/i/status/2127186369047077007",
+            "title": "ASUS GPU Tweak III Critical RCE脆弱性",
+            "author": "しーにゃ♪@公式 (@Syynya)",
+            "posted_at": "2026-11-29T23:42:06Z",
+            "summary": "ASUS GPU Tweak IIIに深刻度緊急(Critical)の脆弱性。リモートコード実行の恐れ。アップデートを。",
+            "quote": "ASUS GPU Tweak IIIに深刻度緊急(Critical)の脆弱性。リモートコード実行の恐れ。アップデートを | ニッチなPCゲーマーの環境構築Z",
+            "tags": [
+              "ASUS",
+              "GPU Tweak",
+              "RCE",
+              "vulnerability"
+            ],
+            "collected_at": "2026-11-30T03:28:44Z",
+            "category": "vulnerability",
+            "author_handle": "syynya",
+            "quote_match": true
+          },
+          {
+            "id": "2127184961769996477",
+            "url": "https://x.com/i/status/2127184961769996477",
+            "title": "CISA Known Exploited Vulnerabilities Catalog更新",
+            "author": "しーにゃ♪@公式 (@Syynya)",
+            "posted_at": "2026-11-29T23:36:30Z",
+            "summary": "11/27付で3件。Drupal例外処理不適切チェック、GeoServer不適切認可とXMLインジェクション。該当製品はパッチ適用を。",
+            "quote": "Known Exploited Vulnerabilities Catalog https://www.cisa.gov/known-exploited-vulnerabilities-catalog 11/27付で3件 Drupal に存在する例外処理に対する不適切なチェックによる脆弱性と、GeoServer に存在する不適切な認可と XML インジェクションが可能な脆弱性の計3件です。",
+            "tags": [
+              "CISA",
+              "Drupal",
+              "GeoServer",
+              "vulnerability"
+            ],
+            "collected_at": "2026-11-30T03:28:44Z",
+            "category": "vulnerability",
+            "author_handle": "syynya",
+            "quote_match": true
+          },
+          {
+            "id": "2127183645949690119",
+            "url": "https://x.com/i/status/2127183645949690119",
+            "title": "SolarWinds Serv-Uに9件クリティカル脆弱性",
+            "author": "nxf (@nxf_owl)",
+            "posted_at": "2026-11-29T23:31:17Z",
+            "summary": "「SolarWinds Serv-U」に脆弱性 - 9件が「クリティカル」。Security NEXT報道。",
+            "quote": "【セキュリティ ニュース】「SolarWinds Serv-U」に脆弱性 - 9件が「クリティカル」（1ページ目 / 全2ページ）：Security NEXT",
+            "tags": [
+              "SolarWinds",
+              "Serv-U",
+              "vulnerability"
+            ],
+            "collected_at": "2026-11-30T03:28:44Z",
+            "category": "vulnerability",
+            "author_handle": "nxf_owl",
+            "quote_match": true
+          },
+          {
+            "id": "2127183574843674656",
+            "url": "https://x.com/i/status/2127183574843674656",
+            "title": "VMware製品に23件脆弱性",
+            "author": "nxf (@nxf_owl)",
+            "posted_at": "2026-11-29T23:31:00Z",
+            "summary": "「ESX」「vCenter」などVMware製品に23件の脆弱性。Security NEXT報道。",
+            "quote": "【セキュリティ ニュース】「ESX」「vCenter」などVMware製品に23件の脆弱性（1ページ目 / 全2ページ）：Security NEXT",
+            "tags": [
+              "VMware",
+              "ESX",
+              "vCenter",
+              "vulnerability"
+            ],
+            "collected_at": "2026-11-30T03:28:44Z",
+            "category": "vulnerability",
+            "author_handle": "nxf_owl",
+            "quote_match": true
+          },
+          {
+            "id": "2127190787054014612",
+            "url": "https://x.com/i/status/2127190787054014612",
+            "title": "NHK文化センター121万人個人情報漏えい",
+            "author": "お勧めの金儲け情報 (@Meredit69157121)",
+            "posted_at": "2026-11-29T23:59:39Z",
+            "summary": "NHK文化センターで121万人分の個人情報漏えい　保管全件が流出。第三者不正アクセス。",
+            "quote": "NHK文化センターで121万人分の個人情報漏えい　保管全件が流出、受講者の警戒点は(ビジネス＋IT)",
+            "tags": [
+              "NHK文化センター",
+              "情報漏えい",
+              "incident"
+            ],
+            "collected_at": "2026-11-30T03:28:44Z",
+            "category": "incident",
+            "author_handle": "meredit69157121",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2127190085271757092",
+            "posted_at": "2026-11-29T23:56:52Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2127189870728855557",
+            "posted_at": "2026-11-29T23:56:01Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
