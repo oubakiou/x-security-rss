@@ -1,0 +1,292 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "snapshots": [
+    {
+      "name": "2026-12-01-10.json",
+      "sha256": "8d28c8dcd1021fb7513728ea7544ebfe0d19ed97710dd758b78bcc7314eabb32",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-01T10:27:26Z",
+        "window": {
+          "from": "2026-11-30T04:26:15.007Z",
+          "to": "2026-12-01T10:26:15.007Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "11 件を取得しました",
+          "checked_at": "2026-12-01T10:27:26Z",
+          "dropped_unverified": 2
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 7687,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 2803,
+            "output_tokens_details": {
+              "reasoning_tokens": 1459
+            },
+            "total_tokens": 10490,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 1,
+            "cost_in_usd_ticks": 664818500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 1,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 5735,
+              "output_tokens": 1789
+            }
+          },
+          "general": {
+            "input_tokens": 15796,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 3127,
+            "output_tokens_details": {
+              "reasoning_tokens": 1348
+            },
+            "total_tokens": 18923,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2212185000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 39,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 13570,
+              "output_tokens": 2144
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2127672234202599662",
+            "url": "https://x.com/i/status/2127672234202599662",
+            "title": "Linuxカーネル脆弱性CVE-2026-98232、USBデバイスでroot権限取得可能",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-01T07:52:45Z",
+            "summary": "未パッチのLinuxマシンに悪意あるUSBデバイスを挿すだけでrootアクセスが可能。画面ロック中でもログイン不要、クリック不要、マウント不要のCVE-2026-98232脆弱性。詳細はリンク参照。",
+            "quote": "🚨 A malicious USB device can gain root access to an unpatched #Linux machine — even with the screen locked.",
+            "tags": [
+              "CVE-2026-98232",
+              "Linux",
+              "kernel"
+            ],
+            "collected_at": "2026-12-01T10:26:47Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2127633716692521296",
+            "url": "https://x.com/i/status/2127633716692521296",
+            "title": "Movable TypeにOSコマンドインジェクション脆弱性CVE-2026-125615、悪用確認済み",
+            "author": "JPCERTコーディネーションセンター (@jpcert)",
+            "posted_at": "2026-12-01T05:19:42Z",
+            "summary": "Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）。遠隔の第三者が認証なしで任意のOSコマンドを実行可能。すでに悪用観測済み、速やかな対策と侵害調査を推奨。",
+            "quote": "Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起を公開。遠隔の第三者が認証なしで任意のOSコマンドを実行する可能性があります。すでに悪用が観測されており、速やかな対策実施および侵害調査を推奨します。",
+            "tags": [
+              "CVE-2026-125615",
+              "Movable Type"
+            ],
+            "collected_at": "2026-12-01T10:26:47Z",
+            "category": "vulnerability",
+            "author_handle": "jpcert",
+            "quote_match": true
+          },
+          {
+            "id": "2127689473349857724",
+            "url": "https://x.com/i/status/2127689473349857724",
+            "title": "小林製薬、通販利用者6万件の情報漏洩　KARTEへのサイバー攻撃で",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-01T09:01:15Z",
+            "summary": "小林製薬の通販利用者6万件の個人情報が漏洩。プレイド「KARTE」へのサイバー攻撃により、契約終了後も顧客データが残存していた。",
+            "quote": "小林製薬、通販利用者6万件の情報漏洩　プレイド「KARTE」へのサイバー攻撃で、契約終了後も顧客データが残存",
+            "tags": [
+              "data breach",
+              "KARTE"
+            ],
+            "collected_at": "2026-12-01T10:26:47Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2127666868978856228",
+            "url": "https://x.com/i/status/2127666868978856228",
+            "title": "ReFa・SIXPAD、佐川急便サイバー攻撃で個人情報漏洩の恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-01T07:31:26Z",
+            "summary": "「ReFa」「SIXPAD」のMTGで、佐川急便へのサイバー攻撃により個人情報漏洩の恐れ。11月に異なる4件の情報漏洩関連事案を公表。",
+            "quote": "「ReFa（リファ）」「SIXPAD（シックスパッド）」」のMTG、佐川急便へのサイバー攻撃で個人情報漏洩の恐れ―11月に異なる4件の情報漏洩関連事案を公表",
+            "tags": [
+              "data breach",
+              "ransomware"
+            ],
+            "collected_at": "2026-12-01T10:26:47Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2127663030641234248",
+            "url": "https://x.com/i/status/2127663030641234248",
+            "title": "四国中央テレビ、コスモスネットワークでIIJサイバー攻撃によるメール情報漏洩恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-01T07:16:11Z",
+            "summary": "四国中央テレビ「コスモスネットワーク」、IIJへのサイバー攻撃でメールアドレス・パスワード漏洩の恐れ。利用者に変更を要請。",
+            "quote": "四国中央テレビ「コスモスネットワーク」、IIJへのサイバー攻撃でメールアドレス・パスワード漏洩の恐れ　利用者に変更を要請",
+            "tags": [
+              "data breach",
+              "IIJ"
+            ],
+            "collected_at": "2026-12-01T10:26:47Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2127651715717718450",
+            "url": "https://x.com/i/status/2127651715717718450",
+            "title": "RUNNETにサイバー攻撃、最大1万4,097人の個人情報漏洩恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-01T06:31:13Z",
+            "summary": "国内大手ランニング大会申込サイト「RUNNET」にサイバー攻撃、最大1万4,097人の個人情報漏洩の恐れ。大会エントリーを一部再開。",
+            "quote": "国内大手ランニング大会申込サイト「RUNNET（ランネット）」にサイバー攻撃、最大1万4,097人の個人情報漏洩の恐れ　大会エントリーを一部再開",
+            "tags": [
+              "data breach",
+              "RUNNET"
+            ],
+            "collected_at": "2026-12-01T10:26:47Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2127552600354574622",
+            "url": "https://x.com/i/status/2127552600354574622",
+            "title": "CVE-2026-97631: サーバファームウェアに18年潜む脆弱性",
+            "author": "0x870x4k3r (@pepetheshneine)",
+            "posted_at": "2026-11-30T23:57:22Z",
+            "summary": "AIがサーバファームウェアの18年未発見の脆弱性CVE-2026-97631 (CVSS 9.5)を発見。PXEブート中にコード実行可能でLinux起動前に影響。パッチ未確認。",
+            "quote": "An AI uncovered an 18-year-old vulnerability hiding in server firmware. CVE-2026-97631 (CVSS 9.5) can enable code execution during PXE boot, before Linux even starts.",
+            "tags": [
+              "CVE-2026-97631",
+              "firmware",
+              "zero-day"
+            ],
+            "collected_at": "2026-12-01T10:27:24Z",
+            "category": "vulnerability",
+            "author_handle": "pepetheshneine",
+            "quote_match": true
+          },
+          {
+            "id": "2127551349206216789",
+            "url": "https://x.com/i/status/2127551349206216789",
+            "title": "CVE-2026-140281: GPT-SoVITSに未認証コード実行脆弱性",
+            "author": "cve.now (@cvedotnow)",
+            "posted_at": "2026-11-30T23:52:24Z",
+            "summary": "GPT-SoVITS api.py /set_modelで未認証リモートコード実行(CVE-2026-140281, CVSS 9.2)。pickleファイルでサーバプロセス権限取得。パッチ未公開、<=20250606v2pro影響。",
+            "quote": "🔴 CRITICAL 9.2 · GPT-SoVITS: unauthenticated code execution in api․py /set_model (CVE-2026-140281) An unauthenticated remote attacker can load a crafted pickle file and run code as the server's proce…",
+            "tags": [
+              "CVE-2026-140281",
+              "GPT-SoVITS",
+              "code-execution"
+            ],
+            "collected_at": "2026-12-01T10:27:24Z",
+            "category": "vulnerability",
+            "author_handle": "cvedotnow",
+            "quote_match": true
+          },
+          {
+            "id": "2127550460768727102",
+            "url": "https://x.com/i/status/2127550460768727102",
+            "title": "CVE-2026-135933: WebinarIgnitionに権限昇格脆弱性",
+            "author": "Cybersecurity News DE (@cybsecuritynews)",
+            "posted_at": "2026-11-30T23:48:52Z",
+            "summary": "WebinarIgnition 4.28.1以前にクリティカル権限昇格脆弱性CVE-2026-135933。パッチ適用推奨。",
+            "quote": "#schwachstellen CVE-2026-135933: Kritische Rechteausweitung in WebinarIgnition bis 4.28.1",
+            "tags": [
+              "CVE-2026-135933",
+              "WebinarIgnition"
+            ],
+            "collected_at": "2026-12-01T10:27:24Z",
+            "category": "vulnerability",
+            "author_handle": "cybsecuritynews",
+            "quote_match": true
+          },
+          {
+            "id": "2127552632663515621",
+            "url": "https://x.com/i/status/2127552632663515621",
+            "title": "食べチョクに不正アクセス、個人情報漏えい",
+            "author": "ゆう (@momosakura1213)",
+            "posted_at": "2026-11-30T23:57:30Z",
+            "summary": "食べチョク不正アクセスで退会者含む個人情報漏えい。生産者の口座情報なども対象。サイト閉鎖継続中。",
+            "quote": "「食べチョク」不正アクセス　退会者含む個人情報漏えい　生産者の口座情報なども(ITmedia NEWS)",
+            "tags": [
+              "data-breach",
+              "不正アクセス"
+            ],
+            "collected_at": "2026-12-01T10:27:24Z",
+            "category": "incident",
+            "author_handle": "momosakura1213",
+            "quote_match": true
+          },
+          {
+            "id": "2127550506138759362",
+            "url": "https://x.com/i/status/2127550506138759362",
+            "title": "Ampex Data SystemsがINC RANSOMランサムウェア被害",
+            "author": "FalconFeeds.io (@FalconFeedsio)",
+            "posted_at": "2026-11-30T23:49:03Z",
+            "summary": "米国防・宇宙製造Ampex Data SystemsがINC RANSOM被害。90GBデータ流出、29-30日以内に公開予定。過去PLAYランサム被害あり。",
+            "quote": "📢 Ransomware Alert: 🇺🇸 Ampex Data Systems (https://www.ampex.com/ a US-based defense and space manufacturing company, has reportedly fallen victim to INC RANSOM Ransomware.",
+            "tags": [
+              "ransomware",
+              "INC RANSOM"
+            ],
+            "collected_at": "2026-12-01T10:27:24Z",
+            "category": "incident",
+            "author_handle": "falconfeedsio",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2127552452685902089",
+            "posted_at": "2026-11-30T23:56:47Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2127549390650839420",
+            "posted_at": "2026-11-30T23:44:37Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
