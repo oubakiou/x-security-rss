@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "snapshots": [
+    {
+      "name": "2026-12-02-06.json",
+      "sha256": "3d9252a2ef09b975c341f2745b560a8c9551abb35e03b415eceb42afb00d2300",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-02T06:15:37Z",
+        "window": {
+          "from": "2026-12-01T00:15:04.042Z",
+          "to": "2026-12-02T06:15:04.042Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "10 件を取得しました",
+          "checked_at": "2026-12-02T06:15:37Z",
+          "dropped_unverified": 1
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 7688,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 2078,
+            "output_tokens_details": {
+              "reasoning_tokens": 1089
+            },
+            "total_tokens": 9766,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 634610000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 5736,
+              "output_tokens": 1281
+            }
+          },
+          "general": {
+            "input_tokens": 19638,
+            "input_tokens_details": {
+              "cached_tokens": 2176
+            },
+            "output_tokens": 3049,
+            "output_tokens_details": {
+              "reasoning_tokens": 1522
+            },
+            "total_tokens": 22687,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2298852000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 40,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 17412,
+              "output_tokens": 1891
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2127954478917943534",
+            "url": "https://x.com/i/status/2127954478917943534",
+            "title": "Linuxカーネル USB2Shell脆弱性(CVE-2026-98232)",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-02T02:34:17Z",
+            "summary": "LinuxカーネルにUSB機器接続でroot権限取得可能な脆弱性「USB2Shell」(CVE-2026-98232)。SCSIコアのバッファー検証不備が原因。Linux 6.5混入、9月修正済み。物理USB接触環境が対象。パッチ適用、USBストレージ無効化、USBGuard推奨。",
+            "quote": "Linuxカーネルに、細工されたUSB機器を接続するだけでroot権限のコード実行が可能になる脆弱性「USB2Shell」が見つかった。",
+            "tags": [
+              "CVE-2026-98232",
+              "Linux",
+              "USB"
+            ],
+            "collected_at": "2026-12-02T06:15:23Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2127810478252704050",
+            "url": "https://x.com/i/status/2127810478252704050",
+            "title": "Joomla PHP object injection緊急パッチ",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-01T17:02:05Z",
+            "summary": "JoomlaがPHP object injection脆弱性を修正する緊急セキュリティアップデートを公開。Joomla 6.2.2または5.4.12に更新を推奨。",
+            "quote": "🚨 Joomla admins: Patch NOW. Joomla has issued an URGENT security update to fix a PHP object injection vulnerability in its core file-cache mechanism.",
+            "tags": [
+              "Joomla",
+              "PHP"
+            ],
+            "collected_at": "2026-12-02T06:15:23Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2127803043907567657",
+            "url": "https://x.com/i/status/2127803043907567657",
+            "title": "Google Geminiが発見したUEFI脆弱性(CVSS 9.5)",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-01T16:32:32Z",
+            "summary": "GoogleのGeminiとAnthropicのClaudeが18年前のUEFI脆弱性(CVSS 9.5)を発見。Secure Bootバイパス可能。ファームウェアパッチ進行中。",
+            "quote": "‼️ Google’s Gemini and Anthropic’s Claude independently discovered an 18-year-old critical UEFI vulnerability (CVSS 9.5).",
+            "tags": [
+              "UEFI",
+              "CVSS 9.5"
+            ],
+            "collected_at": "2026-12-02T06:15:23Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2127770001687916644",
+            "url": "https://x.com/i/status/2127770001687916644",
+            "title": "JERAサイバー攻撃で情報漏えい",
+            "author": "BleepingComputer (@BleepinComputer)",
+            "posted_at": "2026-12-01T14:21:15Z",
+            "summary": "日本最大の電力会社JERAがハッキング被害。運用に影響なしと確認。",
+            "quote": "Japan's largest power company JERA hacked, operations unaffected",
+            "tags": [
+              "JERA",
+              "breach"
+            ],
+            "collected_at": "2026-12-02T06:15:23Z",
+            "category": "incident",
+            "author_handle": "bleepincomputer",
+            "quote_match": true
+          },
+          {
+            "id": "2127760880502763917",
+            "url": "https://x.com/i/status/2127760880502763917",
+            "title": "Typo3 CMS脆弱性の悪用確認",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-01T13:45:00Z",
+            "summary": "Typo3 CMSの脆弱性が攻撃で悪用されていることが確認された。",
+            "quote": "Typo3 CMS Vulnerability Exploited in Attacks",
+            "tags": [
+              "Typo3",
+              "CMS"
+            ],
+            "collected_at": "2026-12-02T06:15:23Z",
+            "category": "vulnerability",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2128010021619323253",
+            "url": "https://x.com/i/status/2128010021619323253",
+            "title": "CVE-2026-85009: RestroPress WPプラグインに脆弱性",
+            "author": "Hugo | DevOps | Cybersecurity (@HugoValters)",
+            "posted_at": "2026-12-02T06:15:00Z",
+            "summary": "CVE-2026-85009 (CVSS 6.5): RestroPress WP plugin through 3.4.6で所有権チェックをスキップし、未認証攻撃者が注文を列挙・注釈可能。修正未確認、アクセス制限を推奨。",
+            "quote": "CVE-2026-85009 (CVSS 6.5): RestroPress WP plugin through 3.4.6 skips ownership checks in payment recovery, letting unauthenticated attackers enumerate orders and annotate others' orders. No fix confi…",
+            "tags": [
+              "CVE-2026-85009",
+              "WordPress",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-02T06:15:36Z",
+            "category": "vulnerability",
+            "author_handle": "hugovalters",
+            "quote_match": true
+          },
+          {
+            "id": "2128007297477607705",
+            "url": "https://x.com/i/status/2128007297477607705",
+            "title": "CVE-2026-141600: CyberPanelにOSコマンドインジェクション",
+            "author": "CVE (@CVEnew)",
+            "posted_at": "2026-12-02T06:04:10Z",
+            "summary": "CVE-2026-141600: CyberPanel 2.4.2 before 3.0.12のAI Scanner worker file APIにOSコマンドインジェクション。scan file保持者による脆弱性。",
+            "quote": "CVE-2026-141600 CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner worker file API in aiScanner/api.py that allows holders of a scan fi…",
+            "tags": [
+              "CVE-2026-141600",
+              "CyberPanel"
+            ],
+            "collected_at": "2026-12-02T06:15:36Z",
+            "category": "vulnerability",
+            "author_handle": "cvenew",
+            "quote_match": true
+          },
+          {
+            "id": "2128007294533165127",
+            "url": "https://x.com/i/status/2128007294533165127",
+            "title": "CVE-2026-141599: Trigger.devに不適切な認可",
+            "author": "CVE (@CVEnew)",
+            "posted_at": "2026-12-02T06:04:10Z",
+            "summary": "CVE-2026-141599: Trigger.dev 4.5.1 before 4.8.10の/resources/taskruns/:runParam/debug loaderに不適切な認可。平文環境変数開示の脆弱性。",
+            "quote": "CVE-2026-141599 https://Trigger.dev 4.5.1 before 4.8.10 contains an improper authorization vulnerability in the /resources/taskruns/:runParam/debug loader that discloses plaintext environm…",
+            "tags": [
+              "CVE-2026-141599",
+              "Trigger.dev"
+            ],
+            "collected_at": "2026-12-02T06:15:36Z",
+            "category": "vulnerability",
+            "author_handle": "cvenew",
+            "quote_match": true
+          },
+          {
+            "id": "2128008804474425488",
+            "url": "https://x.com/i/status/2128008804474425488",
+            "title": "ビューカード: 不正アクセスで4838件個人情報漏えい",
+            "author": "ITmedia NEWS (@itmedia_news)",
+            "posted_at": "2026-12-02T06:10:10Z",
+            "summary": "ビューカード会員サイト「VIEW’s NET」への不正アクセスで4838件の個人情報漏えい。サービス停止中。公式PDFで氏名・住所等漏えい確認。",
+            "quote": "ビューカード会員の個人情報4838件漏えい　会員サイト「VIEW's NET」に不正アクセス、サービス停止",
+            "tags": [
+              "data breach",
+              "不正アクセス",
+              "ビューカード"
+            ],
+            "collected_at": "2026-12-02T06:15:36Z",
+            "category": "incident",
+            "author_handle": "itmedia_news",
+            "quote_match": true
+          },
+          {
+            "id": "2128007977525522433",
+            "url": "https://x.com/i/status/2128007977525522433",
+            "title": "CBT Solutions: 試験システムに不正アクセス",
+            "author": "Autumn Good (@autumn_good_35)",
+            "posted_at": "2026-12-02T06:06:52Z",
+            "summary": "株式会社シー・ビー・ティ・ソリューションズの試験運営システムに不正アクセス。ログインID/パスワード改ざん、一部マイページ情報閲覧確認。",
+            "quote": "『一部サービスをご利用いただいている受験者様のログインIDおよびパスワードの改ざん、ならびに一部マイページ情報の閲覧が行われたことを確認』",
+            "tags": [
+              "incident",
+              "不正アクセス"
+            ],
+            "collected_at": "2026-12-02T06:15:36Z",
+            "category": "incident",
+            "author_handle": "autumn_good_35",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2128009517967266117",
+            "posted_at": "2026-12-02T06:13:00Z"
+          }
+        ],
+        "errors": []
+      }
+    },
+    {
+      "name": "2026-12-02-17.json",
+      "sha256": "d2da21a30dbf0f86a1beefb1987bd1ace69658aa2508ee082b7a2fa8cd614847",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-02T17:29:07Z",
+        "window": {
+          "from": "2026-12-01T11:28:22.337Z",
+          "to": "2026-12-02T17:28:22.337Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "6 件を取得しました",
+          "checked_at": "2026-12-02T17:29:07Z",
+          "dropped_unverified": 0
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 8122,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 2793,
+            "output_tokens_details": {
+              "reasoning_tokens": 1446
+            },
+            "total_tokens": 10915,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 657910000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 6170,
+              "output_tokens": 1738
+            }
+          },
+          "general": {
+            "input_tokens": 10745,
+            "input_tokens_details": {
+              "cached_tokens": 256
+            },
+            "output_tokens": 1867,
+            "output_tokens_details": {
+              "reasoning_tokens": 1513
+            },
+            "total_tokens": 12612,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 1128299500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 19,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 8519,
+              "output_tokens": 515
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2128150565691760894",
+            "url": "https://x.com/i/status/2128150565691760894",
+            "title": "Google、Androidにゼロクリック脆弱性パッチ",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-02T15:33:28Z",
+            "summary": "GoogleがAndroidのゼロクリック動画デコーダ脆弱性を修正。リモートコード実行が可能でユーザー操作不要。Android 17 QPR2更新で修正。重要な権限昇格脆弱性も修正。",
+            "quote": "‼️ Google patches a zero-click Android video decoder flaw that could let attackers execute malicious code remotely — without any user interaction.",
+            "tags": [
+              "Android",
+              "vulnerability",
+              "patch"
+            ],
+            "collected_at": "2026-12-02T17:28:48Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2128146046463422947",
+            "url": "https://x.com/i/status/2128146046463422947",
+            "title": "Gemini CLIにCVSS 10.0の脆弱性 CVE-2026-85259",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-02T15:15:31Z",
+            "summary": "GoogleのGemini CLIを利用するGitHub Actionsに重大脆弱性。細工されたIssueで遠隔コマンド実行可能。CVE-2026-85259（CVSS 10.0）。Googleが12月1日公表。修正版更新推奨。",
+            "quote": "GoogleのGemini CLIを利用するGitHub Actionsの自動化処理に、細工されたIssueの文章を通じて遠隔からコマンドを実行し、機密ファイルを読み取れる重大な脆弱性が見つかった。",
+            "tags": [
+              "CVE-2026-85259",
+              "Gemini",
+              "GitHub"
+            ],
+            "collected_at": "2026-12-02T17:28:48Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2128138209595216376",
+            "url": "https://x.com/i/status/2128138209595216376",
+            "title": "DjangoにCVE-2026-124827重大脆弱性",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-02T14:44:22Z",
+            "summary": "DjangoにGeoDjango RasterFieldの脆弱性「Django4Shell」。任意ファイル書き換えとRCE可能。CVE-2026-124827（CVSS 9.0）。6.1.4など修正版公開。他7件の脆弱性も修正。",
+            "quote": "Python向けWebフレームワーク「Django」に、サーバー上の任意のファイルを書き換え、遠隔コード実行につながる重大な脆弱性「Django4Shell」が見つかった。",
+            "tags": [
+              "CVE-2026-124827",
+              "Django",
+              "RCE"
+            ],
+            "collected_at": "2026-12-02T17:28:48Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2128133416042566100",
+            "url": "https://x.com/i/status/2128133416042566100",
+            "title": "Chrome 158で229件脆弱性修正",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-02T14:25:19Z",
+            "summary": "Google Chrome 158に229件の脆弱性を修正。Critical 21件。CVE-2026-141751など。Windows・macOS・Linux・Androidで更新を。",
+            "quote": "Google Chrome 158に229件の脆弱性を修正、Criticalは21件　CVE-2026-141751など、Windows・macOS・Linux・Androidで更新を",
+            "tags": [
+              "CVE-2026-141751",
+              "Chrome",
+              "patch"
+            ],
+            "collected_at": "2026-12-02T17:28:48Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2128138541045874958",
+            "url": "https://x.com/i/status/2128138541045874958",
+            "title": "Node.js 12月9日頃にHigh脆弱性修正版公開",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-02T14:45:41Z",
+            "summary": "Node.jsプロジェクトが26系、24系、22系向けセキュリティ脆弱性修正版を12月9日頃公開予告。最高深刻度High。CVE未公表。サポート期間内最新版使用を推奨。",
+            "quote": "Node.jsプロジェクトは12月2日、セキュリティ脆弱性を修正する新バージョンを12月9日（水）またはその直後に公開すると予告した。",
+            "tags": [
+              "Node.js",
+              "vulnerability",
+              "patch"
+            ],
+            "collected_at": "2026-12-02T17:28:48Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2128120317352563071",
+            "url": "https://x.com/i/status/2128120317352563071",
+            "title": "Django4Shell脆弱性 CVE-2026-124827公開",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-02T13:33:16Z",
+            "summary": "Djangoのセキュリティ修正が失敗。GeoDjango入力で任意ファイル書き込みとRCE可能。CVE-2026-124827 CVSS 9.0。修正版公開済み。",
+            "quote": "🚨 BREAKING: Django's security fix has failed twice. A new critical flaw dubbed #Django4Shell (CVE-2026-124827, CVSS 9.0) allows attackers to turn GeoDjango form inputs into arbitrary file writes and …",
+            "tags": [
+              "CVE-2026-124827",
+              "Django",
+              "RCE"
+            ],
+            "collected_at": "2026-12-02T17:28:48Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      }
+    }
+  ]
+}
