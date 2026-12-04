@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "snapshots": [
+    {
+      "name": "2026-12-03-21.json",
+      "sha256": "513a7f9f547aa3188cc1c2bd7fc6eddfea220922a574adea189cb9e6a14f73b0",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-03T21:36:05Z",
+        "window": {
+          "from": "2026-12-02T15:34:39.132Z",
+          "to": "2026-12-03T21:34:39.132Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "12 件を取得しました",
+          "checked_at": "2026-12-03T21:36:05Z",
+          "dropped_unverified": 0
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 6055,
+            "input_tokens_details": {
+              "cached_tokens": 2048
+            },
+            "output_tokens": 2288,
+            "output_tokens_details": {
+              "reasoning_tokens": 1402
+            },
+            "total_tokens": 8343,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 311383500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 4,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 4103,
+              "output_tokens": 1195
+            }
+          },
+          "general": {
+            "input_tokens": 15805,
+            "input_tokens_details": {
+              "cached_tokens": 3328
+            },
+            "output_tokens": 3922,
+            "output_tokens_details": {
+              "reasoning_tokens": 2139
+            },
+            "total_tokens": 19727,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2210668500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 39,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 13579,
+              "output_tokens": 2479
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2128256127666102524",
+            "url": "https://x.com/i/status/2128256127666102524",
+            "title": "Osaic Wealthデータ侵害、330万人の個人情報に影響",
+            "author": "BleepingComputer (@BleepinComputer)",
+            "posted_at": "2026-12-02T22:32:56Z",
+            "summary": "Osaic Wealthのデータ侵害で330万人の個人情報が影響を受けた。セキュリティメディアの投稿に基づき、具体的な被害内容を報告。",
+            "quote": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+            "tags": [
+              "data breach",
+              "incident"
+            ],
+            "collected_at": "2026-12-03T21:35:10Z",
+            "category": "incident",
+            "author_handle": "bleepincomputer",
+            "quote_match": true
+          },
+          {
+            "id": "2128232148742160467",
+            "url": "https://x.com/i/status/2128232148742160467",
+            "title": "新AndroidマルウェアTZRat、画面をサイレントライブ配信",
+            "author": "BleepingComputer (@BleepinComputer)",
+            "posted_at": "2026-12-02T20:57:39Z",
+            "summary": "新しいTZRat Androidマルウェアが被害者の画面をサイレントでライブ配信する。マルウェア分析の投稿に基づく情報。",
+            "quote": "New TZRat Android malware silently livestreams victims’ screens",
+            "tags": [
+              "malware",
+              "Android"
+            ],
+            "collected_at": "2026-12-03T21:35:10Z",
+            "category": "campaign",
+            "author_handle": "bleepincomputer",
+            "quote_match": true
+          },
+          {
+            "id": "2128228475471302726",
+            "url": "https://x.com/i/status/2128228475471302726",
+            "title": "XiSe RAT、ステガノグラフィとサイドローディングで感染",
+            "author": "Unit 42 (@Unit42_Intel)",
+            "posted_at": "2026-12-02T20:43:03Z",
+            "summary": "ディスクイメージに正規EXEをサイドロードし、ステガノグラフィで#RAT #XiSeをドロップ。RMMクライアント感染に至る分析。",
+            "quote": "A disk image contains a legitimate EXE to side-load a malware DLL that uses steganography to drop a #RAT we've nicknamed #XiSe",
+            "tags": [
+              "malware",
+              "RAT",
+              "steganography"
+            ],
+            "collected_at": "2026-12-03T21:35:10Z",
+            "category": "campaign",
+            "author_handle": "unit42_intel",
+            "quote_match": true
+          },
+          {
+            "id": "2128158500580651171",
+            "url": "https://x.com/i/status/2128158500580651171",
+            "title": "npm上の偽Microsoftパッケージにinfostealer隠蔽",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-02T16:05:00Z",
+            "summary": "npm上の偽Microsoftパッケージにinfostealerが隠され、Claude Code起動時に実行。GitHubがマルウェアとフラグ付けし、インストールマシンが完全侵害。",
+            "quote": "Fake Microsoft packages on npm hid an infostealer that researchers say ran every time a developer opened the project in Claude Code.",
+            "tags": [
+              "malware",
+              "infostealer",
+              "npm"
+            ],
+            "collected_at": "2026-12-03T21:35:10Z",
+            "category": "campaign",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2128603498719871487",
+            "url": "https://x.com/i/status/2128603498719871487",
+            "title": "Mitel MiCollab/MiVBにゼロデイ脆弱性、野外で悪用確認",
+            "author": "moton (@moton)",
+            "posted_at": "2026-12-03T21:33:16Z",
+            "summary": "Mitel MiCollabとMiVB SVIにゼロデイ脆弱性が確認され、実際に野外で悪用されている。PoCの存在も指摘され、早急な対策が必要。",
+            "quote": "Mitel MiCollab and MiVB SVI Zero-Day Exploited in the Wild - https://securityonline.info/mitel-micollab-mivb-svi-zero-day-exploited/",
+            "tags": [
+              "zero-day",
+              "Mitel",
+              "actively exploited"
+            ],
+            "collected_at": "2026-12-03T21:36:03Z",
+            "category": "vulnerability",
+            "author_handle": "moton",
+            "quote_match": true
+          },
+          {
+            "id": "2128603327172936125",
+            "url": "https://x.com/i/status/2128603327172936125",
+            "title": "Acronis Backupプラグイン CVE-2026-87887が標的型攻撃で悪用",
+            "author": "moton (@moton)",
+            "posted_at": "2026-12-03T21:32:35Z",
+            "summary": "Acronis BackupプラグインのCVE-2026-87887が限定的な標的型攻撃で悪用中。cPanel/Plesk向け、1.9.3は1.9.3.1031へ更新を推奨。",
+            "quote": "CVE-2026-87887: Acronis Backup Data Leak Actively Exploited - https://securityonline.info/acronis-backup-plugin-cve-2026-87887-exploited/",
+            "tags": [
+              "CVE-2026-87887",
+              "Acronis",
+              "actively exploited"
+            ],
+            "collected_at": "2026-12-03T21:36:03Z",
+            "category": "vulnerability",
+            "author_handle": "moton",
+            "quote_match": true
+          },
+          {
+            "id": "2128603349889208690",
+            "url": "https://x.com/i/status/2128603349889208690",
+            "title": "北國銀行来店予約システム不正アクセス、1万人情報漏えい",
+            "author": "公爵 (@Texas_Special)",
+            "posted_at": "2026-12-03T21:32:40Z",
+            "summary": "石川・北國銀行の来店予約システムで不正アクセスが発生、約10000人の個人情報が漏えいした。",
+            "quote": "石川・北國銀行 来店予約システムの不正アクセス　約10000人の個人情報が漏洩(MRO北陸放送)",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい",
+              "北國銀行"
+            ],
+            "collected_at": "2026-12-03T21:36:03Z",
+            "category": "incident",
+            "author_handle": "texas_special",
+            "quote_match": true
+          },
+          {
+            "id": "2128603177985376470",
+            "url": "https://x.com/i/status/2128603177985376470",
+            "title": "npmパッケージ pmintl.net にマルウェア、GHSA-7hqv-g2rp-59wq",
+            "author": "Jeff Liford (@JeffLiford)",
+            "posted_at": "2026-12-03T21:31:59Z",
+            "summary": "npmエコシステムでpmintl.netパッケージにマルウェア確認。lockfileに含まれる場合はマシンをcompromised扱いし、シークレットローテーションを。",
+            "quote": "GitHub Malware Package Report Ecosystem: npm Package: https://pmintl.net Advisory: GHSA-7hqv-g2rp-59wq",
+            "tags": [
+              "npm",
+              "malware",
+              "GHSA-7hqv-g2rp-59wq"
+            ],
+            "collected_at": "2026-12-03T21:36:03Z",
+            "category": "campaign",
+            "author_handle": "jeffliford",
+            "quote_match": true
+          },
+          {
+            "id": "2128603984005054858",
+            "url": "https://x.com/i/status/2128603984005054858",
+            "title": "NYDFS、ポスト量子暗号への移行に関するサイバーセキュリティアドバイザリ発行",
+            "author": "NYDFS (@NYDFS)",
+            "posted_at": "2026-12-03T21:35:11Z",
+            "summary": "量子コンピューティングとAIの進展により機密データを保護するシステムが脅かされるため、規制対象事業者はポスト量子暗号への移行対策を講じるようアドバイザリ。",
+            "quote": "DFS issued a cybersecurity advisory regarding transitioning to post-quantum cryptography.",
+            "tags": [
+              "post-quantum",
+              "advisory",
+              "NYDFS"
+            ],
+            "collected_at": "2026-12-03T21:36:03Z",
+            "category": "other",
+            "author_handle": "nydfs",
+            "quote_match": true
+          },
+          {
+            "id": "2128601522992976083",
+            "url": "https://x.com/i/status/2128601522992976083",
+            "title": "109シネマズ不正アクセスで上映異常、VIVANTのみ",
+            "author": "🎠ミノポンタ🎠 (@mino_pon_pon)",
+            "posted_at": "2026-12-03T21:25:25Z",
+            "summary": "109シネマズで不正アクセスが発生、週末は「VIVANT」のみ上映となる異常事態。他シネコンにも影響懸念。",
+            "quote": "109シネマズ不正アクセスで、週末は「VIVANT」のみ上映の異常事態か。他のシネコンに心配の声も",
+            "tags": [
+              "不正アクセス",
+              "109シネマズ"
+            ],
+            "collected_at": "2026-12-03T21:36:03Z",
+            "category": "incident",
+            "author_handle": "mino_pon_pon",
+            "quote_match": true
+          },
+          {
+            "id": "2128600972939444224",
+            "url": "https://x.com/i/status/2128600972939444224",
+            "title": "npmに9件のフィッシングページパッケージ、信頼ドメイン経由でリダイレクト",
+            "author": "CyberXYZ (@cyberxyz_io)",
+            "posted_at": "2026-12-03T21:23:14Z",
+            "summary": "9つのnpmパッケージがフィッシングページのみで、npmミラーが信頼ドメインからページを提供し隠し先にリダイレクト。すべてブロック・報告済み。",
+            "quote": "9 npm packages that are only a phishing page. No install script.",
+            "tags": [
+              "npm",
+              "phishing",
+              "supply chain"
+            ],
+            "collected_at": "2026-12-03T21:36:03Z",
+            "category": "campaign",
+            "author_handle": "cyberxyz_io",
+            "quote_match": true
+          },
+          {
+            "id": "2128602021733564586",
+            "url": "https://x.com/i/status/2128602021733564586",
+            "title": "女川町職員、庁内システム不正アクセスで人事情報閲覧",
+            "author": "かいと (@LvinOngw)",
+            "posted_at": "2026-12-03T21:27:24Z",
+            "summary": "宮城・女川町で職員が庁内システムに不正アクセス、人事情報をのぞき見。懲戒処分。",
+            "quote": "人事情報をのぞき見　庁内システムに不正アクセス　宮城・女川町職員を懲戒処分(tbc東北放送)",
+            "tags": [
+              "不正アクセス",
+              "女川町"
+            ],
+            "collected_at": "2026-12-03T21:36:03Z",
+            "category": "incident",
+            "author_handle": "lvinongw",
+            "quote_match": true
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      }
+    }
+  ]
+}
