@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "snapshots": [
+    {
+      "name": "2026-12-05-03.json",
+      "sha256": "74c2e3cf5eb42d04966eb40298fd3b6b7c6b5867170d584267455e1258460423",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-05T03:41:12Z",
+        "window": {
+          "from": "2026-12-03T21:40:06.693Z",
+          "to": "2026-12-05T03:40:06.693Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "12 件を取得しました",
+          "checked_at": "2026-12-05T03:41:12Z",
+          "dropped_unverified": 1
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 7726,
+            "input_tokens_details": {
+              "cached_tokens": 2048
+            },
+            "output_tokens": 3209,
+            "output_tokens_details": {
+              "reasoning_tokens": 1456
+            },
+            "total_tokens": 10935,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 655296000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 5774,
+              "output_tokens": 2117
+            }
+          },
+          "general": {
+            "input_tokens": 11431,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 2680,
+            "output_tokens_details": {
+              "reasoning_tokens": 1311
+            },
+            "total_tokens": 14111,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 1196447500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 20,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 9205,
+              "output_tokens": 1568
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2128943811678134521",
+            "url": "https://x.com/i/status/2128943811678134521",
+            "title": "CISA、Ping IdentityとAzureの脆弱性をKEVに追加",
+            "author": "CISA Cyber (@CISACyber)",
+            "posted_at": "2026-12-04T20:05:33Z",
+            "summary": "CISAがPing Identity PingIDMのCVE-2026-80325およびCVE-2026-80326、Microsoft Azure API ManagementのCVE-2026-139934をKnown Exploited Vulnerabilities Catalogに追加。組織はhttps://go.dhs.gov/Z3Qで確認し、緩和策を適用せよ。",
+            "quote": "🛡️ We added Ping Identity PingIDM vulnerabilities CVE-2026-80325 & CVE-2026-80326, & Microsoft Azure API Management vulnerability CVE-2026-139934 to our Known Exploited Vulnerabilities Catalog.",
+            "tags": [
+              "CVE-2026-80325",
+              "CVE-2026-80326",
+              "CVE-2026-139934",
+              "KEV"
+            ],
+            "collected_at": "2026-12-05T03:40:35Z",
+            "category": "vulnerability",
+            "author_handle": "cisacyber",
+            "quote_match": true
+          },
+          {
+            "id": "2128754627546103890",
+            "url": "https://x.com/i/status/2128754627546103890",
+            "title": "Linuxカーネルに21年間潜む脆弱性CVE-2026-139281",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-04T07:33:48Z",
+            "summary": "LinuxカーネルNetfilter conntrackにCVE-2026-139281 (CVSS 9.1)。IPv6断片化パケットでファイアウォール回避可能。Red HatがRHEL 8向け修正カーネルを公開、再起動必要。",
+            "quote": "Linuxカーネルに約21年間潜在していた脆弱性が見つかった。遠隔の攻撃者がステートフルファイアウォールの通信制限を回避し、本来アクセスできないサービスに接続できる問題で",
+            "tags": [
+              "CVE-2026-139281",
+              "Linux",
+              "Netfilter"
+            ],
+            "collected_at": "2026-12-05T03:40:35Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2128771020437745704",
+            "url": "https://x.com/i/status/2128771020437745704",
+            "title": "Woolworths、1400万オーストラリア人にデータ侵害",
+            "author": "BleepingComputer (@BleepinComputer)",
+            "posted_at": "2026-12-04T08:38:56Z",
+            "summary": "Woolworthsが1400万人のオーストラリア人に影響するデータ侵害を公表。",
+            "quote": "Woolworths discloses data breach affecting 14 million Australians",
+            "tags": [
+              "data breach",
+              "Australia"
+            ],
+            "collected_at": "2026-12-05T03:40:35Z",
+            "category": "incident",
+            "author_handle": "bleepincomputer",
+            "quote_match": true
+          },
+          {
+            "id": "2128766758484066652",
+            "url": "https://x.com/i/status/2128766758484066652",
+            "title": "楽天証券、441万件情報漏洩 SQLインジェクション",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-04T08:22:00Z",
+            "summary": "楽天証券の約441万件の情報漏洩、原因はSQLインジェクション。WAF設定不備と検証環境への本番データ保存が判明。",
+            "quote": "楽天証券の約441万件の情報漏洩、原因はSQLインジェクション　WAFの設定不備と検証環境への本番データ保存、社内規定違反が判明",
+            "tags": [
+              "SQL injection",
+              "data breach"
+            ],
+            "collected_at": "2026-12-05T03:40:35Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2128769216044224654",
+            "url": "https://x.com/i/status/2128769216044224654",
+            "title": "京王電鉄、ランサムウェア被害で業績下方修正",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-04T08:31:46Z",
+            "summary": "京王電鉄、ランサムウェア被害などで通期業績予想を下方修正。営業収益30億円・営業利益20億円減。",
+            "quote": "京王電鉄、ランサムウェア被害などで通期業績予想を下方修正　営業収益30億円・営業利益20億円減、京王プレッソインの宿泊収入に影響",
+            "tags": [
+              "ransomware",
+              "Keio"
+            ],
+            "collected_at": "2026-12-05T03:40:35Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2128762205005045878",
+            "url": "https://x.com/i/status/2128762205005045878",
+            "title": "Acronis Backupプラグインのゼロデイ攻撃で悪用",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-04T08:03:54Z",
+            "summary": "Acronis Backupプラグインの別のゼロデイが攻撃で悪用されている。",
+            "quote": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+            "tags": [
+              "Acronis",
+              "zero-day"
+            ],
+            "collected_at": "2026-12-05T03:40:35Z",
+            "category": "vulnerability",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2128749010534207813",
+            "url": "https://x.com/i/status/2128749010534207813",
+            "title": "UK、病院・学校などにランサムウェア支払い禁止へ",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-04T07:11:29Z",
+            "summary": "UKが病院、学校、重要インフラ事業者へのランサムウェア支払いを禁止。中堅・大企業に72時間報告義務も。",
+            "quote": "⚡ BREAKING - UK to ban hospitals, schools, councils and critical infrastructure operators from paying ransomware gangs.",
+            "tags": [
+              "ransomware",
+              "UK policy"
+            ],
+            "collected_at": "2026-12-05T03:40:35Z",
+            "category": "other",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2129002309686599904",
+            "url": "https://x.com/i/status/2129002309686599904",
+            "title": "LimeSurveyにゼロデイ脆弱性 CVE-2026-102626",
+            "author": "Fluid Attacks (@fluidattacks)",
+            "posted_at": "2026-12-04T23:58:00Z",
+            "summary": "LimeSurveyのゼロデイ脆弱性をAI SASTスキャナーで検知、CVE-2026-102626を割り当て。詳細はhttps://fluidattacks.com/advisories/golden。289件のCVEを発表済み。",
+            "quote": "🚨 New zero-day in LimeSurvey | Detected by our AI SAST scanner and disclosed by Miguel Gómez. As a #CNA, we assigned the ID CVE-2026-102626.",
+            "tags": [
+              "CVE-2026-102626",
+              "zero-day",
+              "LimeSurvey"
+            ],
+            "collected_at": "2026-12-05T03:41:11Z",
+            "category": "vulnerability",
+            "author_handle": "fluidattacks",
+            "quote_match": true
+          },
+          {
+            "id": "2129000605549027711",
+            "url": "https://x.com/i/status/2129000605549027711",
+            "title": "Grav APIプラグインにCVE-2026-145025",
+            "author": "cve.new (@cvedotnew)",
+            "posted_at": "2026-12-04T23:51:13Z",
+            "summary": "Grav API plugin before 1.1.21にCVE-2026-145025 (CRITICAL, CVSS 9.6)。client-supplied admin_base_urlやOriginヘッダーの検証不備でパスワードリセットリンクに生文字列挿入。",
+            "quote": "CVE-2026-145025 · CRITICAL · CVSS 9.6\n\nGrav API plugin before 1.1.21 validates the client-supplied admin_base_url or Origin header with PHP parse_url() but places the raw string in password reset lin…",
+            "tags": [
+              "CVE-2026-145025",
+              "Grav"
+            ],
+            "collected_at": "2026-12-05T03:41:11Z",
+            "category": "vulnerability",
+            "author_handle": "cvedotnew",
+            "quote_match": true
+          },
+          {
+            "id": "2129002686523859038",
+            "url": "https://x.com/i/status/2129002686523859038",
+            "title": "楽天証券情報漏えい第3報",
+            "author": "さえ坊｜投資歴20年×ビジネスアナリスト (@tradeolgogo)",
+            "posted_at": "2026-12-04T23:59:30Z",
+            "summary": "楽天証券から情報漏えいの第3報。メールにURLなし、電話でログイン情報聞かない、取引・出金の一時停止設定可能。公式アプリでパスキー確認を推奨。",
+            "quote": "🔍4日に楽天証券から情報漏えいの第3報が出ました。\n\n大切なポイントはこの3つです。\n・楽天証券からのメールにURLはない\n・楽天証券からの電話でログイン情報を聞かない",
+            "tags": [
+              "情報漏えい",
+              "ransomware"
+            ],
+            "collected_at": "2026-12-05T03:41:11Z",
+            "category": "incident",
+            "author_handle": "tradeolgogo",
+            "quote_match": true
+          },
+          {
+            "id": "2129001732969779214",
+            "url": "https://x.com/i/status/2129001732969779214",
+            "title": "ダイソー26万件情報漏えい",
+            "author": "熊田アルネ【公式】 (@kumada_arune)",
+            "posted_at": "2026-12-04T23:55:42Z",
+            "summary": "ダイソーで26万件あまりの情報漏えい。店舗で直接商品の発注をした客の氏名・メールアドレスなどが漏洩。",
+            "quote": "ダイソーで26万件あまりの情報漏えい　店舗で直接商品の発注をした客の情報が漏洩（広島・RCCニュース）",
+            "tags": [
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-05T03:41:11Z",
+            "category": "incident",
+            "author_handle": "kumada_arune",
+            "quote_match": true
+          },
+          {
+            "id": "2129002007528878252",
+            "url": "https://x.com/i/status/2129002007528878252",
+            "title": "熊本県イベント個人情報漏えいの可能性",
+            "author": "田中　実 (@cKLuUnRQQwYiCHL)",
+            "posted_at": "2026-12-04T23:56:48Z",
+            "summary": "熊本県主催イベントで個人情報48人分の氏名とメールアドレスが漏えいの可能性。",
+            "quote": "熊本県主催イベントで個人情報48人分の氏名とメールアドレスが漏えいの可能性　｜熊本日日新聞",
+            "tags": [
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-05T03:41:11Z",
+            "category": "incident",
+            "author_handle": "ckluunrqqwyichl",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2128755559528644671",
+            "posted_at": "2026-12-04T07:37:30Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
