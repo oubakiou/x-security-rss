@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "snapshots": [
+    {
+      "name": "2026-12-06-03.json",
+      "sha256": "b1edc75823433c7547adf32cf96170c489d223e6d7a23dfcc026f3a4552daca3",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-06T03:18:33Z",
+        "window": {
+          "from": "2026-12-04T21:16:54.264Z",
+          "to": "2026-12-06T03:16:54.264Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "15 件を取得しました",
+          "checked_at": "2026-12-06T03:18:33Z",
+          "dropped_unverified": 0
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 8454,
+            "input_tokens_details": {
+              "cached_tokens": 3072
+            },
+            "output_tokens": 3025,
+            "output_tokens_details": {
+              "reasoning_tokens": 1477
+            },
+            "total_tokens": 11479,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 649044000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 6502,
+              "output_tokens": 1963
+            }
+          },
+          "general": {
+            "input_tokens": 15100,
+            "input_tokens_details": {
+              "cached_tokens": 2304
+            },
+            "output_tokens": 3912,
+            "output_tokens_details": {
+              "reasoning_tokens": 2035
+            },
+            "total_tokens": 19012,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2112358000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 37,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 12874,
+              "output_tokens": 2254
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2129373496551895532",
+            "url": "https://x.com/i/status/2129373496551895532",
+            "title": "ベアーズ個人情報漏洩、鍵管理情報も対象に",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-06T00:32:58Z",
+            "summary": "家事代行サービス大手のベアーズがサイバー攻撃を受け、顧客97,572人、従業員86,314人、計183,886人の個人情報が漏洩。住所・口座情報・鍵管理情報が対象で、利用者は自宅の鍵交換や防犯対策を確認する必要あり。フィッシングや不正訪問に注意。",
+            "quote": "家事代行サービス大手のベアーズがサイバー攻撃を受け、顧客97,572人、従業員86,314人、計183,886人の個人情報が漏洩したと12月4日に発表しました。",
+            "tags": [
+              "data breach",
+              "ransomware",
+              "personal information"
+            ],
+            "collected_at": "2026-12-06T03:17:30Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2129393272137339018",
+            "url": "https://x.com/i/status/2129393272137339018",
+            "title": "109シネマズにサイバー攻撃、170万件漏洩の恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-06T01:51:32Z",
+            "summary": "109シネマズにサイバー攻撃が発生し、新たに約170万件の会員個人情報漏洩の恐れ。パスワードも対象で、12月8・9日は全19劇場を休館。",
+            "quote": "109シネマズにサイバー攻撃、新たに約170万件の会員の個人情報漏洩のおそれ　パスワードも対象、12月8・9日は全19劇場を休館",
+            "tags": [
+              "data breach",
+              "cyber attack"
+            ],
+            "collected_at": "2026-12-06T03:17:30Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2129313290094334107",
+            "url": "https://x.com/i/status/2129313290094334107",
+            "title": "Mixpanel、顧客影響の新セキュリティ侵害を公表",
+            "author": "BleepingComputer (@BleepinComputer)",
+            "posted_at": "2026-12-05T20:33:43Z",
+            "summary": "Mixpanelが顧客に影響する新しいセキュリティ侵害を公表。詳細はリンク先参照。",
+            "quote": "Mixpanel discloses new security breach impacting customers",
+            "tags": [
+              "data breach",
+              "security"
+            ],
+            "collected_at": "2026-12-06T03:17:30Z",
+            "category": "incident",
+            "author_handle": "bleepincomputer",
+            "quote_match": true
+          },
+          {
+            "id": "2129230871664148735",
+            "url": "https://x.com/i/status/2129230871664148735",
+            "title": "GL.iNet、侵害対応でリバースシェル使用を認める",
+            "author": "BleepingComputer (@BleepinComputer)",
+            "posted_at": "2026-12-05T15:06:13Z",
+            "summary": "GL.iNetが侵害対応中にルーターでリバースシェルを使用したことを認めた。詳細はリンク先。",
+            "quote": "GL.iNet admits using reverse shells on routers during breach response",
+            "tags": [
+              "incident",
+              "router",
+              "breach response"
+            ],
+            "collected_at": "2026-12-06T03:17:30Z",
+            "category": "incident",
+            "author_handle": "bleepincomputer",
+            "quote_match": true
+          },
+          {
+            "id": "2129191563506905579",
+            "url": "https://x.com/i/status/2129191563506905579",
+            "title": "Acquiaデータ侵害で顧客認証情報がリスクに",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-05T12:30:01Z",
+            "summary": "Acquiaのデータ侵害により顧客の認証情報がリスクに晒された。",
+            "quote": "Acquia Data Breach Puts Customer Credentials at Risk",
+            "tags": [
+              "data breach",
+              "credentials"
+            ],
+            "collected_at": "2026-12-06T03:17:30Z",
+            "category": "incident",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2129233759119843463",
+            "url": "https://x.com/i/status/2129233759119843463",
+            "title": "Spring Bootの2次SQLインジェクション CVE-2026-0603",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-05T15:17:42Z",
+            "summary": "Spring BootでPreparedStatement使用時でもSQLインジェクションが発生するHibernateの2次SQLインジェクション脆弱性（CVE-2026-0603）。",
+            "quote": "【Spring Boot】PreparedStatementを使っていてもSQLインジェクションは起きる：Hibernateの2次SQLインジェクション（CVE-2026-0603）",
+            "tags": [
+              "CVE-2026-0603",
+              "Spring Boot",
+              "SQL injection"
+            ],
+            "collected_at": "2026-12-06T03:17:30Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2129342561911230483",
+            "url": "https://x.com/i/status/2129342561911230483",
+            "title": "ARTEXフレームワークで自動侵入、FBI警告",
+            "author": "Mandiant (part of Google Cloud) (@Mandiant)",
+            "posted_at": "2026-12-05T22:30:02Z",
+            "summary": "FBIが脅威アクターによるagentic offensive frameworks ARTEXの展開を警告。MandiantとGTIGがインシデント対応で確認。5層の優先対策を提示。",
+            "quote": "Today, the @FBICyberBranch warned that threat actors are deploying agentic offensive frameworks like ARTEX to automate intrusions at machine speed.",
+            "tags": [
+              "ARTEX",
+              "campaign",
+              "FBI"
+            ],
+            "collected_at": "2026-12-06T03:17:30Z",
+            "category": "campaign",
+            "author_handle": "mandiant",
+            "quote_match": true
+          },
+          {
+            "id": "2129323426326454618",
+            "url": "https://x.com/i/status/2129323426326454618",
+            "title": "IRCCでサイバー攻撃発見、11月5日に検知",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-05T21:14:00Z",
+            "summary": "IRCCが11月5日に侵害を発見しシステムを停止。AI支援攻撃とは無関係と発表。",
+            "quote": "The department, IRCC, says it found the breach on 5 November and shut the system down.",
+            "tags": [
+              "data breach",
+              "Canada"
+            ],
+            "collected_at": "2026-12-06T03:17:30Z",
+            "category": "incident",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2129361069718036604",
+            "url": "https://x.com/i/status/2129361069718036604",
+            "title": "Meta Box脆弱性修正 CVSS6.5",
+            "author": "株式会社mgn (@mgn_jpn)",
+            "posted_at": "2026-12-05T23:43:35Z",
+            "summary": "Meta Boxの脆弱性が修正されました（深刻度 中）。50万サイト以上が利用 / CVSS 6.5。5.15.6 に更新してください。https://shindan.m-g-n.me/alerts/cve-2026-135973/",
+            "quote": "🛠 Meta Box の脆弱性が修正されました（深刻度 中）\n\n50万サイト以上が利用 / CVSS 6.5\n5.15.6 に更新してください",
+            "tags": [
+              "CVE-2026-135973",
+              "vulnerability",
+              "WordPress"
+            ],
+            "collected_at": "2026-12-06T03:18:31Z",
+            "category": "vulnerability",
+            "author_handle": "mgn_jpn",
+            "quote_match": true
+          },
+          {
+            "id": "2129359605528768900",
+            "url": "https://x.com/i/status/2129359605528768900",
+            "title": "Xen XSA-543 CVE-2026-142564公開",
+            "author": "Antonio Calderón (@l0rdmalware)",
+            "posted_at": "2026-12-05T23:37:46Z",
+            "summary": "XenがXSA-543 (CVE-2026-142564)を公開。HVM/PVH x86ゲストのgrant解放に欠陥があり、VMからdom0を含む他ゲストへの書き込みアクセスが可能。Qubes OSにも影響。修正版あり。",
+            "quote": "Xen publicó XSA-543 (CVE-2026-142564): fallas al liberar grants en guests HVM/PVH x86 permitirían a una VM comprometida conservar acceso de escritura y comprometer otras, incluido dom0 en Qubes OS. Y…",
+            "tags": [
+              "CVE-2026-142564",
+              "Xen",
+              "Qubes OS"
+            ],
+            "collected_at": "2026-12-06T03:18:31Z",
+            "category": "vulnerability",
+            "author_handle": "l0rdmalware",
+            "quote_match": true
+          },
+          {
+            "id": "2129363338497003718",
+            "url": "https://x.com/i/status/2129363338497003718",
+            "title": "大阪ガス不正アクセスで9サービス停止",
+            "author": "バカラ (@C5h2T1vp2gsH9uf)",
+            "posted_at": "2026-12-05T23:52:36Z",
+            "summary": "大阪ガス（9532）、サイバー攻撃で家庭・業務用9サービスを停止。12月4日発表。3日に第三者による不正アクセスが発生。「マイ大阪ガス」などを停止し、情報漏えいの有無を調査中。都市ガス・電力供給への影響はない。",
+            "quote": "🇯🇵大阪ガス（9532）、サイバー攻撃で家庭・業務用9サービスを停止。\n12月4日発表。3日に第三者による不正アクセスが発生。「マイ大阪ガス」などを停止し、情報漏えいの有無を調査中。",
+            "tags": [
+              "不正アクセス",
+              "大阪ガス",
+              "incident"
+            ],
+            "collected_at": "2026-12-06T03:18:31Z",
+            "category": "incident",
+            "author_handle": "c5h2t1vp2gsh9uf",
+            "quote_match": true
+          },
+          {
+            "id": "2129363038746857799",
+            "url": "https://x.com/i/status/2129363038746857799",
+            "title": "Mixpanel不正アクセス確認",
+            "author": "Into the Program｜セキュリティ・AI・Web開発 (@itp_media)",
+            "posted_at": "2026-12-05T23:51:24Z",
+            "summary": "Mixpanelに不正アクセス。データ抽出と外部連携の認証を確認。#不正アクセス #サイバー攻撃 https://into-the-program.com/mixpanel-security-incident-query-export-authentication/",
+            "quote": "Mixpanelに不正アクセス｜データ抽出と外部連携の認証を確認\n#不正アクセス #サイバー攻撃",
+            "tags": [
+              "不正アクセス",
+              "Mixpanel"
+            ],
+            "collected_at": "2026-12-06T03:18:31Z",
+            "category": "incident",
+            "author_handle": "itp_media",
+            "quote_match": true
+          },
+          {
+            "id": "2129358244556460160",
+            "url": "https://x.com/i/status/2129358244556460160",
+            "title": "メニコンClickMiru不正アクセス813件漏えい",
+            "author": "パト速🚨みんなで守ろう私たちの街 (@pato_soku)",
+            "posted_at": "2026-12-05T23:32:21Z",
+            "summary": "メニコン「ClickMiru」に不正アクセス 813件の個人情報漏えいの可能性。氏名・住所・電話番号などが対象。カード情報やパスワードは含まれていません。メニコンを装った不審なメール・SMS・電話にご注意。",
+            "quote": "🍀メニコン「ClickMiru」に不正アクセス 813件の個人情報漏えいの可能性\n\n氏名・住所・電話番号などが対象です。\nカード情報やパスワードは含まれていません。",
+            "tags": [
+              "不正アクセス",
+              "メニコン",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-06T03:18:31Z",
+            "category": "incident",
+            "author_handle": "pato_soku",
+            "quote_match": true
+          },
+          {
+            "id": "2129362750807629905",
+            "url": "https://x.com/i/status/2129362750807629905",
+            "title": "G.SKILL RGBソフトウェアマルウェア配布",
+            "author": "Technobezz (@technobezz)",
+            "posted_at": "2026-12-05T23:50:16Z",
+            "summary": "G.SKILLのRGBソフトウェアダウンロードがハッキングされ、Windowsバックドアマルウェアを配布。影響を受けた照明ソフトウェアと周辺機器ドライバが削除され、疑わしいインストーラを実行したユーザーは切断と確認を推奨。",
+            "quote": "Compromised G.SKILL software downloads delivered Windows backdoor malware through redirected links. Affected lighting software and peripheral drivers have been pulled, while users who ran suspicious …",
+            "tags": [
+              "malware",
+              "G.SKILL",
+              "supply chain"
+            ],
+            "collected_at": "2026-12-06T03:18:31Z",
+            "category": "campaign",
+            "author_handle": "technobezz",
+            "quote_match": true
+          },
+          {
+            "id": "2129360605354377329",
+            "url": "https://x.com/i/status/2129360605354377329",
+            "title": "TZRat Androidマルウェア発見",
+            "author": "あま (@amaterasu2016)",
+            "posted_at": "2026-12-05T23:41:44Z",
+            "summary": "Chromeに成りすますAndroidマルウェア「TZRat」が発見。画面を勝手に外部へ送信。https://helentech.jp/news-android-malware-tzrat-discovered-94446/",
+            "quote": "Chrome に成りすます Android マルウェア「TZRat」が発見。画面を勝手に外部へ送信",
+            "tags": [
+              "malware",
+              "TZRat",
+              "Android"
+            ],
+            "collected_at": "2026-12-06T03:18:31Z",
+            "category": "campaign",
+            "author_handle": "amaterasu2016",
+            "quote_match": true
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      }
+    }
+  ]
+}
