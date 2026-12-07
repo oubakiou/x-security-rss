@@ -21,6 +21,7 @@ export const DEFAULT_TRUSTED_HANDLES = [
   "securityLab_jp",
   "IntCyberDigest",
   "AikidoSecurity",
+  "AikidoCommJP",
 ] as const;
 
 export function parseHandles(raw: string | undefined, fallback: readonly string[]): string[] {
