@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "snapshots": [
+    {
+      "name": "2026-12-07-03.json",
+      "sha256": "af38c52ae76eb4d8580b40fe99b9592fc81f71b9f5a1c66a472de756be1357a8",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-07T03:33:27Z",
+        "window": {
+          "from": "2026-12-05T21:32:25.401Z",
+          "to": "2026-12-07T03:32:25.401Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "9 件を取得しました",
+          "checked_at": "2026-12-07T03:33:27Z",
+          "dropped_unverified": 1
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 7535,
+            "input_tokens_details": {
+              "cached_tokens": 256
+            },
+            "output_tokens": 2747,
+            "output_tokens_details": {
+              "reasoning_tokens": 1641
+            },
+            "total_tokens": 10282,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 2,
+            "cost_in_usd_ticks": 610174500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 2,
+              "x_posts_fetched": 9,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 5583,
+              "output_tokens": 1697
+            }
+          },
+          "general": {
+            "input_tokens": 11730,
+            "input_tokens_details": {
+              "cached_tokens": 256
+            },
+            "output_tokens": 2556,
+            "output_tokens_details": {
+              "reasoning_tokens": 1255
+            },
+            "total_tokens": 14286,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 1057837000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 17,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 9504,
+              "output_tokens": 1526
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2129764079443275919",
+            "url": "https://x.com/i/status/2129764079443275919",
+            "title": "LG Energy Solutionがサイバー攻撃でシステム切断",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-07T02:25:00Z",
+            "summary": "LG Energy Solutionが韓国国内外のシステムを切断。12月6日に攻撃を発見し拡大防止。ランサムウェアの可能性あり。9日前に従業員データが盗まれた。",
+            "quote": "LG Energy Solution, one of the world's largest EV battery makers, cut off its systems in Korea and overseas after a cyberattack.",
+            "tags": [
+              "ransomware",
+              "data breach",
+              "LG Energy Solution"
+            ],
+            "collected_at": "2026-12-07T03:32:56Z",
+            "category": "incident",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2129761878922674278",
+            "url": "https://x.com/i/status/2129761878922674278",
+            "title": "ふみいろ年賀状にサイバー攻撃、個人情報漏洩の恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-07T02:16:15Z",
+            "summary": "ふみいろ年賀状にサイバー攻撃、個人情報漏洩の恐れが最大約5万6,700名に拡大。ハッシュ化パスワードも対象、偽サイトに注意。",
+            "quote": "ふみいろ年賀状にサイバー攻撃、個人情報漏洩の恐れが最大約5万6,700名に拡大　ハッシュ化パスワードも対象、偽サイトに注意",
+            "tags": [
+              "data breach",
+              "personal information"
+            ],
+            "collected_at": "2026-12-07T03:32:56Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2129757868987732104",
+            "url": "https://x.com/i/status/2129757868987732104",
+            "title": "ZOZOにサイバー攻撃、取引先情報漏洩を確認",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-07T02:00:19Z",
+            "summary": "ZOZOにサイバー攻撃、取引先3,324社の情報漏洩を確認。うち1,506社の銀行口座情報が流出、従業員最大約3.8万人にも漏洩の恐れ。",
+            "quote": "ZOZOにサイバー攻撃、取引先3,324社の情報漏洩を確認　うち1,506社の銀行口座情報が流出、従業員最大約3.8万人にも漏洩の恐れ",
+            "tags": [
+              "data breach",
+              "bank account"
+            ],
+            "collected_at": "2026-12-07T03:32:56Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2129750552737427574",
+            "url": "https://x.com/i/status/2129750552737427574",
+            "title": "Shippioのサイバー攻撃、情報漏洩範囲が確定",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-07T01:31:15Z",
+            "summary": "Shippioのサイバー攻撃、国際物流DXサービスの情報漏洩範囲が確定。全顧客の会社名や一部の貿易書類、旧パスワードハッシュも流出。",
+            "quote": "Shippioのサイバー攻撃、国際物流DXサービスの情報漏洩範囲が確定　全顧客の会社名や一部の貿易書類、旧パスワードハッシュも流出",
+            "tags": [
+              "data breach",
+              "logistics"
+            ],
+            "collected_at": "2026-12-07T03:32:56Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2129743022942527622",
+            "url": "https://x.com/i/status/2129743022942527622",
+            "title": "バリューHRにサイバー攻撃、12万8,926名の個人情報漏洩",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-07T01:01:20Z",
+            "summary": "バリューHRにサイバー攻撃、12万8,926名の健診予約に関する個人情報漏洩を確認。管理者版の脆弱性を悪用、保険証番号も流出。",
+            "quote": "バリューHRにサイバー攻撃、12万8,926名の健診予約に関する個人情報漏洩を確認　管理者版の脆弱性を悪用、保険証番号も流出",
+            "tags": [
+              "data breach",
+              "health checkup"
+            ],
+            "collected_at": "2026-12-07T03:32:56Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2129727071652069557",
+            "url": "https://x.com/i/status/2129727071652069557",
+            "title": "LinuxカーネルにCVE-2026-139281、IPv6経由でファイアウォールバイパス",
+            "author": "Cyberdark Impact (@kenebeii)",
+            "posted_at": "2026-12-06T23:57:56Z",
+            "summary": "Linuxカーネルに約21年間潜在した重大脆弱性「CVE-2026-139281」、IPv6経由でファイアウォールバイパスが可能。セキュリティトレンドの1つとして報告。",
+            "quote": "② Linuxカーネルに約21年間潜在した重大脆弱性「CVE-2026-139281」、IPv6経由で ...",
+            "tags": [
+              "CVE-2026-139281",
+              "Linux",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-07T03:33:26Z",
+            "category": "vulnerability",
+            "author_handle": "kenebeii",
+            "quote_match": true
+          },
+          {
+            "id": "2129725131106979852",
+            "url": "https://x.com/i/status/2129725131106979852",
+            "title": "109シネマズへの不正アクセスで会員情報約170万件漏えいの可能性",
+            "author": "サイバ課長 / サイバーセキュリティ.com (@rhino_cyber)",
+            "posted_at": "2026-12-06T23:50:14Z",
+            "summary": "109シネマズへの不正アクセスで会員情報約170万件漏えいの可能性。東急レクリエーションが発表。",
+            "quote": "109シネマズへの不正アクセスで会員情報約170万件漏えいの可能性 東急レクリエーション",
+            "tags": [
+              "incident",
+              "data breach",
+              "不正アクセス"
+            ],
+            "collected_at": "2026-12-07T03:33:26Z",
+            "category": "incident",
+            "author_handle": "rhino_cyber",
+            "quote_match": true
+          },
+          {
+            "id": "2129725013511356775",
+            "url": "https://x.com/i/status/2129725013511356775",
+            "title": "家事代行ベアーズ、18万3886人の個人情報漏えい",
+            "author": "springwaltz (@astrology_tarot)",
+            "posted_at": "2026-12-06T23:49:46Z",
+            "summary": "家事代行のベアーズ、18万3886人の個人情報漏えい。住所や鍵管理情報も漏えいした可能性。",
+            "quote": "家事代行のベアーズ、18万3886人の個人情報漏えい　住所や鍵管理情報も（CNET Japan）",
+            "tags": [
+              "incident",
+              "data breach",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-07T03:33:26Z",
+            "category": "incident",
+            "author_handle": "astrology_tarot",
+            "quote_match": true
+          },
+          {
+            "id": "2129726996120993980",
+            "url": "https://x.com/i/status/2129726996120993980",
+            "title": "パッチ適用は原則14日以内、IPA・SCS評価制度のガイド更新",
+            "author": "すあちゅん (@suachun2)",
+            "posted_at": "2026-12-06T23:57:38Z",
+            "summary": "パッチ適用は原則14日以内。IPA、SCS評価制度の関連ガイドを更新し、★3・★4の評価手続きを明確化。",
+            "quote": "パッチ適用は原則14日以内　IPA、SCS評価制度の関連ガイドを更新　★3・★4の評価手続きを明確化",
+            "tags": [
+              "patch",
+              "security advisory",
+              "脆弱性 修正"
+            ],
+            "collected_at": "2026-12-07T03:33:26Z",
+            "category": "vulnerability",
+            "author_handle": "suachun2",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2129724917633438018",
+            "posted_at": "2026-12-06T23:49:23Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
