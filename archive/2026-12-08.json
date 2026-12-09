@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "snapshots": [
+    {
+      "name": "2026-12-08-07.json",
+      "sha256": "2c2bc05622ffdf8000804bf7a4c4b24cef34f34f6953778c517c9c8830a61d80",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-08T07:46:27Z",
+        "window": {
+          "from": "2026-12-07T01:44:48.051Z",
+          "to": "2026-12-08T07:44:48.051Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "15 件を取得しました",
+          "checked_at": "2026-12-08T07:46:27Z",
+          "dropped_unverified": 2
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 8448,
+            "input_tokens_details": {
+              "cached_tokens": 2048
+            },
+            "output_tokens": 3487,
+            "output_tokens_details": {
+              "reasoning_tokens": 1690
+            },
+            "total_tokens": 11935,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 1,
+            "cost_in_usd_ticks": 671271000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 1,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 6496,
+              "output_tokens": 2634
+            }
+          },
+          "general": {
+            "input_tokens": 22796,
+            "input_tokens_details": {
+              "cached_tokens": 2304
+            },
+            "output_tokens": 3793,
+            "output_tokens_details": {
+              "reasoning_tokens": 1511
+            },
+            "total_tokens": 26589,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2355583000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 40,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 20570,
+              "output_tokens": 2661
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2130184628246040882",
+            "url": "https://x.com/i/status/2130184628246040882",
+            "title": "Microsoft Exchangeの深刻な脆弱性CVE-2026-145693、CISAがKEVに追加",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-08T06:16:06Z",
+            "summary": "Microsoft Exchangeの脆弱性（CVSS 9.3）が積極的に悪用されており、悪意あるメールをOutlook Web Accessで閲覧するだけで攻撃者が被害者としてメールの読み書き可能。CISAが警告を発したが永続的なパッチは未提供。",
+            "quote": "🚨 Hackers are actively exploiting a critical Microsoft Exchange flaw (CVSS 9.3). Simply viewing a malicious email in Outlook Web Access can let attackers read and send emails as the victim. CISA has …",
+            "tags": [
+              "CVE-2026-145693",
+              "Microsoft Exchange",
+              "CISA",
+              "KEV"
+            ],
+            "collected_at": "2026-12-08T07:45:33Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2130130243142967743",
+            "url": "https://x.com/i/status/2130130243142967743",
+            "title": "CVE-2026-145693 Microsoft Exchangeゼロデイ、CISAが悪用確認リストに追加",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-08T02:40:00Z",
+            "summary": "CVE-2026-145693により、Outlook on the webで細工されたメールを開くと攻撃者のスクリプトがブラウザで実行され、メールの読み書きが可能。Microsoftはパッチ未提供でCISAが12月7日に悪用脆弱性カタログに追加。",
+            "quote": "The flaw, CVE-2026-145693, can let a crafted email opened in Outlook on the web run an attacker's script in the victim's browser, where it can read or send mail as the victim. Microsoft has no patch …",
+            "tags": [
+              "CVE-2026-145693",
+              "Microsoft Exchange",
+              "CISA"
+            ],
+            "collected_at": "2026-12-08T07:45:33Z",
+            "category": "vulnerability",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2130120439611683187",
+            "url": "https://x.com/i/status/2130120439611683187",
+            "title": "大塚商会「アルファメール2」不正アクセスによる情報漏えいの可能性",
+            "author": "piyokango (@piyokango)",
+            "posted_at": "2026-12-08T02:01:03Z",
+            "summary": "2026年12月7日、株式会社大塚商会のアルファメール2で不正アクセスが発生。お詫びと注意喚起が発表され、顧客情報への影響が懸念されるインシデント。",
+            "quote": "「アルファメール2」における不正アクセスに関するお詫びとお願い 2026年12月7日 株式会社大塚商会 https://www.otsuka-shokai.co.jp/news/customer/2026/261207a.html",
+            "tags": [
+              "incident",
+              "大塚商会",
+              "アルファメール2"
+            ],
+            "collected_at": "2026-12-08T07:45:33Z",
+            "category": "incident",
+            "author_handle": "piyokango",
+            "quote_match": true
+          },
+          {
+            "id": "2130119796234842311",
+            "url": "https://x.com/i/status/2130119796234842311",
+            "title": "LinuxカーネルCVE-2026-143532、9年間の欠陥でTCP通信横取りの恐れ",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-08T01:58:29Z",
+            "summary": "Linuxカーネルに9年間存在したCVE-2026-143532（CVSS 7.8）により、一般ユーザー権限でTCPサービスの通信を横取り可能。PoC公開済みで、Linux 4.11〜7.4-rc3に影響、7.4-rc4で修正。",
+            "quote": "Linuxカーネルに約9年間存在した欠陥により、一般ユーザー権限の攻撃者が同じ端末上で動くTCPサービスの通信を奪えることが判明した。攻撃されても元のサービスは動作を続け、利用者の接続だけが攻撃者側へ切り替わる。実証コードも公開された。",
+            "tags": [
+              "CVE-2026-143532",
+              "Linux",
+              "kernel"
+            ],
+            "collected_at": "2026-12-08T07:45:33Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2130093512184270849",
+            "url": "https://x.com/i/status/2130093512184270849",
+            "title": "TeamViewer CVE-2026-125690、CVSS 10.0のRCE脆弱性で即時更新推奨",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-08T00:14:03Z",
+            "summary": "TeamViewerにCVSS最大10.0の重大脆弱性CVE-2026-125690が発見され、認証不要で遠隔コード実行の恐れ。公式が即時更新と未修正端末のサービス停止を推奨。",
+            "quote": "TeamViewerにCVSS最大10.0の重大な脆弱性「CVE-2026-125690」、認証不要で遠隔コード実行の恐れ　公式が即時更新と未修正端末のサービス停止を推奨",
+            "tags": [
+              "CVE-2026-125690",
+              "TeamViewer",
+              "RCE"
+            ],
+            "collected_at": "2026-12-08T07:45:33Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2130063277157978429",
+            "url": "https://x.com/i/status/2130063277157978429",
+            "title": "エレコムWebサポートで不正アクセス、顧客情報漏えいの可能性",
+            "author": "piyokango (@piyokango)",
+            "posted_at": "2026-12-07T22:13:54Z",
+            "summary": "2026年12月7日、エレコム株式会社のWebサポート窓口受付システム委託先への不正アクセスにより、顧客情報漏えいの可能性が発表されたインシデント。",
+            "quote": "Webサイトで製品交換のお申し込み、または返金時の製品回収先のご入力をいただいたお客様へ Webサポート窓口の受付システム委託先への不正アクセスによるお客様情報漏えいの可能性に関するお詫びとお知らせ 2026年12月7日 エレコム株式会社 https://www.elecom.co.jp/news/important/20261207-02/",
+            "tags": [
+              "incident",
+              "エレコム"
+            ],
+            "collected_at": "2026-12-08T07:45:33Z",
+            "category": "incident",
+            "author_handle": "piyokango",
+            "quote_match": true
+          },
+          {
+            "id": "2130068427872305458",
+            "url": "https://x.com/i/status/2130068427872305458",
+            "title": "nginx複数脆弱性とLinux SCTP CVE-2026-143534、コンテナ環境での権限昇格リスク",
+            "author": "Aikido Community Japan (@AikidoCommJP)",
+            "posted_at": "2026-12-07T22:34:22Z",
+            "summary": "nginxのCVE-2026-123634など5件の脆弱性と、LinuxカーネルSCTPのCVE-2026-143534（2018年から存在）が公開。Dockerコンテナからホストroot取得の可能性があり、nginx更新とSCTP無効化、Linuxカーネル更新を推奨。",
+            "quote": "【訂正と再点検｜nginx2root】 11月18日のnginxの脆弱性。公開当日に自分の環境を全部確認して「HTTP/2を止めれば対象外」と書きました。 あの判定は不十分でした。",
+            "tags": [
+              "CVE-2026-143534",
+              "nginx",
+              "Linux",
+              "Docker"
+            ],
+            "collected_at": "2026-12-08T07:45:33Z",
+            "category": "vulnerability",
+            "author_handle": "aikidocommjp",
+            "quote_match": true
+          },
+          {
+            "id": "2130087324826628573",
+            "url": "https://x.com/i/status/2130087324826628573",
+            "title": "Azure API ManagementにCVSS 9.8の脆弱性、未認証権限昇格",
+            "author": "HeatSecurity (@heatmaster555)",
+            "posted_at": "2026-12-07T23:49:28Z",
+            "summary": "Azure API Managementの悪用確認済み脆弱性 CVE-2026-139934（CVSS 9.8）。未認証からの権限昇格が可能。基盤側は修正済みだが影響環境では認証情報ローテーションが必要。",
+            "quote": "Azure API Managementの悪用確認済み脆弱性 CVE-2026-139934（CVSS 9.8）\n未認証からの権限昇格が可能\n基盤側は修正済みだが、影響を受けた環境では認証情報のローテーションが必要",
+            "tags": [
+              "CVE-2026-139934",
+              "Azure",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-08T07:46:25Z",
+            "category": "vulnerability",
+            "author_handle": "heatmaster555",
+            "quote_match": true
+          },
+          {
+            "id": "2130087979939230117",
+            "url": "https://x.com/i/status/2130087979939230117",
+            "title": "HashiCorp CIシステムにセキュリティアップデート、HCSEC-2026-64",
+            "author": "良太郎 (@ryota_hnk)",
+            "posted_at": "2026-12-07T23:52:04Z",
+            "summary": "HashiCorp使用有無・脆弱性影響有無・対策済みかを本日中確認を促す更新。discuss.hashicorp.comのセキュリティアップデートに関する投稿。",
+            "quote": "さて\n・貴社でのHashicorp使用有無\n・脆弱性の影響有無\n・影響ありの場合、対策済みかどうか\nを本日中に、難しい場合は回答目処を埋める作業が始まるぞ",
+            "tags": [
+              "HashiCorp",
+              "security advisory",
+              "patch"
+            ],
+            "collected_at": "2026-12-08T07:46:25Z",
+            "category": "vulnerability",
+            "author_handle": "ryota_hnk",
+            "quote_match": true
+          },
+          {
+            "id": "2130088102647709905",
+            "url": "https://x.com/i/status/2130088102647709905",
+            "title": "Linux KernelにHigh脆弱性 CVE-2026-143532",
+            "author": "Kazuki Omo (@omokazuki)",
+            "posted_at": "2026-12-07T23:52:33Z",
+            "summary": "Linux Kernelの脆弱性(High:CVE-2026-143532)。セキュリティ情報サイトから報告。",
+            "quote": "Linux Kernelの脆弱性(High:CVE-2026-143532)\n\n#security #vulnerability #セキュリティ #脆弱性 #linux #kernel",
+            "tags": [
+              "CVE-2026-143532",
+              "Linux",
+              "Kernel"
+            ],
+            "collected_at": "2026-12-08T07:46:25Z",
+            "category": "vulnerability",
+            "author_handle": "omokazuki",
+            "quote_match": true
+          },
+          {
+            "id": "2130089590568722694",
+            "url": "https://x.com/i/status/2130089590568722694",
+            "title": "Citrix XenServerに3件の脆弱性、VMからホスト侵害の恐れ",
+            "author": "しーにゃ♪@公式 (@Syynya)",
+            "posted_at": "2026-12-07T23:58:28Z",
+            "summary": "Citrix XenServerにCVE-2026-119781/2、CVE-2026-137709の3件脆弱性。仮想マシンからホスト侵害、Secure Boot回避の恐れ。",
+            "quote": "Citrix XenServerに3件の脆弱性(CVE-2026-119781/2,CVE-2026-137709)、仮想マシンからホストを侵害される恐れ　Secure Bootの回避も",
+            "tags": [
+              "CVE-2026-119781",
+              "CVE-2026-137709",
+              "Citrix"
+            ],
+            "collected_at": "2026-12-08T07:46:25Z",
+            "category": "vulnerability",
+            "author_handle": "syynya",
+            "quote_match": true
+          },
+          {
+            "id": "2130089133507010654",
+            "url": "https://x.com/i/status/2130089133507010654",
+            "title": "Symbolブロックチェーンに2件の脆弱性発見・修正",
+            "author": "獅子@NAMDM4325FF3EWHPD6LBWEP6TFSYP6BRSFWVUEI (@GSisikaku0602)",
+            "posted_at": "2026-12-07T23:56:39Z",
+            "summary": "関西テレビソフトウェアの技術者がSymbolの合意形成脆弱性2件を発見・報告。ハードフォークで修正済み。",
+            "quote": "関西テレビソフトウェア株式会社の技術者がパブリックブロックチェーン「Symbol」の合意形成（コンセンサス）の中核に関わる脆弱性を2件発見し、分析結果と修正案をコア開発チームに報告",
+            "tags": [
+              "Symbol",
+              "blockchain",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-08T07:46:25Z",
+            "category": "vulnerability",
+            "author_handle": "gsisikaku0602",
+            "quote_match": true
+          },
+          {
+            "id": "2130089912351506618",
+            "url": "https://x.com/i/status/2130089912351506618",
+            "title": "Cygames「ウマ娘」などサーバー不正アクセスで緊急メンテ",
+            "author": "TinyKato (@KatoTiny)",
+            "posted_at": "2026-12-07T23:59:44Z",
+            "summary": "Cygamesのウマ娘・グラブル等がサーバー管理会社への不正アクセスで緊急停止。12/8 ITmedia報道。",
+            "quote": "Cygames「ウマ娘」「グラブル」等メンテで緊急停止  サーバ管理会社への不正アクセス",
+            "tags": [
+              "Cygames",
+              "不正アクセス",
+              "incident"
+            ],
+            "collected_at": "2026-12-08T07:46:25Z",
+            "category": "incident",
+            "author_handle": "katotiny",
+            "quote_match": true
+          },
+          {
+            "id": "2130088491015090198",
+            "url": "https://x.com/i/status/2130088491015090198",
+            "title": "九州大学不正アクセス、2万8700人分メールアドレス流出",
+            "author": "mikan (@kendamataro)",
+            "posted_at": "2026-12-07T23:54:06Z",
+            "summary": "九州大で約2万8700人分メールアドレスが流出。学生と教職員、不正アクセス被害。",
+            "quote": "九州大で約2万8700人分メールアドレスが流出　学生と教職員、不正アクセス被害",
+            "tags": [
+              "九州大学",
+              "情報漏えい",
+              "incident"
+            ],
+            "collected_at": "2026-12-08T07:46:25Z",
+            "category": "incident",
+            "author_handle": "kendamataro",
+            "quote_match": true
+          },
+          {
+            "id": "2130087610483986563",
+            "url": "https://x.com/i/status/2130087610483986563",
+            "title": "エプソンインクジェットプリンターにNULLポインタ参照脆弱性",
+            "author": "サイバ課長 / サイバーセキュリティ.com (@rhino_cyber)",
+            "posted_at": "2026-12-07T23:50:36Z",
+            "summary": "エプソン製インクジェットプリンターにNULLポインタ参照の脆弱性でDoSの恐れ。",
+            "quote": "エプソン製インクジェットプリンターにNULLポインタ参照の脆弱性でDoSの恐れ",
+            "tags": [
+              "Epson",
+              "printer",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-08T07:46:25Z",
+            "category": "vulnerability",
+            "author_handle": "rhino_cyber",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "general",
+            "reason": "duplicate",
+            "id": "2130089347232002488",
+            "posted_at": "2026-12-07T23:57:30Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2130089347232002488",
+            "posted_at": "2026-12-07T23:57:30Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
