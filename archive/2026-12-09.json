@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "snapshots": [
+    {
+      "name": "2026-12-09-06.json",
+      "sha256": "4f8e1da0337b9e8bd3d1686ef76a0f17b33219e0d24192306a14730ce31eb789",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-09T06:47:49Z",
+        "window": {
+          "from": "2026-12-08T00:46:48.998Z",
+          "to": "2026-12-09T06:46:48.998Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "14 件を取得しました",
+          "checked_at": "2026-12-09T06:47:49Z",
+          "dropped_unverified": 0
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 10056,
+            "input_tokens_details": {
+              "cached_tokens": 3072
+            },
+            "output_tokens": 3378,
+            "output_tokens_details": {
+              "reasoning_tokens": 1527
+            },
+            "total_tokens": 13434,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 2,
+            "cost_in_usd_ticks": 1177894000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 2,
+              "x_posts_fetched": 20,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 8104,
+              "output_tokens": 2252
+            }
+          },
+          "general": {
+            "input_tokens": 10172,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 2424,
+            "output_tokens_details": {
+              "reasoning_tokens": 969
+            },
+            "total_tokens": 12596,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 1024310000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 17,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 7946,
+              "output_tokens": 1572
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2130261964672909575",
+            "url": "https://x.com/i/status/2130261964672909575",
+            "title": "Linuxカーネルに2300超のCVE通知、CVE-2026-143532でTCPポート乗っ取り可能",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-08T11:23:25Z",
+            "summary": "Linuxが2週間で2300超のCVE通知を発行。CVE-2026-143532は9年間未発見で、無権限ユーザーがTCPポートを乗っ取り接続を傍受可能。Linux kernel 5.10/5.15がEOL。対処：カーネルアップデート。",
+            "quote": "‼️ Linux has issued over 2,300 CVE notices in just two weeks. One of the more concerning flaws went unnoticed for 9 years, CVE-2026-143532, allowing unprivileged users to hijack TCP ports",
+            "tags": [
+              "CVE-2026-143532",
+              "Linux",
+              "kernel"
+            ],
+            "collected_at": "2026-12-09T06:47:26Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2130359266598965341",
+            "url": "https://x.com/i/status/2130359266598965341",
+            "title": "CISA、Azure APIの重大脆弱性をKEVカタログに追加",
+            "author": "Dark Reading (@DarkReading)",
+            "posted_at": "2026-12-08T17:50:03Z",
+            "summary": "CISAがAzure APIの重大脆弱性をKEVカタログに追加。悪用確認済み。影響：Azure環境。対処：緊急パッチ適用。",
+            "quote": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+            "tags": [
+              "Azure",
+              "KEV",
+              "CISA"
+            ],
+            "collected_at": "2026-12-09T06:47:26Z",
+            "category": "vulnerability",
+            "author_handle": "darkreading",
+            "quote_match": true
+          },
+          {
+            "id": "2130486370468872523",
+            "url": "https://x.com/i/status/2130486370468872523",
+            "title": ".NET Framework脆弱性CVE-2026-142748、ASP.NETでRCE可能",
+            "author": "Aikido (@AikidoSecurity)",
+            "posted_at": "2026-12-09T02:15:07Z",
+            "summary": "CVE-2026-142748 (NEMESIIS)。.NET Frameworkで認証不要の攻撃者がASP.NETアプリ経由でコード実行可能。CVSS 9.8。対処：2026年12月8日の.NET Frameworkセキュリティ更新をインストールし再起動。",
+            "quote": "⚠️ Vulnerabilty alert: CVE-2026-142748 or \"NEMESIIS\" .NET Framework vulnerability lets unauthenticated attackers run code through ASP .NET applications",
+            "tags": [
+              "CVE-2026-142748",
+              ".NET",
+              "RCE"
+            ],
+            "collected_at": "2026-12-09T06:47:26Z",
+            "category": "vulnerability",
+            "author_handle": "aikidosecurity",
+            "quote_match": true
+          },
+          {
+            "id": "2130548931746759135",
+            "url": "https://x.com/i/status/2130548931746759135",
+            "title": "Ivanti/SAP/WatchGuardがCVSS 10.0の3脆弱性をパッチ",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-09T06:23:43Z",
+            "summary": "Ivanti、SAP、WatchGuardがCVSS 10.0の3脆弱性を修正。企業サーバー、クラウドアプリ、ファイアウォールにRCEや不正データアクセス。対処：各ベンダーのパッチ適用。",
+            "quote": "🚨 Three CVSS 10.0 flaws. Zero login required. Ivanti, SAP, and WatchGuard have patched critical vulnerabilities that expose enterprise servers",
+            "tags": [
+              "Ivanti",
+              "SAP",
+              "WatchGuard",
+              "RCE"
+            ],
+            "collected_at": "2026-12-09T06:47:26Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2130551769596076145",
+            "url": "https://x.com/i/status/2130551769596076145",
+            "title": "Microsoft、1329件の脆弱性を修正、2件が既に悪用中",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-09T06:35:00Z",
+            "summary": "Microsoftが1329件のセキュリティ欠陥を修正、Azure API Management (CVSS 9.8)とExchange Server (CVSS 9.3)が既に悪用。390件がRCE。対処：優先的にパッチ適用。",
+            "quote": "‼️ ALERT - Microsoft patches 1,329 security flaws — two are already being exploited by hackers. The actively exploited bugs affect Azure API Management (CVSS 9.8)",
+            "tags": [
+              "Microsoft",
+              "Azure",
+              "Exchange",
+              "KEV"
+            ],
+            "collected_at": "2026-12-09T06:47:26Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2130341634931826956",
+            "url": "https://x.com/i/status/2130341634931826956",
+            "title": "Microsoft AIエージェントがWindowsに225の新CVE発見、CVE-2026-33827含む",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-08T16:40:00Z",
+            "summary": "AIエージェントHyenasがWindowsの225未知脆弱性を発見、全CVE化。CVE-2026-33827 (tcpip.sys)で未認証RCE可能。Linuxカーネル5%でも33CVE。対処：全パッチ適用済み。",
+            "quote": "‼️ Microsoft wired a team of AI agents into the pipeline that builds Windows. They found 225 previously unknown Windows vulnerabilities, now all with CVE numbers. One, CVE-2026-33827",
+            "tags": [
+              "CVE-2026-33827",
+              "Windows",
+              "AI"
+            ],
+            "collected_at": "2026-12-09T06:47:26Z",
+            "category": "vulnerability",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2130550826808848479",
+            "url": "https://x.com/i/status/2130550826808848479",
+            "title": "国民民主党にサイバー攻撃、924名個人情報漏洩の恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-09T06:31:15Z",
+            "summary": "国民民主党にサイバー攻撃、924名の個人情報が漏洩または漏洩の恐れ。党籍ステータスや住所も対象。対処：希望者へ党費返金。",
+            "quote": "国民民主党にサイバー攻撃、924名の個人情報が漏洩または漏洩の恐れ　党籍ステータスや住所も対象、希望者には党費・会費を返金",
+            "tags": [
+              "data breach",
+              "Japan",
+              "political"
+            ],
+            "collected_at": "2026-12-09T06:47:26Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2130537928141005229",
+            "url": "https://x.com/i/status/2130537928141005229",
+            "title": "Microsoft IISにNemesIIS (CVE-2026-142748)とiis2bleed (CVE-2026-145705)脆弱性",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-09T05:40:00Z",
+            "summary": "NemesIIS (CVE-2026-142748)とiis2bleed (CVE-2026-145705)でIISサーバー乗っ取り可能。1リクエストでRCE。Windows Server 2012-2025影響。対処：Microsoftパッチ適用。",
+            "quote": "‼️ BREAKING: Researchers say two Microsoft web server flaws patched can hand attackers the server with no login. NemesIIS takes one request on default IIS from Windows Server 2012 to 2025.",
+            "tags": [
+              "CVE-2026-142748",
+              "CVE-2026-145705",
+              "IIS",
+              "Microsoft"
+            ],
+            "collected_at": "2026-12-09T06:47:26Z",
+            "category": "vulnerability",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2130452147116347839",
+            "url": "https://x.com/i/status/2130452147116347839",
+            "title": "Microsoft 12月パッチ、1541件修正・4件ゼロデイ",
+            "author": "Dragster Systems (@DragsterSystems)",
+            "posted_at": "2026-12-08T23:59:08Z",
+            "summary": "Microsoftの2026年12月パッチTuesdayで1541件の脆弱性を修正、うち4件がゼロデイ。ExchangeとAzureで悪用確認あり。BleepingComputer経由の一次情報に基づく投稿。",
+            "quote": "La actualización de Microsoft del martes de diciembre de 2026 corrige 1541 fallos y cuatro vulnerabilidades zero-day.",
+            "tags": [
+              "Microsoft",
+              "patch",
+              "zero-day",
+              "CVE"
+            ],
+            "collected_at": "2026-12-09T06:47:47Z",
+            "category": "vulnerability",
+            "author_handle": "dragstersystems",
+            "quote_match": true
+          },
+          {
+            "id": "2130451856971489545",
+            "url": "https://x.com/i/status/2130451856971489545",
+            "title": "109シネマズ、不正アクセスで全館休業",
+            "author": "🐮🐻ハクナマタタ🐻🐮 (@Stockpickerfund)",
+            "posted_at": "2026-12-08T23:57:59Z",
+            "summary": "109シネマズで不正アクセスが発生、座席二重手配の弱点を突かれ全館休業。日経新聞の報道を基にした被害事例。",
+            "quote": "109シネマズ、不正アクセスで全館休業　座席の二重手配対策に弱点 - 日本経済新聞",
+            "tags": [
+              "不正アクセス",
+              "incident"
+            ],
+            "collected_at": "2026-12-09T06:47:47Z",
+            "category": "incident",
+            "author_handle": "stockpickerfund",
+            "quote_match": true
+          },
+          {
+            "id": "2130451489156120659",
+            "url": "https://x.com/i/status/2130451489156120659",
+            "title": "日刊スポーツにランサムウェア攻撃疑い",
+            "author": "樟葉藍那(KuzuhaA17) (@AinaP_CS3000)",
+            "posted_at": "2026-12-08T23:56:31Z",
+            "summary": "日刊スポーツにランサムウェア攻撃か、番組表掲載に影響。河北新報や朝日新聞にも波及、tbc東北放送報道。",
+            "quote": "日刊スポーツにランサムウェア攻撃か 新聞各紙の番組表掲載に影響　河北新報や朝日新聞でも",
+            "tags": [
+              "ransomware",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-09T06:47:47Z",
+            "category": "incident",
+            "author_handle": "ainap_cs3000",
+            "quote_match": true
+          },
+          {
+            "id": "2130451802177122455",
+            "url": "https://x.com/i/status/2130451802177122455",
+            "title": "NVIDIA Linux GPUドライバに脆弱性、修正版公開",
+            "author": "nxf (@nxf_owl)",
+            "posted_at": "2026-12-08T23:57:46Z",
+            "summary": "NVIDIAのLinux向けGPUドライバに脆弱性発見、修正版を公開。Security NEXTのセキュリティニュース。",
+            "quote": "【セキュリティ ニュース】NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開（1ページ目 / 全1ページ）：Security NEXT",
+            "tags": [
+              "NVIDIA",
+              "Linux",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-09T06:47:47Z",
+            "category": "vulnerability",
+            "author_handle": "nxf_owl",
+            "quote_match": true
+          },
+          {
+            "id": "2130452083417784505",
+            "url": "https://x.com/i/status/2130452083417784505",
+            "title": "Radeon RX 7000 vBIOSに複数脆弱性",
+            "author": "しーにゃ♪@公式 (@Syynya)",
+            "posted_at": "2026-12-08T23:58:53Z",
+            "summary": "Radeon RX 7000シリーズのvBIOSに複数の脆弱性。ファームウェアアップデート推奨、RX 6000/5000/Vegaは未修正。",
+            "quote": "Radeon RX 7000シリーズのvBIOSに複数の脆弱性。ファームウェアアップデートを。Radeon RX 6000 / RX 5000 / RX Vegaは修正予定なし",
+            "tags": [
+              "Radeon",
+              "vBIOS",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-09T06:47:47Z",
+            "category": "vulnerability",
+            "author_handle": "syynya",
+            "quote_match": true
+          },
+          {
+            "id": "2130450097540583670",
+            "url": "https://x.com/i/status/2130450097540583670",
+            "title": "協会けんぽ装うAndroidマルウェア拡散",
+            "author": "masaomi346 (@masaomi346)",
+            "posted_at": "2026-12-08T23:50:59Z",
+            "summary": "協会けんぽを装ったAndroidマルウェアを確認、VirusTotalリンク付き。フィッシング詐欺の事例。",
+            "quote": "協会けんぽを装ったAndroidマルウェア hxxps://engagerockets.com/",
+            "tags": [
+              "malware",
+              "Android",
+              "Phishing"
+            ],
+            "collected_at": "2026-12-09T06:47:47Z",
+            "category": "campaign",
+            "author_handle": "masaomi346",
+            "quote_match": true
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      }
+    }
+  ]
+}
