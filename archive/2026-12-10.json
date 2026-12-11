@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "snapshots": [
+    {
+      "name": "2026-12-10-10.json",
+      "sha256": "08e20714e15cbcdf3500edfa323e2602f427f965b1c0f0691f4b07e6ee0af073",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-10T10:28:26Z",
+        "window": {
+          "from": "2026-12-09T04:27:12.783Z",
+          "to": "2026-12-10T10:27:12.783Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "13 件を取得しました",
+          "checked_at": "2026-12-10T10:28:26Z",
+          "dropped_unverified": 1
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 5797,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 2621,
+            "output_tokens_details": {
+              "reasoning_tokens": 1657
+            },
+            "total_tokens": 8418,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 5,
+            "cost_in_usd_ticks": 386643500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 5,
+              "x_posts_fetched": 5,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 3845,
+              "output_tokens": 1686
+            }
+          },
+          "general": {
+            "input_tokens": 20728,
+            "input_tokens_details": {
+              "cached_tokens": 256
+            },
+            "output_tokens": 3524,
+            "output_tokens_details": {
+              "reasoning_tokens": 1356
+            },
+            "total_tokens": 24252,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2244512000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 38,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 18502,
+              "output_tokens": 2408
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2130931795839291778",
+            "url": "https://x.com/i/status/2130931795839291778",
+            "title": "Cisco Secure Email Gateway脆弱性、悪用確認",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-10T07:45:05Z",
+            "summary": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability。製品はCisco Secure Email Gatewayで悪用が確認され、緊急対応が必要。",
+            "quote": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+            "tags": [
+              "Cisco",
+              "Secure Email Gateway",
+              "exploited"
+            ],
+            "collected_at": "2026-12-10T10:27:45Z",
+            "category": "vulnerability",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2130629453554549099",
+            "url": "https://x.com/i/status/2130629453554549099",
+            "title": "Microsoft NemesIIS脆弱性、公開直後に悪用",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-09T11:43:41Z",
+            "summary": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure。NemesIIS脆弱性が公開後数時間で悪用され、影響大。",
+            "quote": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+            "tags": [
+              "Microsoft",
+              "NemesIIS",
+              "exploited"
+            ],
+            "collected_at": "2026-12-10T10:27:45Z",
+            "category": "vulnerability",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2130659352361025951",
+            "url": "https://x.com/i/status/2130659352361025951",
+            "title": "ICS Patch Tuesday、SiemensとSchneiderがパッチ公開",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-09T13:42:29Z",
+            "summary": "#ICS Patch Tuesday: Siemens, Schneider Close Out the Year。SiemensとSchneiderのICS製品にパッチが公開され、年末の脆弱性対応を。",
+            "quote": "#ICS Patch Tuesday: Siemens, Schneider Close Out the Year https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+            "tags": [
+              "ICS",
+              "Siemens",
+              "Schneider",
+              "Patch Tuesday"
+            ],
+            "collected_at": "2026-12-10T10:27:45Z",
+            "category": "vulnerability",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2130592153667571905",
+            "url": "https://x.com/i/status/2130592153667571905",
+            "title": "Enterprise Patch Tuesday、Adobeなど複数ベンダーが修正",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-09T09:15:28Z",
+            "summary": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities。Adobe、Fortra、Ivanti、Nvidiaが脆弱性を修正。",
+            "quote": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+            "tags": [
+              "Adobe",
+              "Fortra",
+              "Ivanti",
+              "Nvidia",
+              "Patch Tuesday"
+            ],
+            "collected_at": "2026-12-10T10:27:45Z",
+            "category": "vulnerability",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2130814599448481840",
+            "url": "https://x.com/i/status/2130814599448481840",
+            "title": "NemesIIS (CVE-2026-142748) 公開直後に悪用確認",
+            "author": "Arctic Wolf (@AWNetworks)",
+            "posted_at": "2026-12-09T23:59:23Z",
+            "summary": "ASP.NET on .NET Framework向けの未認証RCE脆弱性CVE-2026-142748が公開数時間で悪用。12月8日以降露出サーバーは即パッチ適用とIIS再起動を。ログ確認推奨。",
+            "quote": "Attackers exploited NemesIIS (CVE-2026-142748) within hours of disclosure. Running ASP․NET on .NET Framework? Patch and restart IIS servers now",
+            "tags": [
+              "CVE-2026-142748",
+              "ASP.NET",
+              "RCE"
+            ],
+            "collected_at": "2026-12-10T10:28:24Z",
+            "category": "vulnerability",
+            "author_handle": "awnetworks",
+            "quote_match": true
+          },
+          {
+            "id": "2130814228777075086",
+            "url": "https://x.com/i/status/2130814228777075086",
+            "title": "PowerCMS mt-wizard.cgiにOSコマンドインジェクション脆弱性",
+            "author": "サイバ課長 / サイバーセキュリティ.com (@rhino_cyber)",
+            "posted_at": "2026-12-09T23:57:55Z",
+            "summary": "PowerCMSのmt-wizard.cgiにOSコマンドインジェクションの脆弱性が判明。早急な対応が必要。",
+            "quote": "PowerCMSのmt-wizard.cgiにOSコマンドインジェクションの脆弱性が判明",
+            "tags": [
+              "PowerCMS",
+              "コマンドインジェクション"
+            ],
+            "collected_at": "2026-12-10T10:28:24Z",
+            "category": "vulnerability",
+            "author_handle": "rhino_cyber",
+            "quote_match": true
+          },
+          {
+            "id": "2130813799896645700",
+            "url": "https://x.com/i/status/2130813799896645700",
+            "title": "Microsoft Exchange Server CVE-2026-118158 RCE",
+            "author": "Cybersecurity News DE (@cybsecuritynews)",
+            "posted_at": "2026-12-09T23:56:13Z",
+            "summary": "Microsoft Exchange ServerでEメール添付経由のRCE脆弱性CVE-2026-118158が確認。パッチ適用を。",
+            "quote": "Update: Microsoft Exchange Server: Kritische RCE-Lücke CVE-2026-118158 über E-Mail-Anhang ausnutzbar",
+            "tags": [
+              "CVE-2026-118158",
+              "Exchange Server",
+              "RCE"
+            ],
+            "collected_at": "2026-12-10T10:28:24Z",
+            "category": "vulnerability",
+            "author_handle": "cybsecuritynews",
+            "quote_match": true
+          },
+          {
+            "id": "2130814352475431313",
+            "url": "https://x.com/i/status/2130814352475431313",
+            "title": "HashiCorp HCP Terraformに不正アクセス・全面停止",
+            "author": "バカラ (@C5h2T1vp2gsH9uf)",
+            "posted_at": "2026-12-09T23:58:24Z",
+            "summary": "IBM傘下HashiCorpのHCP Terraformにサイバー攻撃。クラウド認証情報流出懸念、調査中。",
+            "quote": "🚨🇺🇸IBM傘下のHashiCorpにサイバー攻撃、クラウド基盤管理サービス「HCP Terraform」が全面停止。",
+            "tags": [
+              "HashiCorp",
+              "不正アクセス"
+            ],
+            "collected_at": "2026-12-10T10:28:24Z",
+            "category": "incident",
+            "author_handle": "c5h2t1vp2gsh9uf",
+            "quote_match": true
+          },
+          {
+            "id": "2130814205750370581",
+            "url": "https://x.com/i/status/2130814205750370581",
+            "title": "オロ サイバー攻撃で261社に影響・情報漏えい",
+            "author": "バカラ (@C5h2T1vp2gsH9uf)",
+            "posted_at": "2026-12-09T23:57:49Z",
+            "summary": "オロ(3983)サイバー攻撃で顧客261社影響。利用者情報40,427件・APIキー495件漏えい。",
+            "quote": "🚨🇯🇵オロ（3983）、サイバー攻撃で顧客企業261社に影響。 12月9日第2報。利用者登録情報40,427件が流出。",
+            "tags": [
+              "オロ",
+              "データ漏えい"
+            ],
+            "collected_at": "2026-12-10T10:28:24Z",
+            "category": "incident",
+            "author_handle": "c5h2t1vp2gsh9uf",
+            "quote_match": true
+          },
+          {
+            "id": "2130814122073977027",
+            "url": "https://x.com/i/status/2130814122073977027",
+            "title": "東京電力エナジーパートナー 91万件個人情報漏えい恐れ",
+            "author": "バカラ (@C5h2T1vp2gsH9uf)",
+            "posted_at": "2026-12-09T23:57:29Z",
+            "summary": "東京電力エナジーパートナーにサイバー攻撃、最大915,976件個人情報漏えい恐れ。1,257件流出確定。",
+            "quote": "🚨🇯🇵東京電力エナジーパートナーにサイバー攻撃、最大91万5,976件の個人情報漏えいの恐れ。",
+            "tags": [
+              "東京電力",
+              "個人情報漏えい"
+            ],
+            "collected_at": "2026-12-10T10:28:24Z",
+            "category": "incident",
+            "author_handle": "c5h2t1vp2gsh9uf",
+            "quote_match": true
+          },
+          {
+            "id": "2130814091631755266",
+            "url": "https://x.com/i/status/2130814091631755266",
+            "title": "カーブスHD 委託先不正アクセスで32万件漏えい恐れ",
+            "author": "サイバ課長 / サイバーセキュリティ.com (@rhino_cyber)",
+            "posted_at": "2026-12-09T23:57:22Z",
+            "summary": "カーブスHDが委託先i-entryの不正アクセスで最大32万件の漏えいのおそれを公表。",
+            "quote": "カーブスHDが委託先i-entryの不正アクセスで最大32万件の漏えいのおそれを公表",
+            "tags": [
+              "カーブスHD",
+              "不正アクセス"
+            ],
+            "collected_at": "2026-12-10T10:28:24Z",
+            "category": "incident",
+            "author_handle": "rhino_cyber",
+            "quote_match": true
+          },
+          {
+            "id": "2130813833094595062",
+            "url": "https://x.com/i/status/2130813833094595062",
+            "title": "LockBit5が教育機関を標的ランサムウェア被害",
+            "author": "Jeff Liford (@JeffLiford)",
+            "posted_at": "2026-12-09T23:56:21Z",
+            "summary": "LockBit5が米教育機関複数サイトを被害リストに掲載。ベンダー露出確認を。",
+            "quote": "🔒 Ransomware Situational Awareness Alert: lockbit5 listed https://tools.bard.edu (Education, US) as an alleged victim",
+            "tags": [
+              "LockBit",
+              "ransomware"
+            ],
+            "collected_at": "2026-12-10T10:28:24Z",
+            "category": "incident",
+            "author_handle": "jeffliford",
+            "quote_match": true
+          },
+          {
+            "id": "2130811832332140582",
+            "url": "https://x.com/i/status/2130811832332140582",
+            "title": "ヤマト運輸装ったAndroidマルウェア確認",
+            "author": "masaomi346 (@masaomi346)",
+            "posted_at": "2026-12-09T23:48:24Z",
+            "summary": "ヤマト運輸を装ったAndroidマルウェアを検出。VirusTotalで分析済み。",
+            "quote": "ヤマト運輸を装ったAndroidマルウェア hxxps://sukabasdumihonda.com/",
+            "tags": [
+              "Android",
+              "マルウェア",
+              "フィッシング"
+            ],
+            "collected_at": "2026-12-10T10:28:24Z",
+            "category": "campaign",
+            "author_handle": "masaomi346",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2130812851988443229",
+            "posted_at": "2026-12-09T23:52:27Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
