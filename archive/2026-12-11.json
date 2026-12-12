@@ -1,0 +1,310 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "snapshots": [
+    {
+      "name": "2026-12-11-11.json",
+      "sha256": "c7bd3f9fa556d43a854720a4cfdb91fcf8de3da78978660acb3e2b8c3e0913d2",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-11T11:36:31Z",
+        "window": {
+          "from": "2026-12-10T05:35:34.647Z",
+          "to": "2026-12-11T11:35:34.647Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "12 件を取得しました",
+          "checked_at": "2026-12-11T11:36:31Z",
+          "dropped_unverified": 1
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 7540,
+            "input_tokens_details": {
+              "cached_tokens": 2048
+            },
+            "output_tokens": 2576,
+            "output_tokens_details": {
+              "reasoning_tokens": 1204
+            },
+            "total_tokens": 10116,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 637146000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 5588,
+              "output_tokens": 1670
+            }
+          },
+          "general": {
+            "input_tokens": 15526,
+            "input_tokens_details": {
+              "cached_tokens": 2304
+            },
+            "output_tokens": 2802,
+            "output_tokens_details": {
+              "reasoning_tokens": 1115
+            },
+            "total_tokens": 18328,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2089933000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 37,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 13300,
+              "output_tokens": 1872
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2131254143155376570",
+            "url": "https://x.com/i/status/2131254143155376570",
+            "title": "Microsoft IISにRCE脆弱性、既に悪用確認",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-11T05:05:59Z",
+            "summary": "MicrosoftがIISの深刻な脆弱性CVE-2026-105519に緊急パッチを公開。認証不要でリモートコード実行可能。CISAは連邦機関に12月13日までの適用を指示。世界200万ホストが影響。",
+            "quote": "‼️BREAKING - Microsoft issues emergency patch for another IIS flaw already under active attack.",
+            "tags": [
+              "CVE-2026-105519",
+              "IIS",
+              "RCE"
+            ],
+            "collected_at": "2026-12-11T11:36:03Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2131322474940027343",
+            "url": "https://x.com/i/status/2131322474940027343",
+            "title": "中国ハッカーがSharePointゼロデイを悪用",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-11T09:37:30Z",
+            "summary": "中国系ハッカーがMicrosoft SharePointのゼロデイ脆弱性CVE-2026-56164をパッチ前2ヶ月から悪用。Citrix NetScalerブートキットも展開。パッチだけでは駆除不可。",
+            "quote": "‼️ BREAKING: Suspected China-linked hackers exploited a Microsoft SharePoint zero-day (CVE-2026-56164) two months before it was patched.",
+            "tags": [
+              "CVE-2026-56164",
+              "SharePoint",
+              "zero-day"
+            ],
+            "collected_at": "2026-12-11T11:36:03Z",
+            "category": "campaign",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2131271100160184480",
+            "url": "https://x.com/i/status/2131271100160184480",
+            "title": "F5 BIG-IPにRCE脆弱性、悪用確認済み",
+            "author": "JPCERTコーディネーションセンター (@jpcert)",
+            "posted_at": "2026-12-11T06:13:22Z",
+            "summary": "F5 BIG-IP Access Policy Managerの脆弱性CVE-2026-145717が公開。F5は悪用を確認。影響環境ではホットフィックス適用と侵害調査を推奨。",
+            "quote": "F5 BIG-IP Access Policy Managerにおけるリモートコード実行につながる脆弱性（CVE-2026-145717）について」を公開。F5は本脆弱性の悪用を確認しています。",
+            "tags": [
+              "CVE-2026-145717",
+              "F5",
+              "BIG-IP"
+            ],
+            "collected_at": "2026-12-11T11:36:03Z",
+            "category": "vulnerability",
+            "author_handle": "jpcert",
+            "quote_match": true
+          },
+          {
+            "id": "2131254887568883866",
+            "url": "https://x.com/i/status/2131254887568883866",
+            "title": ".NET Framework脆弱性、国内でも悪用報告",
+            "author": "JPCERTコーディネーションセンター (@jpcert)",
+            "posted_at": "2026-12-11T05:08:56Z",
+            "summary": ".NET Frameworkの脆弱性CVE-2026-142748の注意喚起を更新。国内で悪用報告あり。IIS上のASP.NET環境に影響するCVE-2026-105519の悪用も確認。速やかな対策を。",
+            "quote": "【更新】.NET Frameworkの脆弱性（CVE-2026-142748）に関する注意喚起を更新。本脆弱性は国内でも悪用が報告されています。",
+            "tags": [
+              "CVE-2026-142748",
+              ".NET",
+              "IIS"
+            ],
+            "collected_at": "2026-12-11T11:36:03Z",
+            "category": "vulnerability",
+            "author_handle": "jpcert",
+            "quote_match": true
+          },
+          {
+            "id": "2131320644503810458",
+            "url": "https://x.com/i/status/2131320644503810458",
+            "title": "WOWOWで531万件情報漏洩の恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-11T09:30:14Z",
+            "summary": "WOWOWの内部管理用IDなど531万2081件の情報漏洩の恐れ。KARTEへのサイバー攻撃で発生。メールアドレスは対象外。",
+            "quote": "WOWOWの内部管理用IDなど531万2,081件の情報漏洩の恐れ　KARTEへのサイバー攻撃、メールアドレスは対象外と判明",
+            "tags": [
+              "data breach",
+              "WOWOW"
+            ],
+            "collected_at": "2026-12-11T11:36:03Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2131291225689051157",
+            "url": "https://x.com/i/status/2131291225689051157",
+            "title": "楽天証券で271万件漏洩、補償へ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-11T07:33:20Z",
+            "summary": "楽天証券で情報漏洩対象顧客約271万件に1人2000円相当を支払いへ。楽天銀行は最大54億円の特別損失見込み。",
+            "quote": "楽天証券、情報漏洩の対象顧客約271万件に1人2,000円相当を支払いへ　楽天銀行は最大約54億円の特別損失を見込む【第4報】",
+            "tags": [
+              "data breach",
+              "ransomware"
+            ],
+            "collected_at": "2026-12-11T11:36:03Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2131177100476654016",
+            "url": "https://x.com/i/status/2131177100476654016",
+            "title": "Microsoft史上最多1327件の脆弱性修正パッチ公開",
+            "author": "ꓘꓤℲℲ＠ɐɯnsoꓕ ⅄ɐꓕ (@Tay_Tosuma)",
+            "posted_at": "2026-12-10T23:59:50Z",
+            "summary": "Microsoftから史上最多(1,300件超)の脆弱性修正のアプデが公開された。12月のPatch Tuesdayとして大量のセキュリティ更新が提供されており、早急な適用が推奨される。",
+            "quote": "#はてなブログ\n今日のセキュリティのメモ。\nマイクロソフトから史上最多(1,300件超)の脆弱性修正のアプデが公開された件📝",
+            "tags": [
+              "Microsoft",
+              "Patch Tuesday",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-11T11:36:29Z",
+            "category": "vulnerability",
+            "author_handle": "tay_tosuma",
+            "quote_match": true
+          },
+          {
+            "id": "2131176953827012702",
+            "url": "https://x.com/i/status/2131176953827012702",
+            "title": "CVE-2026-105519 Microsoft IIS RCE脆弱性",
+            "author": "にゃん☆たく/takumi.a (@taku888infinity)",
+            "posted_at": "2026-12-10T23:59:15Z",
+            "summary": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability。IISにパス等価性解決の不備があり、認証なしでRCE可能。out-of-band更新が公開。",
+            "quote": "CVE-2026-105519\nMicrosoft Internet Information Services Remote Code Execution Vulnerability\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+            "tags": [
+              "CVE-2026-105519",
+              "IIS",
+              "RCE"
+            ],
+            "collected_at": "2026-12-11T11:36:29Z",
+            "category": "vulnerability",
+            "author_handle": "taku888infinity",
+            "quote_match": true
+          },
+          {
+            "id": "2131176645373653225",
+            "url": "https://x.com/i/status/2131176645373653225",
+            "title": "CVE-2026-142748 .NET Framework重大脆弱性悪用確認",
+            "author": "ピーシー・セーフティー (@pc_safety)",
+            "posted_at": "2026-12-10T23:58:02Z",
+            "summary": "CVE-2026-142748 .NET Frameworkの重大な脆弱性の悪用が新たに確認。IPA情報に基づきWindows Updateの適用を推奨。",
+            "quote": "この脆弱性を突いた攻撃も実際に確認されてるとのこと。\nはやめに、WindowsUpdate の更新を済ませた方が良さそうです。",
+            "tags": [
+              "CVE-2026-142748",
+              ".NET",
+              "actively exploited"
+            ],
+            "collected_at": "2026-12-11T11:36:29Z",
+            "category": "vulnerability",
+            "author_handle": "pc_safety",
+            "quote_match": true
+          },
+          {
+            "id": "2131176863561330857",
+            "url": "https://x.com/i/status/2131176863561330857",
+            "title": "Shopify Hydrogen Node.js脆弱性対策リリース",
+            "author": "高崎健司 / non-standard world株式会社 (@nplusone)",
+            "posted_at": "2026-12-10T23:58:54Z",
+            "summary": "Shopify HydrogenやアプリでNode.jsを使用する場合、12月9日に脆弱性対策リリースあり。早急なアップデートを推奨。",
+            "quote": "Shopify HydorgenやアプリでNode.js をお使いの皆さん、12月9日に脆弱性対策リリースがありましたので、頑張ってアップデートしましょう〜",
+            "tags": [
+              "Shopify",
+              "Node.js",
+              "patch"
+            ],
+            "collected_at": "2026-12-11T11:36:29Z",
+            "category": "vulnerability",
+            "author_handle": "nplusone",
+            "quote_match": true
+          },
+          {
+            "id": "2131171223862181947",
+            "url": "https://x.com/i/status/2131171223862181947",
+            "title": "NemesIIS CVE-2026-142748関連脅威アクター活動",
+            "author": "etugen.io (@etugenio)",
+            "posted_at": "2026-12-10T23:36:29Z",
+            "summary": "CVE-2026-142748を悪用するNemesIISキャンペーン。C2サーバーIPやバックドア検知手法を共有。脅威ハンティング推奨。",
+            "quote": "#NemesIIS  CVE-2026-142748 - Threat Actor",
+            "tags": [
+              "CVE-2026-142748",
+              "NemesIIS",
+              "APT"
+            ],
+            "collected_at": "2026-12-11T11:36:29Z",
+            "category": "campaign",
+            "author_handle": "etugenio",
+            "quote_match": true
+          },
+          {
+            "id": "2131171135186239924",
+            "url": "https://x.com/i/status/2131171135186239924",
+            "title": "LawfulRAT Mac向けRustマルウェア解析",
+            "author": "Cybersecurity News Everyday (@TweetThreatNews)",
+            "posted_at": "2026-12-10T23:36:08Z",
+            "summary": "Jamf Threat LabsがLawfulRATを解析。Rust製のMac RATで複数永続化手法、資格情報窃取、仮想ディスプレイ経由ブラウザ操作が可能。",
+            "quote": "Jamf Threat Labs analyzed LawfulRAT, a Rust-based Mac RAT and infostealer that can persist through multiple mechanisms",
+            "tags": [
+              "LawfulRAT",
+              "malware",
+              "Mac"
+            ],
+            "collected_at": "2026-12-11T11:36:29Z",
+            "category": "campaign",
+            "author_handle": "tweetthreatnews",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2131176149405540554",
+            "posted_at": "2026-12-10T23:56:04Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
