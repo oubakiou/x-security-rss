@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "date": "2026-12-12",
+  "snapshots": [
+    {
+      "name": "2026-12-12-11.json",
+      "sha256": "dae0e394097e92589292312bbcc0a2955d055f9ebc212dee738f37e1ce8b20eb",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-12T11:53:21Z",
+        "window": {
+          "from": "2026-12-11T05:52:10.724Z",
+          "to": "2026-12-12T11:52:10.724Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "18 件を取得しました",
+          "checked_at": "2026-12-12T11:53:21Z",
+          "dropped_unverified": 0
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 7780,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 2890,
+            "output_tokens_details": {
+              "reasoning_tokens": 1214
+            },
+            "total_tokens": 10670,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 2,
+            "cost_in_usd_ticks": 668156000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 2,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 5828,
+              "output_tokens": 2027
+            }
+          },
+          "general": {
+            "input_tokens": 20601,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 3493,
+            "output_tokens_details": {
+              "reasoning_tokens": 1354
+            },
+            "total_tokens": 24094,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2243493500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 38,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 18375,
+              "output_tokens": 2359
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2131705462735442108",
+            "url": "https://x.com/i/status/2131705462735442108",
+            "title": "HashiCorp HCP Terraform侵害、顧客通知",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-12T10:59:22Z",
+            "summary": "HashiCorpがHCP Terraformの侵害を確認。小規模な顧客サブセットに直接通知。顧客データへのアクセスは不明。サービスは水曜日からオフラインで復旧未定。",
+            "quote": "🚨 HashiCorp confirms its HCP Terraform breach affected customers.",
+            "tags": [
+              "HashiCorp",
+              "Terraform",
+              "breach"
+            ],
+            "collected_at": "2026-12-12T11:52:42Z",
+            "category": "incident",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2131649657474552210",
+            "url": "https://x.com/i/status/2131649657474552210",
+            "title": "Vite RCE脆弱性CVE-2026-140097が悪用中",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-12T07:17:37Z",
+            "summary": "CISAが連邦機関にCVE-2026-140097 (CVSS 9.1)のパッチを3日以内に適用するよう指示。AI APIキーなどを狙った攻撃がCVE公開24時間以内に開始。",
+            "quote": "🚨 UPDATE: CISA gives federal agencies just 3 days to patch the actively exploited Vite RCE flaw (CVE-2026-140097).",
+            "tags": [
+              "CVE-2026-140097",
+              "Vite",
+              "RCE"
+            ],
+            "collected_at": "2026-12-12T11:52:42Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2131558403080167519",
+            "url": "https://x.com/i/status/2131558403080167519",
+            "title": "Ryanair支払いプロバイダ侵害、50万顧客影響",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-12T01:15:00Z",
+            "summary": "Ryanairの支払いプロバイダAPEXXでデータ侵害。約50万顧客の名前・連絡先・予約参照が影響。支払い詳細は無事、APEXXは全処理停止。",
+            "quote": "‼️ BREAKING: A data breach at Ryanair's payment provider APEXX hit the names, contact details and booking references of about 500,000 customers.",
+            "tags": [
+              "Ryanair",
+              "APEXX",
+              "breach"
+            ],
+            "collected_at": "2026-12-12T11:52:42Z",
+            "category": "incident",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2131524742415085583",
+            "url": "https://x.com/i/status/2131524742415085583",
+            "title": "愛知県看護協会システム侵害、3800人情報漏洩恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-11T23:01:15Z",
+            "summary": "愛知県看護協会の研修管理システム「manaable」へのサイバー攻撃で、約3800人の個人情報漏洩の恐れ。",
+            "quote": "愛知県、約3,800人の個人情報漏洩の恐れ　愛知県看護協会が利用する研修管理システム「manaable」へのサイバー攻撃で",
+            "tags": [
+              "愛知県",
+              "manaable",
+              "漏洩"
+            ],
+            "collected_at": "2026-12-12T11:52:42Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2131509402448359483",
+            "url": "https://x.com/i/status/2131509402448359483",
+            "title": "NemesIIS CVE-2026-142748など1.2M台暴露",
+            "author": "Unit 42 (@Unit42_Intel)",
+            "posted_at": "2026-12-11T22:00:17Z",
+            "summary": "Cortex XpanseがCVE-2026-142748影響の.NET Framework ASP.NETインスタンス120万台以上を観測。パッチとmachineKeyガイダンス提供。",
+            "quote": "Cortex Xpanse observed over 1.2M internet-exposed ASP[.]NET instances running .NET Framework versions affected by NemesIIS (CVE-2026-142748).",
+            "tags": [
+              "CVE-2026-142748",
+              "ASP.NET",
+              ".NET"
+            ],
+            "collected_at": "2026-12-12T11:52:42Z",
+            "category": "vulnerability",
+            "author_handle": "unit42_intel",
+            "quote_match": true
+          },
+          {
+            "id": "2131506264731459902",
+            "url": "https://x.com/i/status/2131506264731459902",
+            "title": "CVE-2026-142748とCVE-2026-105519の悪用分析",
+            "author": "Microsoft Threat Intelligence (@MsftSecIntel)",
+            "posted_at": "2026-12-11T21:47:49Z",
+            "summary": "CVE-2026-142748 (ASP .NET)とCVE-2026-105519 (IIS)の積極的悪用を分析。セキュリティ更新適用、再起動、web shell調査、machine key置換を推奨。",
+            "quote": "Microsoft is sharing analysis, observations, and guidance on active exploitation of CVE-2026-142748 (ASP .NET on .NET Framework) and CVE-2026-105519 (IIS).",
+            "tags": [
+              "CVE-2026-142748",
+              "CVE-2026-105519",
+              "IIS"
+            ],
+            "collected_at": "2026-12-12T11:52:42Z",
+            "category": "vulnerability",
+            "author_handle": "msftsecintel",
+            "quote_match": true
+          },
+          {
+            "id": "2131485383405814226",
+            "url": "https://x.com/i/status/2131485383405814226",
+            "title": "CISA、Vite脆弱性CVE-2026-140097をKEVに追加",
+            "author": "CISA Cyber (@CISACyber)",
+            "posted_at": "2026-12-11T20:24:51Z",
+            "summary": "CISAがVite脆弱性CVE-2026-140097をKnown Exploited Vulnerabilities Catalogに追加。緩和策を適用して組織を保護。",
+            "quote": "🛡️We added CVE-2026-140097, a Vite vulnerability involving improper encoding or escaping of output, to our Known Exploited Vulnerabilities Catalog.",
+            "tags": [
+              "CVE-2026-140097",
+              "Vite",
+              "KEV"
+            ],
+            "collected_at": "2026-12-12T11:52:42Z",
+            "category": "vulnerability",
+            "author_handle": "cisacyber",
+            "quote_match": true
+          },
+          {
+            "id": "2131519905342132693",
+            "url": "https://x.com/i/status/2131519905342132693",
+            "title": "Neural Override RAT分析、Telegram使用",
+            "author": "Unit 42 (@Unit42_Intel)",
+            "posted_at": "2026-12-11T22:42:01Z",
+            "summary": "Neural OverrideはTelegramでRATを実行しランサムウェア・DDoS・認証情報窃取・SCADAコマンドを実行。OpenRouter APIで攻撃選択。",
+            "quote": "We analyzed Neural Override, a Windows RAT using Telegram to run ransomware, DDoS, credential theft and SCADA commands.",
+            "tags": [
+              "Neural Override",
+              "RAT",
+              "Telegram"
+            ],
+            "collected_at": "2026-12-12T11:52:42Z",
+            "category": "campaign",
+            "author_handle": "unit42_intel",
+            "quote_match": true
+          },
+          {
+            "id": "2131538400532742477",
+            "url": "https://x.com/i/status/2131538400532742477",
+            "title": "CISA、Viteの脆弱性をKEVに追加",
+            "author": "美濃加茂まむ (@superdoccimo)",
+            "posted_at": "2026-12-11T23:55:31Z",
+            "summary": "CISAがViteの脆弱性をKEVに追加。自組織の利用状況を棚卸しし、ベンダーの正式情報を確認して修正の優先順位を見直すためのポイントを整理。",
+            "quote": "CISAがViteの脆弱性をKEVに追加しました。自組織の利用状況を棚卸しし、ベンダーの正式情報を確認して修正の優先順位を見直すためのポイントを整理します。",
+            "tags": [
+              "Vite",
+              "KEV",
+              "CISA"
+            ],
+            "collected_at": "2026-12-12T11:53:19Z",
+            "category": "vulnerability",
+            "author_handle": "superdoccimo",
+            "quote_match": true
+          },
+          {
+            "id": "2131537580835643852",
+            "url": "https://x.com/i/status/2131537580835643852",
+            "title": "GeoServer XXE脆弱性、CVE-2026-120705がCISA KEVに登録",
+            "author": "Damián🦞 (@fagamericano)",
+            "posted_at": "2026-12-11T23:52:15Z",
+            "summary": "GeoServerのWFS 2.0 stored queryでXXE脆弱性。CISA KEV登録済み、2.28.6などで修正。CVSS 8.6。",
+            "quote": "CVE-2026-120705: GeoServer's built-in WFS 2.0 stored query GetFeatureById is compiled from a template",
+            "tags": [
+              "CVE-2026-120705",
+              "GeoServer",
+              "XXE"
+            ],
+            "collected_at": "2026-12-12T11:53:19Z",
+            "category": "vulnerability",
+            "author_handle": "fagamericano",
+            "quote_match": true
+          },
+          {
+            "id": "2131537034523312492",
+            "url": "https://x.com/i/status/2131537034523312492",
+            "title": "JPCERT/CC、.NET Framework脆弱性CVE-2026-142748の注意喚起を更新",
+            "author": "yohei_tech｜AX・DX・セキュリティ (@yohei_tech)",
+            "posted_at": "2026-12-11T23:50:05Z",
+            "summary": "JPCERT/CCが.NET Frameworkの脆弱性（CVE-2026-142748）注意喚起を更新。国内でも被害報告が出ています。",
+            "quote": "JPCERT/CCが.NET Frameworkの脆弱性（CVE-2026-142748）注意喚起を更新。国内でも被害報告が出ています。",
+            "tags": [
+              "CVE-2026-142748",
+              ".NET Framework",
+              "JPCERT"
+            ],
+            "collected_at": "2026-12-12T11:53:19Z",
+            "category": "vulnerability",
+            "author_handle": "yohei_tech",
+            "quote_match": true
+          },
+          {
+            "id": "2131536797947633844",
+            "url": "https://x.com/i/status/2131536797947633844",
+            "title": "NemesIIS (CVE-2026-142748) 悪用中、.NET更新でパッチ",
+            "author": "INSShawnee (@INSShawnee)",
+            "posted_at": "2026-12-11T23:49:09Z",
+            "summary": "NemesIIS (CVE-2026-142748) is being exploited. Patch this weekend: .NET update, restart, rotate keys.",
+            "quote": "One web request can take over a Windows IIS server — no password needed. NemesIIS (CVE-2026-142748) is being exploited.",
+            "tags": [
+              "CVE-2026-142748",
+              "IIS",
+              "NemesIIS"
+            ],
+            "collected_at": "2026-12-12T11:53:19Z",
+            "category": "vulnerability",
+            "author_handle": "insshawnee",
+            "quote_match": true
+          },
+          {
+            "id": "2131536283818447322",
+            "url": "https://x.com/i/status/2131536283818447322",
+            "title": "GROWIのテンプレート閲覧権限脆弱性 CVE-2026-144686",
+            "author": "TKI (@tki_security)",
+            "posted_at": "2026-12-11T23:47:06Z",
+            "summary": "GROWIのテンプレート閲覧権限に関する脆弱性（CVE-2026-144686／JVN#08613919）。対象の版、更新後の確認点を整理。",
+            "quote": "GROWIのテンプレート閲覧権限に関する脆弱性（CVE-2026-144686／JVN#08613919）。",
+            "tags": [
+              "CVE-2026-144686",
+              "GROWI"
+            ],
+            "collected_at": "2026-12-12T11:53:19Z",
+            "category": "vulnerability",
+            "author_handle": "tki_security",
+            "quote_match": true
+          },
+          {
+            "id": "2131539464791232694",
+            "url": "https://x.com/i/status/2131539464791232694",
+            "title": "FBI求人ポータルで10万人以上のデータ漏洩",
+            "author": "Dragster Systems (@DragsterSystems)",
+            "posted_at": "2026-12-11T23:59:45Z",
+            "summary": "Filtración de datos del portal de empleo del FBI afecta al menos a 100,000 personas.",
+            "quote": "Filtración de datos del portal de empleo del FBI afecta al menos a 100,000 personas. (Inglés)",
+            "tags": [
+              "data breach",
+              "FBI"
+            ],
+            "collected_at": "2026-12-12T11:53:19Z",
+            "category": "incident",
+            "author_handle": "dragstersystems",
+            "quote_match": true
+          },
+          {
+            "id": "2131539378782851150",
+            "url": "https://x.com/i/status/2131539378782851150",
+            "title": "Ryanair、50万人の乗客データ侵害を報告",
+            "author": "Suzanne Johnston (@suzannejohns)",
+            "posted_at": "2026-12-11T23:59:24Z",
+            "summary": "Ryanair reports data breach, affecting half a million passengers - BBC News",
+            "quote": "Ryanair reports data breach, affecting half a million passengers - BBC News",
+            "tags": [
+              "data breach",
+              "Ryanair"
+            ],
+            "collected_at": "2026-12-12T11:53:19Z",
+            "category": "incident",
+            "author_handle": "suzannejohns",
+            "quote_match": true
+          },
+          {
+            "id": "2131538854637379775",
+            "url": "https://x.com/i/status/2131538854637379775",
+            "title": "Nestlé、データ漏洩確認 ハッカーが8000万ドル要求",
+            "author": "Dragster Systems (@DragsterSystems)",
+            "posted_at": "2026-12-11T23:57:19Z",
+            "summary": "Nestlé confirma la filtración de datos y los hackers exigen un rescate de 80 millones de dólares.",
+            "quote": "Nestlé confirma la filtración de datos y los hackers exigen un rescate de 80 millones de dólares.",
+            "tags": [
+              "data breach",
+              "Nestlé",
+              "ransomware"
+            ],
+            "collected_at": "2026-12-12T11:53:19Z",
+            "category": "incident",
+            "author_handle": "dragstersystems",
+            "quote_match": true
+          },
+          {
+            "id": "2131538939060363296",
+            "url": "https://x.com/i/status/2131538939060363296",
+            "title": "タイミー、利用者5人の個人情報漏えい",
+            "author": "kabe (@tokonaka888)",
+            "posted_at": "2026-12-11T23:57:39Z",
+            "summary": "タイミー、利用者5人の個人情報も漏えい Notion AIの利用記録から(CNET Japan)",
+            "quote": "タイミー、利用者5人の個人情報も漏えい Notion AIの利用記録から(CNET Japan)",
+            "tags": [
+              "data leak",
+              "タイミー"
+            ],
+            "collected_at": "2026-12-12T11:53:19Z",
+            "category": "incident",
+            "author_handle": "tokonaka888",
+            "quote_match": true
+          },
+          {
+            "id": "2131538008528900575",
+            "url": "https://x.com/i/status/2131538008528900575",
+            "title": "トライアルホールディングス、顧客管理システムへの不正アクセスで情報流出",
+            "author": "電子決済マガジン / ePayments Magazine (@ePaymentsjp)",
+            "posted_at": "2026-12-11T23:53:57Z",
+            "summary": "当社電子マネーサービスの顧客管理システムへの不正アクセスに伴う お客様情報の流出について（第一報）",
+            "quote": "当社電子マネーサービスの顧客管理システムへの不正アクセスに伴う お客様情報の流出について（第一報）",
+            "tags": [
+              "不正アクセス",
+              "トライアル"
+            ],
+            "collected_at": "2026-12-12T11:53:19Z",
+            "category": "incident",
+            "author_handle": "epaymentsjp",
+            "quote_match": true
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      }
+    }
+  ]
+}
