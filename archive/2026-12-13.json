@@ -1,0 +1,299 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "snapshots": [
+    {
+      "name": "2026-12-13-09.json",
+      "sha256": "964c9ab0818176fd300caf9b2543a40518c5410f99920d4dd4d51062aa3cd0ff",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-13T09:42:09Z",
+        "window": {
+          "from": "2026-12-12T03:41:00.916Z",
+          "to": "2026-12-13T09:41:00.916Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "11 件を取得しました",
+          "checked_at": "2026-12-13T09:42:09Z",
+          "dropped_unverified": 2
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 9106,
+            "input_tokens_details": {
+              "cached_tokens": 1920
+            },
+            "output_tokens": 3081,
+            "output_tokens_details": {
+              "reasoning_tokens": 1637
+            },
+            "total_tokens": 12187,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 770690000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 12,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 7154,
+              "output_tokens": 1886
+            }
+          },
+          "general": {
+            "input_tokens": 21787,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 3185,
+            "output_tokens_details": {
+              "reasoning_tokens": 1567
+            },
+            "total_tokens": 24972,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2350618500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 40,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 19561,
+              "output_tokens": 2047
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2131754696264343681",
+            "url": "https://x.com/i/status/2131754696264343681",
+            "title": "ViteにRCE脆弱性CVE-2026-140097、CISAがKEV追加",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-12T14:15:00Z",
+            "summary": "CISAがViteの開発サーバー向けRCE脆弱性CVE-2026-140097をKEVに追加。誰でもログインなしでコード実行可能。パッチは先月公開済みで、連邦機関に3日以内の修正を指示。Unit 42が攻撃を確認。",
+            "quote": "‼️ CISA confirms attackers are exploiting a critical flaw in Vite, a popular tool for building web apps, and gives US federal agencies 3 days to fix it.",
+            "tags": [
+              "CVE-2026-140097",
+              "Vite",
+              "RCE"
+            ],
+            "collected_at": "2026-12-13T09:41:34Z",
+            "category": "vulnerability",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2131748950780854439",
+            "url": "https://x.com/i/status/2131748950780854439",
+            "title": "LinuxカーネルTCP/IPに権限昇格脆弱性2件、Amazon Linux修正版公開",
+            "author": "Aikido Community Japan (@AikidoCommJP)",
+            "posted_at": "2026-12-12T13:52:10Z",
+            "summary": "LinuxカーネルTCP/IPの権限昇格脆弱性CVE-2026-143204/CVE-2026-143466（CVSS 7.8）。Amazon Linux 2023で6.1/6.18系修正済み、6.12系は143466のみ。dnf upgrade –releasever=2023.12.20261209で更新後再起動を推奨。",
+            "quote": "Amazon Linux 2023に修正版が出ました。・6.1系：2件とも修正済み・6.18系：2件とも修正済み・6.12系：143466のみ修正済み、143204は修正待ち",
+            "tags": [
+              "CVE-2026-143204",
+              "CVE-2026-143466",
+              "Linux"
+            ],
+            "collected_at": "2026-12-13T09:41:34Z",
+            "category": "vulnerability",
+            "author_handle": "aikidocommjp",
+            "quote_match": true
+          },
+          {
+            "id": "2131875493733454279",
+            "url": "https://x.com/i/status/2131875493733454279",
+            "title": "Emacsに任意ファイルロード脆弱性CVE-2026-149590、全バージョン影響",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-12T22:15:00Z",
+            "summary": "Emacsの脆弱性CVE-2026-149590が公表。Sean Whitton氏によると実用上すべての使用中バージョンに影響。X3r0Day氏発見、パッチでファイルロード前に確認を求める。",
+            "quote": "Sean Whitton, who posted the advisory, says the flaw, CVE-2026-149590, \"practically speaking\" affects all versions of Emacs in use.",
+            "tags": [
+              "CVE-2026-149590",
+              "Emacs"
+            ],
+            "collected_at": "2026-12-13T09:41:34Z",
+            "category": "vulnerability",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2131997020839907480",
+            "url": "https://x.com/i/status/2131997020839907480",
+            "title": "StormBamboo、中国系グループが災害救援メールでSliverマルウェア配信",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-13T06:17:55Z",
+            "summary": "China-linked StormBambooがNepal–Tibet洪水アピールメールで200以上の組織を標的。Nepal政府アカウントからフィッシングしSliver implantを配信。キャンペーンの詳細を分析。",
+            "quote": "🌊 A disaster relief email can be a malware delivery vehicle. China-linked StormBamboo used Nepal–Tibet flood appeals to target 200+ organizations",
+            "tags": [
+              "StormBamboo",
+              "Sliver",
+              "phishing"
+            ],
+            "collected_at": "2026-12-13T09:41:34Z",
+            "category": "campaign",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2131719415297425448",
+            "url": "https://x.com/i/status/2131719415297425448",
+            "title": "Ledger署名脆弱性、8つの暗号アプリで秘密鍵露出の恐れ",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-12T11:54:48Z",
+            "summary": "Ledgerが署名脆弱性を警告。8つの暗号アプリで秘密鍵が露出する可能性。影響ユーザーはまずアップデートし、その後資金を移動する必要がある。過去の署名で露出した鍵はアップデートだけでは保護されない。",
+            "quote": "‼️ Ledger warns a signing flaw could expose private keys across 8 crypto apps. Affected users must update first—then move their funds.",
+            "tags": [
+              "Ledger",
+              "crypto",
+              "signing flaw"
+            ],
+            "collected_at": "2026-12-13T09:41:34Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2131705462735442108",
+            "url": "https://x.com/i/status/2131705462735442108",
+            "title": "HashiCorp HCP Terraform侵害、顧客データアクセス不明",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-12T10:59:22Z",
+            "summary": "HashiCorpがHCP Terraform侵害を確認。一部顧客に通知済み。顧客データへのアクセスは不明。サービスは水曜日からオフラインで復旧日未定。顧客は確認を。",
+            "quote": "🚨 HashiCorp confirms its HCP Terraform breach affected customers. → A “small subset” has been notified directly",
+            "tags": [
+              "HashiCorp",
+              "Terraform",
+              "breach"
+            ],
+            "collected_at": "2026-12-13T09:41:34Z",
+            "category": "incident",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2131901513211756768",
+            "url": "https://x.com/i/status/2131901513211756768",
+            "title": "NemesIIS CVE-2026-142748悪用後のパッチ無効化注意",
+            "author": "Kei_N (@Cat_Paradox)",
+            "posted_at": "2026-12-12T23:58:24Z",
+            "summary": "CVE-2026-142748パッチ適用後も盗まれたmachine keyでVIEWSTATE署名可能。パッチだけでは不十分。",
+            "quote": "パッチ公開に含まれる詳細情報をもとにAIにPoCコード何通りか書かせて即攻撃されると、ちゃんとした評価待ちのシステムは軒並みやられてしまう",
+            "tags": [
+              "CVE-2026-142748",
+              "NemesIIS",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-13T09:42:08Z",
+            "category": "vulnerability",
+            "author_handle": "cat_paradox",
+            "quote_match": true
+          },
+          {
+            "id": "2131899757094203453",
+            "url": "https://x.com/i/status/2131899757094203453",
+            "title": "ANA不正アクセス試みでサービス停止",
+            "author": "日本経済新聞 電子版（日経電子版） (@nikkei)",
+            "posted_at": "2026-12-12T23:51:25Z",
+            "summary": "ANAで不正アクセス試みを検知、一部サービス停止。情報漏洩の有無を調査中。",
+            "quote": "ANA、不正アクセス試み検知で一部サービス停止　情報漏洩の有無調査",
+            "tags": [
+              "不正アクセス",
+              "ANA",
+              "incident"
+            ],
+            "collected_at": "2026-12-13T09:42:08Z",
+            "category": "incident",
+            "author_handle": "nikkei",
+            "quote_match": true
+          },
+          {
+            "id": "2131900659981033577",
+            "url": "https://x.com/i/status/2131900659981033577",
+            "title": "学研Gakken ID不正アクセスで262万件漏えい",
+            "author": "ビジネス+IT（公式） (@bitsbbit)",
+            "posted_at": "2026-12-12T23:55:00Z",
+            "summary": "学研Gakken IDに不正アクセス、最大262万5,279件の顧客情報漏えい。9社の連携サービス停止。",
+            "quote": "学研「Gakken ID」に不正アクセス、最大262万5,279件漏えい 9社の連携サービス停止",
+            "tags": [
+              "情報漏えい",
+              "Gakken",
+              "incident"
+            ],
+            "collected_at": "2026-12-13T09:42:08Z",
+            "category": "incident",
+            "author_handle": "bitsbbit",
+            "quote_match": true
+          },
+          {
+            "id": "2131898534744244726",
+            "url": "https://x.com/i/status/2131898534744244726",
+            "title": "pgAdmin 4 v9.20で14件のCVE修正パッチ",
+            "author": "HackerMe (@hackermeai)",
+            "posted_at": "2026-12-12T23:46:34Z",
+            "summary": "pgAdmin 4 v9.20がKerberosバイパスなど14 CVEを修正。PostgreSQL更新ではpgAdminは保護されない。",
+            "quote": "pgAdmin 4 v9.20 fixes 14 CVEs, including a Kerberos login bypass and 4 MFA flaws.",
+            "tags": [
+              "pgAdmin",
+              "patch",
+              "CVE"
+            ],
+            "collected_at": "2026-12-13T09:42:08Z",
+            "category": "vulnerability",
+            "author_handle": "hackermeai",
+            "quote_match": true
+          },
+          {
+            "id": "2131901167043260668",
+            "url": "https://x.com/i/status/2131901167043260668",
+            "title": "ShadowWraith .NETバックドアとStorm-2453 APT分析",
+            "author": "Antonio Calderón (@l0rdmalware)",
+            "posted_at": "2026-12-12T23:57:01Z",
+            "summary": "MicrosoftがShadowWraithバックドアを詳細公開。Storm-2453（Turla/Secret Blizzard）と関連するロシア系APT。",
+            "quote": "Microsoft detalla ShadowWraith, un backdoor .NET que compila y ejecuta código C# en memoria. Lo usa Storm-2453",
+            "tags": [
+              "ShadowWraith",
+              "APT",
+              "campaign"
+            ],
+            "collected_at": "2026-12-13T09:42:08Z",
+            "category": "campaign",
+            "author_handle": "l0rdmalware",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2131901366151110844",
+            "posted_at": "2026-12-12T23:57:49Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2131897058886082560",
+            "posted_at": "2026-12-12T23:40:42Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
