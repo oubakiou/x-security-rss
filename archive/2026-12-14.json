@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "snapshots": [
+    {
+      "name": "2026-12-14-10.json",
+      "sha256": "0661c32b76e49e3861350734f27474188e1958578134d7fcdd90880c148d41ac",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-14T10:00:51Z",
+        "window": {
+          "from": "2026-12-13T03:59:50.887Z",
+          "to": "2026-12-14T09:59:50.887Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "10 件を取得しました",
+          "checked_at": "2026-12-14T10:00:51Z",
+          "dropped_unverified": 1
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 6510,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 2692,
+            "output_tokens_details": {
+              "reasoning_tokens": 1443
+            },
+            "total_tokens": 9202,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 2,
+            "cost_in_usd_ticks": 398675000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 2,
+              "x_posts_fetched": 5,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 4558,
+              "output_tokens": 1645
+            }
+          },
+          "general": {
+            "input_tokens": 17966,
+            "input_tokens_details": {
+              "cached_tokens": 2304
+            },
+            "output_tokens": 2807,
+            "output_tokens_details": {
+              "reasoning_tokens": 1343
+            },
+            "total_tokens": 20773,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2170558000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 38,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 15740,
+              "output_tokens": 1653
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2132262746339307529",
+            "url": "https://x.com/i/status/2132262746339307529",
+            "title": "Microsoft NemesIIS脆弱性悪用拡大（CVE-2026-142748）",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-13T23:53:48Z",
+            "summary": "Microsoftの重大脆弱性「NemesIIS（CVE-2026-142748）」のサイバー攻撃への悪用が約3,066組織・3,395台に拡大、Exchange Serverへのランサムウェア攻撃やAIによる攻撃自動化も確認。パッチ適用を推奨。",
+            "quote": "Microsoftの重大脆弱性「NemesIIS（CVE-2026-142748）」のサイバー攻撃への悪用が約3,066組織・3,395台に拡大、Exchange Serverへのランサムウェア攻撃やAIによる攻撃自動化も確認",
+            "tags": [
+              "CVE-2026-142748",
+              "Microsoft",
+              "Exchange Server",
+              "ransomware"
+            ],
+            "collected_at": "2026-12-14T10:00:23Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2132256470410657890",
+            "url": "https://x.com/i/status/2132256470410657890",
+            "title": "Dropbear SSHにタイミング攻撃脆弱性（CVE-2026-146431）",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-13T23:28:52Z",
+            "summary": "SSH実装Dropbearの新版2026.95が公開され、ECDSA署名処理でネットワークから観測できるタイミング差から秘密鍵が漏れる可能性がある問題を含む複数のセキュリティ修正が入った（CVE-2026-146431）。",
+            "quote": "SSH実装Dropbearの新版2026.95が公開され、ECDSA署名処理でネットワークから観測できるタイミング差から秘密鍵が漏れる可能性がある問題を含む複数のセキュリティ修正が入ったと報告された。",
+            "tags": [
+              "CVE-2026-146431",
+              "SSH",
+              "Dropbear",
+              "Linux"
+            ],
+            "collected_at": "2026-12-14T10:00:23Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2132256282971443277",
+            "url": "https://x.com/i/status/2132256282971443277",
+            "title": "orjsonに未修正脆弱性5件（CVE-2026-111182）",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-13T23:28:07Z",
+            "summary": "Pythonの高速JSONライブラリ「orjson」に未修正の重大脆弱性5件、任意コード実行や権限昇格の恐れ　Trail of BitsとOpenAIが公表、1日約800万ダウンロード。パッチ未適用注意。",
+            "quote": "Pythonの高速JSONライブラリ「orjson」に未修正の重大脆弱性5件、任意コード実行や権限昇格の恐れ　Trail of BitsとOpenAIが公表、1日約800万ダウンロード",
+            "tags": [
+              "CVE-2026-111182",
+              "Python",
+              "orjson"
+            ],
+            "collected_at": "2026-12-14T10:00:23Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2132226598825062476",
+            "url": "https://x.com/i/status/2132226598825062476",
+            "title": "LinuxカーネルTCP/IPに2脆弱性（CVE-2026-143204他）",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-13T21:30:10Z",
+            "summary": "LinuxカーネルのTCP/IPに2つの脆弱性「Use-After-Rebirth」、一般ユーザーからroot権限を奪取する恐れ（CVE-2026-143204、CVE-2026-143466）。カーネルアップデートを。",
+            "quote": "LinuxカーネルのTCP/IPに2つの脆弱性「Use-After-Rebirth」、一般ユーザーからroot権限を奪取する恐れ（CVE-2026-143204、CVE-2026-143466）",
+            "tags": [
+              "CVE-2026-143204",
+              "CVE-2026-143466",
+              "Linux",
+              "kernel"
+            ],
+            "collected_at": "2026-12-14T10:00:23Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2132079335914049770",
+            "url": "https://x.com/i/status/2132079335914049770",
+            "title": "Palo Alto Firewalls SAML脆弱性悪用",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-13T11:45:00Z",
+            "summary": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability。新規パッチ適用済みSAML脆弱性経由で標的化。緊急パッチ適用を。",
+            "quote": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+            "tags": [
+              "Palo Alto",
+              "SAML",
+              "firewall"
+            ],
+            "collected_at": "2026-12-14T10:00:23Z",
+            "category": "vulnerability",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2132263570016465034",
+            "url": "https://x.com/i/status/2132263570016465034",
+            "title": "Microsoft IISにNemesIIS重大RCE脆弱性",
+            "author": "Merocloud.com (@MeroCloud)",
+            "posted_at": "2026-12-13T23:57:05Z",
+            "summary": "Microsoft IISのNemesIIS（CVE-2026-142748）脆弱性。未認証RCEでExchange Serverへのランサムウェア攻撃も確認。パッチ適用を推奨。",
+            "quote": "Could your IIS server still be exposed? This post covers NemesIIS (CVE-2026-142748) and the separate CVE-2026-105519 issue.",
+            "tags": [
+              "CVE-2026-142748",
+              "NemesIIS",
+              "IIS",
+              "RCE",
+              "ransomware"
+            ],
+            "collected_at": "2026-12-14T10:00:50Z",
+            "category": "vulnerability",
+            "author_handle": "merocloud",
+            "quote_match": true
+          },
+          {
+            "id": "2132263743581225252",
+            "url": "https://x.com/i/status/2132263743581225252",
+            "title": "リクルート・じゃらんnetに不正アクセス",
+            "author": "Wataru (@wsatou)",
+            "posted_at": "2026-12-13T23:57:46Z",
+            "summary": "リクルート、じゃらんnetに不正アクセス。最大4,559人分の個人情報漏えいの可能性。メアド変更・退会推奨。",
+            "quote": "リクルート、じゃらんnetに不正アクセス　最大4,559人分の個人情報漏えいの可能性",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい",
+              "リクルート"
+            ],
+            "collected_at": "2026-12-14T10:00:50Z",
+            "category": "incident",
+            "author_handle": "wsatou",
+            "quote_match": true
+          },
+          {
+            "id": "2132262490327392682",
+            "url": "https://x.com/i/status/2132262490327392682",
+            "title": "ソースネクスト情報流出2251万件超",
+            "author": "Into the Program｜セキュリティ・AI・Web開発 (@itp_media)",
+            "posted_at": "2026-12-13T23:52:47Z",
+            "summary": "ソースネクストが情報流出の最終報。2251万件超の対象範囲とパスワード変更を発表。対象者はパスワード変更を。",
+            "quote": "ソースネクストが情報流出の最終報｜2251万件超の対象範囲とパスワード変更",
+            "tags": [
+              "情報漏えい",
+              "ソースネクスト"
+            ],
+            "collected_at": "2026-12-14T10:00:50Z",
+            "category": "incident",
+            "author_handle": "itp_media",
+            "quote_match": true
+          },
+          {
+            "id": "2132261861622186001",
+            "url": "https://x.com/i/status/2132261861622186001",
+            "title": "GitHub顧客情報漏えい確認",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-13T23:50:17Z",
+            "summary": "GitHub、5月のサイバー攻撃で顧客情報漏えいを確認。窃取された内部リポジトリ約4,300件。",
+            "quote": "GitHub、5月のサイバー攻撃で顧客情報の漏洩を確認　窃取された内部リポジトリは約4,300件",
+            "tags": [
+              "情報漏えい",
+              "GitHub"
+            ],
+            "collected_at": "2026-12-14T10:00:50Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2132263089169190968",
+            "url": "https://x.com/i/status/2132263089169190968",
+            "title": "協会けんぽ装うAndroidマルウェア",
+            "author": "masaomi346 (@masaomi346)",
+            "posted_at": "2026-12-13T23:55:10Z",
+            "summary": "協会けんぽを装ったAndroidマルウェアを確認。リンク先はフィッシングサイト、VirusTotalで検知。",
+            "quote": "協会けんぽを装ったAndroidマルウェア hxxps://elgonwilzliams.com/P1.html",
+            "tags": [
+              "malware",
+              "Android",
+              "フィッシング"
+            ],
+            "collected_at": "2026-12-14T10:00:50Z",
+            "category": "campaign",
+            "author_handle": "masaomi346",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2132263015248752944",
+            "posted_at": "2026-12-13T23:54:53Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
