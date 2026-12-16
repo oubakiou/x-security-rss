@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "date": "2026-12-15",
+  "snapshots": [
+    {
+      "name": "2026-12-15-16.json",
+      "sha256": "780fad0ce5334ba6a7f8a08c87eae964669c40806e262aaa89f6f1eb4d4e4d45",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-15T16:03:53Z",
+        "window": {
+          "from": "2026-12-14T10:02:22.808Z",
+          "to": "2026-12-15T16:02:22.808Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "11 件を取得しました",
+          "checked_at": "2026-12-15T16:03:53Z",
+          "dropped_unverified": 5
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 8072,
+            "input_tokens_details": {
+              "cached_tokens": 2048
+            },
+            "output_tokens": 3166,
+            "output_tokens_details": {
+              "reasoning_tokens": 1328
+            },
+            "total_tokens": 11238,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 658546000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 6120,
+              "output_tokens": 2150
+            }
+          },
+          "general": {
+            "input_tokens": 16895,
+            "input_tokens_details": {
+              "cached_tokens": 2304
+            },
+            "output_tokens": 3473,
+            "output_tokens_details": {
+              "reasoning_tokens": 1529
+            },
+            "total_tokens": 20368,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2273820500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 40,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 14669,
+              "output_tokens": 2334
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2132615367071596767",
+            "url": "https://x.com/i/status/2132615367071596767",
+            "title": "NemesIIS Autohuntワーム、IISを自動攻撃",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-14T23:15:00Z",
+            "summary": "ESETがMicrosoft IIS向けワーム「NemesIIS Autohunt」を発見。CVE-2026-142748（NemesIIS）を悪用しランダムIPを512スレッドでスキャン、中国語メッセージを表示。米国・英国など34カ国を狙う。",
+            "quote": "‼️ BREAKING: Security firm ESET found a worm built to hunt Microsoft IIS web servers by itself and break in through the NemesIIS flaw.",
+            "tags": [
+              "CVE-2026-142748",
+              "IIS",
+              "worm"
+            ],
+            "collected_at": "2026-12-15T16:03:02Z",
+            "category": "campaign",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2132615924025094350",
+            "url": "https://x.com/i/status/2132615924025094350",
+            "title": "米政府80機関がNemesIISで侵害、AI攻撃",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-14T23:17:13Z",
+            "summary": "NASA・エネルギー省など約80米政府機関がCVE-2026-142748悪用で被害。攻撃者2名がAIツール使用、認証情報窃取。Oak Ridge国立研究所なども対象。",
+            "quote": "米航空宇宙局（NASA）、エネルギー省、特許商標庁など約80の米政府機関が、AIを活用したサイバー攻撃の被害に遭ったことがロイターの調査で判明した。",
+            "tags": [
+              "CVE-2026-142748",
+              "NASA",
+              "incident"
+            ],
+            "collected_at": "2026-12-15T16:03:02Z",
+            "category": "incident",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2132611895614218574",
+            "url": "https://x.com/i/status/2132611895614218574",
+            "title": "Windows 11 CVE-2026-97799 PoC公開",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-14T23:01:12Z",
+            "summary": "Windows 11権限昇格脆弱性CVE-2026-97799（CVSS 7.8）のPoC公開。一般ユーザーからSYSTEM権限取得可能。2026年10月に修正済み。",
+            "quote": "Windows 11の権限昇格脆弱性「CVE-2026-97799（CVSS 7.8）」のPoC公開が報じられる、一般ユーザーからSYSTEM権限取得の恐れ　2026年10月に修正済み",
+            "tags": [
+              "CVE-2026-97799",
+              "Windows",
+              "privilege escalation"
+            ],
+            "collected_at": "2026-12-15T16:03:02Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2132608110888132992",
+            "url": "https://x.com/i/status/2132608110888132992",
+            "title": "F5 AI Guardrails CVE-2026-144435が実悪用",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-14T22:46:10Z",
+            "summary": "F5のAIセキュリティ製品「AI Guardrails and Red Team」脆弱性CVE-2026-144435が実悪用され、内部ネットワーク不正アクセス恐れ。",
+            "quote": "F5のAIセキュリティ製品「AI Guardrails and Red Team」の脆弱性（CVE-2026-144435）が実悪用、内部ネットワークに不正アクセスされる恐れ",
+            "tags": [
+              "CVE-2026-144435",
+              "F5",
+              "AI"
+            ],
+            "collected_at": "2026-12-15T16:03:02Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2132604339281949085",
+            "url": "https://x.com/i/status/2132604339281949085",
+            "title": "MongoDB Serverに40件脆弱性、CVSS 8.7",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-14T22:31:11Z",
+            "summary": "MongoDB Serverに40件の脆弱性（CVE-2026-147582など）。認証不要でDB停止恐れ、最大CVSS 8.7。",
+            "quote": "MongoDB Serverに40件の脆弱性（CVE-2026-147582、CVE-2026-147583など）、認証不要でデータベースが停止する恐れ　最大CVSS 8.7",
+            "tags": [
+              "CVE-2026-147582",
+              "MongoDB",
+              "Linux"
+            ],
+            "collected_at": "2026-12-15T16:03:02Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2132596809000477138",
+            "url": "https://x.com/i/status/2132596809000477138",
+            "title": "pgAdmin 4 CVE-2026-145783など14件修正",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-14T22:01:15Z",
+            "summary": "PostgreSQL管理ツールpgAdmin 4にCVE-2026-145783（CVSS 9.3）など14件。MFA回避やOSコマンド実行可能。",
+            "quote": "PostgreSQL管理ツール「pgAdmin 4」に重大な認証回避の脆弱性（CVE-2026-145783、CVSS 9.3）、MFA回避やOSコマンド実行など計14件を修正",
+            "tags": [
+              "CVE-2026-145783",
+              "pgAdmin",
+              "PostgreSQL"
+            ],
+            "collected_at": "2026-12-15T16:03:02Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2132594579941843075",
+            "url": "https://x.com/i/status/2132594579941843075",
+            "title": "AQライフ EGG-NAVIで81万行漏洩",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-14T21:52:24Z",
+            "summary": "AQライフのガス料金Webサービス「EGG-NAVI」へサイバー攻撃、約81万行データ漏洩。NemesIIS（CVE-2026-142748）悪用。",
+            "quote": "AQライフのガス料金Web請求サービス「EGG-NAVI」にサイバー攻撃、約81万行のデータ漏洩　Microsoftの重大　脆弱性「NemesIIS（CVE-2026-142748）」を悪用",
+            "tags": [
+              "CVE-2026-142748",
+              "ransomware",
+              "incident"
+            ],
+            "collected_at": "2026-12-15T16:03:02Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2132581691399278639",
+            "url": "https://x.com/i/status/2132581691399278639",
+            "title": "電算インフォメーションがNemesIISで攻撃",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-14T21:01:11Z",
+            "summary": "電算インフォメーションにサイバー攻撃、IIS重大脆弱性NemesIIS（CVE-2026-142748）悪用。国内公表から2日で被害公表。",
+            "quote": "電算インフォメーションにサイバー攻撃、IISの重大脆弱性「NemesIIS（CVE-2026-142748）」が悪用　国内公表からわずか2日で被害を公表",
+            "tags": [
+              "CVE-2026-142748",
+              "incident"
+            ],
+            "collected_at": "2026-12-15T16:03:02Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2132868294491132325",
+            "url": "https://x.com/i/status/2132868294491132325",
+            "title": "CVE-2026-142748 NemesIIS、IISでRCE",
+            "author": "CVE Brief (@DailyCVEBrief)",
+            "posted_at": "2026-12-15T16:00:02Z",
+            "summary": "CVE-2026-142748 (NemesIIS)は.NET Framework on IISのコンパイルパイプラインにおける未認証RCE。KEVリスト入り（12/9）、ランサムウェア使用確認済み。修正にフルリブート必要、盗まれたマシンキーはパッチ後も残存。",
+            "quote": "DEEP DIVE: CVE-2026-142748 (NemesIIS) is unauthenticated RCE in the https://dotnet.microsoft.com/en-us/apps/aspnet compilation pipeline of .NET Framework on IIS. KEV-listed Dec 9, ransomware use know…",
+            "tags": [
+              "CVE-2026-142748",
+              "NemesIIS",
+              ".NET",
+              "IIS",
+              "RCE"
+            ],
+            "collected_at": "2026-12-15T16:03:51Z",
+            "category": "vulnerability",
+            "author_handle": "dailycvebrief",
+            "quote_match": true
+          },
+          {
+            "id": "2132867880970866819",
+            "url": "https://x.com/i/status/2132867880970866819",
+            "title": "Weaviate MCP authz bypass（CVEなし）",
+            "author": "Wallfacer ⬛⬛⬛⬛⬛ (@_wallfacer)",
+            "posted_at": "2026-12-15T15:58:24Z",
+            "summary": "Weaviate MCPのauthz bypass（CVEなし）。weaviate-query-hybridがroot collectionのread_dataのみ確認し、制限ユーザーがcross-reference経由で禁止collectionをフィルタ可能。1.41.2/1.40.11で修正。PoC公開済み。",
+            "quote": "Weaviate MCP authz bypass (no CVE): weaviate-query-hybrid only checked read_data on the root collection, letting a restricted user filter across a cross-reference into a forbidden collection as a val…",
+            "tags": [
+              "Weaviate",
+              "authz",
+              "bypass"
+            ],
+            "collected_at": "2026-12-15T16:03:51Z",
+            "category": "vulnerability",
+            "author_handle": "_wallfacer",
+            "quote_match": true
+          },
+          {
+            "id": "2132868499013861411",
+            "url": "https://x.com/i/status/2132868499013861411",
+            "title": "Trend Micro、NemesIIS攻撃でデータ侵害を公表",
+            "author": "BleepingComputer (@BleepinComputer)",
+            "posted_at": "2026-12-15T16:00:51Z",
+            "summary": "Trend MicroがNemesIIS攻撃後のデータ侵害を公表。BleepingComputer報道。一次情報リンク付きの信頼できるセキュリティメディア投稿。",
+            "quote": "Trend Micro discloses data breach after NemesIIS attacks",
+            "tags": [
+              "Trend Micro",
+              "NemesIIS",
+              "data breach"
+            ],
+            "collected_at": "2026-12-15T16:03:51Z",
+            "category": "incident",
+            "author_handle": "bleepincomputer",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2132867174201245972",
+            "posted_at": "2026-12-15T15:55:35Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2132868368055058829",
+            "posted_at": "2026-12-15T16:00:20Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2132868254737547286",
+            "posted_at": "2026-12-15T15:59:53Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2132869076053831744",
+            "posted_at": "2026-12-15T16:03:09Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2132867768202703260",
+            "posted_at": "2026-12-15T15:57:57Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
