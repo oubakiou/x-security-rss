@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "snapshots": [
+    {
+      "name": "2026-12-17-02.json",
+      "sha256": "800206baebb015bad98b8cb0a712758ac5c1fa6f1903a9e368e7841b52db4a22",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-17T02:30:03Z",
+        "window": {
+          "from": "2026-12-15T20:29:04.925Z",
+          "to": "2026-12-17T02:29:04.925Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "8 件を取得しました",
+          "checked_at": "2026-12-17T02:30:03Z",
+          "dropped_unverified": 0
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 8991,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 3076,
+            "output_tokens_details": {
+              "reasoning_tokens": 1504
+            },
+            "total_tokens": 12067,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 2,
+            "cost_in_usd_ticks": 937943500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 2,
+              "x_posts_fetched": 15,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 7039,
+              "output_tokens": 2048
+            }
+          },
+          "general": {
+            "input_tokens": 11575,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 1944,
+            "output_tokens_details": {
+              "reasoning_tokens": 1592
+            },
+            "total_tokens": 13519,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 793287500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 12,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 9349,
+              "output_tokens": 574
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2133283262596542894",
+            "url": "https://x.com/i/status/2133283262596542894",
+            "title": "Linux Dirty Wrap脆弱性、Docker脱出も可能",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-16T19:28:58Z",
+            "summary": "CVE-2026-145930のDirty Wrap exploitが公開。非特権ローカルユーザーがUbuntu、Debian、RHEL、Fedoraなどでroot権限取得可能。Dockerコンテナ脱出の条件あり。パッチ適用を推奨。",
+            "quote": "‼️ New #Linux exploit gives unprivileged local users root access across 6 major distro families, including #Ubuntu, Debian, RHEL & Fedora.",
+            "tags": [
+              "CVE-2026-145930",
+              "Linux",
+              "exploit"
+            ],
+            "collected_at": "2026-12-17T02:29:39Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2133161654728998934",
+            "url": "https://x.com/i/status/2133161654728998934",
+            "title": "GitLab、ExifToolの緊急パッチ公開",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-16T11:25:45Z",
+            "summary": "CVE-2026-151084のExifTool脆弱性でGitLabサーバーでのコード実行可能。自己管理インスタンスの即時更新を緊急推奨。影響は画像トリガーによるリモートコード実行。",
+            "quote": "‼️ A malicious image could trigger code execution on vulnerable GitLab servers.",
+            "tags": [
+              "CVE-2026-151084",
+              "GitLab",
+              "ExifTool"
+            ],
+            "collected_at": "2026-12-17T02:29:39Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2133146598540804210",
+            "url": "https://x.com/i/status/2133146598540804210",
+            "title": "SAP NetWeaver CVSS10.0脆弱性、積極悪用中",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-16T10:25:55Z",
+            "summary": "CVE-2026-120017のSAP NetWeaver脆弱性（CVSS 10.0）がハッカーにより積極悪用。認証なしで特権ユーザ偽装可能。SAPパッチ後数週間で独自exploit作成。",
+            "quote": "⚠️ WARNING - Hackers are actively exploiting a 10/10 severity SAP NetWeaver flaw (CVE-2026-120017) to impersonate privileged users without credentials.",
+            "tags": [
+              "CVE-2026-120017",
+              "SAP",
+              "NetWeaver"
+            ],
+            "collected_at": "2026-12-17T02:29:39Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2133133011894088095",
+            "url": "https://x.com/i/status/2133133011894088095",
+            "title": "OnlyOfficeゼロデイ脆弱性、CISAが即時パッチ呼びかけ",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-16T09:31:56Z",
+            "summary": "OnlyOfficeのゼロデイ脆弱性が悪用確認。CISAが緊急パッチ適用を推奨。影響はリモートコード実行の可能性あり。",
+            "quote": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+            "tags": [
+              "OnlyOffice",
+              "zero-day",
+              "CISA"
+            ],
+            "collected_at": "2026-12-17T02:29:39Z",
+            "category": "vulnerability",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2133206826422571242",
+            "url": "https://x.com/i/status/2133206826422571242",
+            "title": "FortiWebパッチ済み脆弱性が攻撃対象に",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-16T14:25:15Z",
+            "summary": "最近パッチ適用されたFortiWeb脆弱性が攻撃を受けている。影響はウェブアプリケーションのセキュリティバイパス。",
+            "quote": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+            "tags": [
+              "FortiWeb",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-17T02:29:39Z",
+            "category": "vulnerability",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2133178569547202867",
+            "url": "https://x.com/i/status/2133178569547202867",
+            "title": "Trend Micro、NemesIIS脆弱性でハッキング被害",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-16T12:32:58Z",
+            "summary": "NemesIIS脆弱性によりTrend Microがハッキング被害。CVE-2026-142748関連の攻撃確認。",
+            "quote": "Trend Micro Hacked via NemesIIS Vulnerability",
+            "tags": [
+              "CVE-2026-142748",
+              "Trend Micro",
+              "incident"
+            ],
+            "collected_at": "2026-12-17T02:29:39Z",
+            "category": "incident",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2133223123050774581",
+            "url": "https://x.com/i/status/2133223123050774581",
+            "title": "Pendlockマルウェア、Rust製でサンドボックス回避",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-16T15:30:00Z",
+            "summary": "RustベースのPendlockバックドアがUKとItalyで検出。特定マシンにロックされサンドボックス分析を回避。",
+            "quote": "🛑 New malware won’t run unless hackers approve your computer.",
+            "tags": [
+              "Pendlock",
+              "malware",
+              "Rust"
+            ],
+            "collected_at": "2026-12-17T02:29:39Z",
+            "category": "campaign",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2133098700943872408",
+            "url": "https://x.com/i/status/2133098700943872408",
+            "title": "RandReaper UEFIワイパー、マルウェアキャンペーン",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-16T07:15:36Z",
+            "summary": "イラン系ハッカーがイスラエル防衛関連企業をRandReaperで標的。RustベースのUEFIワイパーでディスク全消去。",
+            "quote": "‼️ NEW: Malware designed to destroy data before the OS even loads.",
+            "tags": [
+              "RandReaper",
+              "UEFI",
+              "wiper"
+            ],
+            "collected_at": "2026-12-17T02:29:39Z",
+            "category": "campaign",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      }
+    }
+  ]
+}
