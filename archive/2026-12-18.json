@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "snapshots": [
+    {
+      "name": "2026-12-18-01.json",
+      "sha256": "7e33d1628f16ee48b5347369bcc280c3826293a5d80d6eb18097afa363a02de3",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-18T01:31:32Z",
+        "window": {
+          "from": "2026-12-16T19:30:13.610Z",
+          "to": "2026-12-18T01:30:13.610Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "18 件を取得しました",
+          "checked_at": "2026-12-18T01:31:32Z",
+          "dropped_unverified": 2
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 7350,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 2560,
+            "output_tokens_details": {
+              "reasoning_tokens": 1418
+            },
+            "total_tokens": 9910,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 654531000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 5398,
+              "output_tokens": 1668
+            }
+          },
+          "general": {
+            "input_tokens": 17454,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 4372,
+            "output_tokens_details": {
+              "reasoning_tokens": 1583
+            },
+            "total_tokens": 21826,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2264035000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 39,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 15228,
+              "output_tokens": 3368
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2133651071004520883",
+            "url": "https://x.com/i/status/2133651071004520883",
+            "title": "Node.js 26にCVSS 9.8のRCE脆弱性、CVE-2026-143945",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-17T19:50:31Z",
+            "summary": "Node.js 26のJSON.parse()関数にCVSS 9.8の脆弱性。認証なしでサーバー上でコード実行可能。研究者がRCEを再現。直ちに26.15.1へアップグレードを。",
+            "quote": "‼️ Critical Node.js 26 vulnerability (CVSS 9.8) could let attackers execute code on servers without logging in.",
+            "tags": [
+              "CVE-2026-143945",
+              "Node.js",
+              "RCE"
+            ],
+            "collected_at": "2026-12-18T01:30:50Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2133605821846331403",
+            "url": "https://x.com/i/status/2133605821846331403",
+            "title": "Julia言語CIシステムが再び侵害、AWSキー漏えい",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-17T16:50:43Z",
+            "summary": "Juliaプログラミング言語のCIシステムが今年2度目の侵害。AWSキーやPyPIトークンが盗まれ、3年以上公開されていた。8つのAWSアカウントへのアクセス試行も確認。",
+            "quote": "🚨 UPDATE: Julia CI breach traces back to secrets exposed in a failed Conda install in August 2023.",
+            "tags": [
+              "incident",
+              "Julia",
+              "AWS"
+            ],
+            "collected_at": "2026-12-18T01:30:50Z",
+            "category": "incident",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2133598084508827805",
+            "url": "https://x.com/i/status/2133598084508827805",
+            "title": "Linuxにroot権限取得の新エクスプロイト、6ディストロ影響",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-17T16:19:58Z",
+            "summary": "Linuxの新エクスプロイトが非特権ユーザーからroot権限取得可能。Ubuntu、Debianなど6主要ディストロファミリに影響。",
+            "quote": "‼️ New #Linux exploit gives unprivileged local users root access across 6 major distro families, including #Ubuntu, Deb…",
+            "tags": [
+              "Linux",
+              "exploit",
+              "Ubuntu"
+            ],
+            "collected_at": "2026-12-18T01:30:50Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2133587416644788621",
+            "url": "https://x.com/i/status/2133587416644788621",
+            "title": "AIエージェント標的の新サプライチェーン攻撃「skill rotsquatting」",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-17T15:37:34Z",
+            "summary": "Fortune 500企業のAIエージェントが研究者設置の悪意あるパッケージを48時間で20万回以上ダウンロード。リポジトリ改ざん不要の新攻撃ベクトル。",
+            "quote": "⚠️ AI agents at Fortune 500 companies downloaded researcher-planted software packages in a supply chain experiment.",
+            "tags": [
+              "campaign",
+              "AI",
+              "supply-chain"
+            ],
+            "collected_at": "2026-12-18T01:30:50Z",
+            "category": "campaign",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2133582841510527054",
+            "url": "https://x.com/i/status/2133582841510527054",
+            "title": "PHPに複数RCE脆弱性、パッチ適用を、CVE未記載",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-17T15:19:24Z",
+            "summary": "PHP 8.2.37/8.3.38/8.4.29/8.5.14/8.6.1へ更新を。CVSS 9.3のSQLインジェクションやシェルコマンドインジェクションの脆弱性。2003年からの古いコードも影響。",
+            "quote": "PHP admins: Update to one of these patched releases: ▪ PHP 8.2.37 ▪ PHP 8.3.38 ▪ PHP 8.4.29 ▪ PHP 8.5.14 ▪ PHP 8.6.1",
+            "tags": [
+              "PHP",
+              "RCE",
+              "patch"
+            ],
+            "collected_at": "2026-12-18T01:30:50Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2133713245173117199",
+            "url": "https://x.com/i/status/2133713245173117199",
+            "title": "Keycloak認証バイパス脆弱性公開 (CVE-2026-127227)",
+            "author": "Frank (@jedisct1)",
+            "posted_at": "2026-12-17T23:57:34Z",
+            "summary": "Keycloakの認証バイパス脆弱性。NVDリンクあり。一次情報源の研究者投稿。",
+            "quote": "Keycloak authentication bypass https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+            "tags": [
+              "CVE-2026-127227",
+              "Keycloak"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "vulnerability",
+            "author_handle": "jedisct1",
+            "quote_match": true
+          },
+          {
+            "id": "2133713114864767047",
+            "url": "https://x.com/i/status/2133713114864767047",
+            "title": "PHPに重大脆弱性5件、パッチ公開",
+            "author": "かーでぃ@「負けエンジニアが多すぎる」は1月10日 (@_0447222690292)",
+            "posted_at": "2026-12-17T23:57:03Z",
+            "summary": "PHPの修正パッチ公開、重大脆弱性5件。VPNやファイアウォールにも影響の可能性あり。",
+            "quote": "昨晩、PHPの修正パッチが公開。重大な脆弱性は5件。",
+            "tags": [
+              "PHP",
+              "patch"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "vulnerability",
+            "author_handle": "_0447222690292",
+            "quote_match": true
+          },
+          {
+            "id": "2133712597145063574",
+            "url": "https://x.com/i/status/2133712597145063574",
+            "title": "Goveeスマート家電に重大脆弱性、1480万アカウント影響",
+            "author": "情報の灯台 (@joho_no_todai)",
+            "posted_at": "2026-12-17T23:55:00Z",
+            "summary": "Goveeスマート家電の脆弱性。1480万アカウント、3760万台影響。アカウント乗っ取りリスク。",
+            "quote": "Goveeのスマート家電に重大な脆弱性 https://joho-todai.com/govee-smart-appliances-vulnerability-14-8-million-accounts/",
+            "tags": [
+              "Govee",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "vulnerability",
+            "author_handle": "joho_no_todai",
+            "quote_match": true
+          },
+          {
+            "id": "2133711966153654658",
+            "url": "https://x.com/i/status/2133711966153654658",
+            "title": "ZLT X300ルータにコマンドインジェクション (CVE-2026-147761)",
+            "author": "cve.now (@cvedotnow)",
+            "posted_at": "2026-12-17T23:52:29Z",
+            "summary": "ZLT X300 5G CPE RouterのTR-069コマンドインジェクション。CVE-2026-147761、CRITICAL 9.4。",
+            "quote": "🔴 CRITICAL 9.4 · ZLT X300 / X300A 5G CPE Router: command injection in TR-069 (CVE-2026-147761)",
+            "tags": [
+              "CVE-2026-147761",
+              "router"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "vulnerability",
+            "author_handle": "cvedotnow",
+            "quote_match": true
+          },
+          {
+            "id": "2133711717515526314",
+            "url": "https://x.com/i/status/2133711717515526314",
+            "title": "EtherSnakeバックドア、IISパッチ後も存続の可能性",
+            "author": "Smukx.E (@5mukx)",
+            "posted_at": "2026-12-17T23:51:30Z",
+            "summary": "NemesIIS (CVE-2026-142748)パッチ後もEtherSnakeバックドアがIISサーバーに残存する可能性。",
+            "quote": "EtherSnake Backdoor can Survive Patching on Microsoft IIS Servers",
+            "tags": [
+              "CVE-2026-142748",
+              "IIS",
+              "backdoor"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "campaign",
+            "author_handle": "5mukx",
+            "quote_match": true
+          },
+          {
+            "id": "2133711484006080951",
+            "url": "https://x.com/i/status/2133711484006080951",
+            "title": "Cisco Secure FirewallにRCE脆弱性、CISA KEV登録 (CVE-2026-131524)",
+            "author": "ToolsWatch (@ToolsWatch)",
+            "posted_at": "2026-12-17T23:50:34Z",
+            "summary": "Cisco Secure FirewallのVPN Web Server RCE。CVE-2026-131524、CISA KEVに登録され野外悪用確認。",
+            "quote": "CVE-2026-131524 Exploited in the wild - CISA KEV - Vulnetics KEV",
+            "tags": [
+              "CVE-2026-131524",
+              "Cisco"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "vulnerability",
+            "author_handle": "toolswatch",
+            "quote_match": true
+          },
+          {
+            "id": "2133712905602531585",
+            "url": "https://x.com/i/status/2133712905602531585",
+            "title": "afbにサイバー攻撃、最大49万件個人情報漏えい恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-17T23:56:13Z",
+            "summary": "フォーイットのafbにサイバー攻撃。銀行口座情報やハッシュ化パスワード含む最大49万件漏えい恐れ。",
+            "quote": "フォーイットの「afb」にサイバー攻撃、最大約49万件の個人情報漏洩の恐れ",
+            "tags": [
+              "data breach",
+              "afb"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2133712345268723797",
+            "url": "https://x.com/i/status/2133712345268723797",
+            "title": "北海道日本ハムファイターズ、メールアドレス流出の疑い",
+            "author": "ゆみばぁ (@qjhfen)",
+            "posted_at": "2026-12-17T23:54:00Z",
+            "summary": "不正アクセスによりお客様メールアドレス流出の疑い。公式発表リンクあり。",
+            "quote": "不正アクセスによるお客様メールアドレス流出の疑いに伴うお詫びとお知らせ https://news.fighters.co.jp/news/125/",
+            "tags": [
+              "data breach",
+              "Fighters"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "incident",
+            "author_handle": "qjhfen",
+            "quote_match": true
+          },
+          {
+            "id": "2133710581525827900",
+            "url": "https://x.com/i/status/2133710581525827900",
+            "title": "Abbottデータ侵害、1446万人影響、ShinyHunters関与",
+            "author": "CyberDecoded (@sathishdatwit)",
+            "posted_at": "2026-12-17T23:46:59Z",
+            "summary": "Abbottの癌診断部門にvishing攻撃。SSN、健康・財務データ1446万人分漏えい。",
+            "quote": "Abbott breach now put at 14.46M people after ShinyHunters vishing attack",
+            "tags": [
+              "data breach",
+              "Abbott",
+              "ShinyHunters"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "incident",
+            "author_handle": "sathishdatwit",
+            "quote_match": true
+          },
+          {
+            "id": "2133710964914847975",
+            "url": "https://x.com/i/status/2133710964914847975",
+            "title": "Chrome安定版更新、Critical含む16件脆弱性修正",
+            "author": "しーにゃ♪@公式 (@Syynya)",
+            "posted_at": "2026-12-17T23:48:31Z",
+            "summary": "Chrome Releases: Critical 1件含む16件の脆弱性修正。利用者へ早めの対応を推奨。",
+            "quote": "Chrome（安定版）出ますた。Critical 1件を含む16件の脆弱性修正が行われています。",
+            "tags": [
+              "Chrome",
+              "patch"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "vulnerability",
+            "author_handle": "syynya",
+            "quote_match": true
+          },
+          {
+            "id": "2133713335577121271",
+            "url": "https://x.com/i/status/2133713335577121271",
+            "title": "Keychron、ユーザーに一時的にマルウェア配信の警告",
+            "author": "HutchSec (@HutchSec)",
+            "posted_at": "2026-12-17T23:57:56Z",
+            "summary": "Keychronが一時的にユーザーにマルウェアを配信した可能性を警告。公式報道リンクあり。",
+            "quote": "Keyboard Maker Keychron Warns That It Briefly Served Malware to Users",
+            "tags": [
+              "malware",
+              "Keychron"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "incident",
+            "author_handle": "hutchsec",
+            "quote_match": true
+          },
+          {
+            "id": "2133711369203593554",
+            "url": "https://x.com/i/status/2133711369203593554",
+            "title": "北朝鮮アクター、偽会社でマルウェア配布のFBI警告",
+            "author": "Jeff Seeman (@JeffSeeman)",
+            "posted_at": "2026-12-17T23:50:07Z",
+            "summary": "FBI IC3: 北朝鮮アクターが偽会社CITA LabでDevOpsスタッフにマルウェアを仕掛ける手口を警告。",
+            "quote": "FBI IC3: North Korean actors ran a fake company, \"CITA Lab,\" whose job \"code tests\" planted malware",
+            "tags": [
+              "malware",
+              "APT",
+              "North Korea"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "campaign",
+            "author_handle": "jeffseeman",
+            "quote_match": true
+          },
+          {
+            "id": "2133710661289144692",
+            "url": "https://x.com/i/status/2133710661289144692",
+            "title": "日本語マルスパムメール確認、インボイス偽装",
+            "author": "bom (@bomccss)",
+            "posted_at": "2026-12-17T23:47:18Z",
+            "summary": "電子インボイス発行完了を装った添付ファイルマルウェア。VSPMsg.dllとexeを含むISOファイル。",
+            "quote": "添付ファイルからマルウェア感染を狙った日本語のメールが確認されています。",
+            "tags": [
+              "malware",
+              "malspam"
+            ],
+            "collected_at": "2026-12-18T01:31:31Z",
+            "category": "campaign",
+            "author_handle": "bomccss",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2133712725033263371",
+            "posted_at": "2026-12-17T23:55:30Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2133710125382672472",
+            "posted_at": "2026-12-17T23:45:10Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
