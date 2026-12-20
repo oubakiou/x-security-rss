@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "date": "2026-12-19",
+  "snapshots": [
+    {
+      "name": "2026-12-19-01.json",
+      "sha256": "6d8465cc1e1f502e406a7cc8a21ff4297f57f438f49b42d3f804a5e9d779b595",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-19T01:21:17Z",
+        "window": {
+          "from": "2026-12-17T19:20:25.362Z",
+          "to": "2026-12-19T01:20:25.362Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "11 件を取得しました",
+          "checked_at": "2026-12-19T01:21:17Z",
+          "dropped_unverified": 3
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 8243,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 3106,
+            "output_tokens_details": {
+              "reasoning_tokens": 1597
+            },
+            "total_tokens": 11349,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 667247500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 6291,
+              "output_tokens": 1846
+            }
+          },
+          "general": {
+            "input_tokens": 16417,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 3120,
+            "output_tokens_details": {
+              "reasoning_tokens": 1291
+            },
+            "total_tokens": 19537,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2019772500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 35,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 14191,
+              "output_tokens": 2210
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2133969153111589117",
+            "url": "https://x.com/i/status/2133969153111589117",
+            "title": "Sambaに重大脆弱性2件含む15件修正、AD DC即時更新を",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-18T16:54:27Z",
+            "summary": "Sambaに未認証でドメイン認証情報を盗んだりroot権限のヒープ溢れを起こしたりできる重大欠陥2件を含む15件が修正された。AD DCとSMBサーバーは24時間以内の更新が求められる。CVE-2026-125632 (CVSS 9.8)、CVE-2026-135113 (CVSS 9.8)など。パッチ適用とサービス再起動を推奨。",
+            "quote": "Sambaに未認証でドメイン認証情報を盗んだり、root権限のヒープ溢れを起こしたりできる重大欠陥2件を含む15件が修正された。AD DCとSMBサーバーは24時間以内の更新が求められる。",
+            "tags": [
+              "CVE-2026-125632",
+              "CVE-2026-135113",
+              "Samba",
+              "Linux"
+            ],
+            "collected_at": "2026-12-19T01:20:52Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2133954124974797310",
+            "url": "https://x.com/i/status/2133954124974797310",
+            "title": "7-Zip ZSに5件の脆弱性、72時間以内の更新推奨",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-18T15:54:45Z",
+            "summary": "7-Zip ZSに細工した書庫でメモリ破壊や情報漏えい、コード実行まで招き得る脆弱性5件が見つかり、全件のPoC生成コードが公開された。CVE-2026-140112から140116まで。v1.5.7 R4以前で危険、更新推奨。標準7-Zipは影響なし。",
+            "quote": "7-Zip ZSに細工した書庫でメモリ破壊や情報漏えい、コード実行まで招き得る脆弱性5件が見つかり、全件のPoC生成コードが公開された。72時間以内の更新が勧められている。",
+            "tags": [
+              "CVE-2026-140112",
+              "CVE-2026-140113",
+              "7-Zip",
+              "Windows"
+            ],
+            "collected_at": "2026-12-19T01:20:52Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2133989421699518760",
+            "url": "https://x.com/i/status/2133989421699518760",
+            "title": "Rustベース新マルウェアSUOMIRAT、企業ネットワークに拡散",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-18T18:15:00Z",
+            "summary": "New Rust-based malware can spread across corporate networks. Dubbed SUOMIRAT, the backdoor is being deployed via ClickFix traps on compromised WordPress sites and comes equipped with worming capabilities. Researchers spotted beacon traffic from 170 IPs across 10 countries.",
+            "quote": "Dubbed SUOMIRAT, the backdoor is being deployed via ClickFix traps on compromised WordPress sites and comes equipped with worming capabilities.",
+            "tags": [
+              "SUOMIRAT",
+              "malware",
+              "Rust",
+              "ClickFix"
+            ],
+            "collected_at": "2026-12-19T01:20:52Z",
+            "category": "campaign",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2134056546581524856",
+            "url": "https://x.com/i/status/2134056546581524856",
+            "title": "Quest Diagnostics、245万人の健康データ漏洩",
+            "author": "BleepingComputer (@BleepinComputer)",
+            "posted_at": "2026-12-18T22:41:44Z",
+            "summary": "Quest Diagnostics breach exposes health data of 2.45 million patients。患者の健康データが漏洩した大規模インシデント。",
+            "quote": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+            "tags": [
+              "data breach",
+              "healthcare",
+              "Quest Diagnostics"
+            ],
+            "collected_at": "2026-12-19T01:20:52Z",
+            "category": "incident",
+            "author_handle": "bleepincomputer",
+            "quote_match": true
+          },
+          {
+            "id": "2133986385614848286",
+            "url": "https://x.com/i/status/2133986385614848286",
+            "title": "Abbott、1400万件超のデータ侵害とClass 1デバイスリコール",
+            "author": "Dark Reading (@DarkReading)",
+            "posted_at": "2026-12-18T18:02:56Z",
+            "summary": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall。1400万件超のデータ侵害が発生し、医療機器リコールも。",
+            "quote": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+            "tags": [
+              "data breach",
+              "Abbott",
+              "medical device"
+            ],
+            "collected_at": "2026-12-19T01:20:52Z",
+            "category": "incident",
+            "author_handle": "darkreading",
+            "quote_match": true
+          },
+          {
+            "id": "2133948032475697254",
+            "url": "https://x.com/i/status/2133948032475697254",
+            "title": "ファミマネットワークプリントアプリ不正アクセスで印刷情報漏洩の恐れ",
+            "author": "piyokango (@piyokango)",
+            "posted_at": "2026-12-18T15:30:32Z",
+            "summary": "「ファミマネットワークプリント」スマートフォンアプリにおける不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ。株式会社ファミリーマート発表。",
+            "quote": "「ファミマネットワークプリント」スマートフォンアプリにおける不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ",
+            "tags": [
+              "incident",
+              "data leak",
+              "FamilyMart"
+            ],
+            "collected_at": "2026-12-19T01:20:52Z",
+            "category": "incident",
+            "author_handle": "piyokango",
+            "quote_match": true
+          },
+          {
+            "id": "2134072171982901676",
+            "url": "https://x.com/i/status/2134072171982901676",
+            "title": "Mitel MiCollab CVE-2026-146868 積極的攻撃中",
+            "author": "SecAlerts (@SecAlertsCo)",
+            "posted_at": "2026-12-18T23:43:49Z",
+            "summary": "Mitel MiCollabにCVE-2026-146868 (CVSS 9.9)。認証ユーザーが悪意ファイルアップロード可能。CISA KEV掲載。パッチ適用を。",
+            "quote": "📁 Mitel MiCollab is under active attack. CVE-2026-146868 (CVSS 9.9) lets authenticated users upload malicious files via MiCollab Client Service, gaining full system control. CISA KEV-listed. Patch no…",
+            "tags": [
+              "CVE-2026-146868",
+              "Mitel",
+              "CISA KEV"
+            ],
+            "collected_at": "2026-12-19T01:21:17Z",
+            "category": "vulnerability",
+            "author_handle": "secalertsco",
+            "quote_match": true
+          },
+          {
+            "id": "2134072085303722312",
+            "url": "https://x.com/i/status/2134072085303722312",
+            "title": "django-helpdesk CVE-2026-152128 HIGH",
+            "author": "itsupport101 (@itsupport101com)",
+            "posted_at": "2026-12-18T23:43:28Z",
+            "summary": "django-helpdeskにCVE-2026-152128 (HIGH 8.1)。インターネット攻撃あり。修正: 2.4.1以降へ更新。",
+            "quote": "SECURITY ALERT | django-helpdesk\nHIGH 8.1 · CVE-2026-152128\n\nExploited now? Not reported\nInternet attack? Yes\nLogin needed? Yes\nFix available? Yes, update to 2.4.1 or later",
+            "tags": [
+              "CVE-2026-152128",
+              "django"
+            ],
+            "collected_at": "2026-12-19T01:21:17Z",
+            "category": "vulnerability",
+            "author_handle": "itsupport101com",
+            "quote_match": true
+          },
+          {
+            "id": "2134075318566887902",
+            "url": "https://x.com/i/status/2134075318566887902",
+            "title": "ファミマ印刷 最大36万件情報漏えい",
+            "author": "あたつか (@overwhelmed16)",
+            "posted_at": "2026-12-18T23:56:19Z",
+            "summary": "ファミマ印刷情報漏えいか。最大36万件。不正アクセス確認。",
+            "quote": "ファミマ印刷情報漏えいか　最大36万件、不正アクセス(共同通信)",
+            "tags": [
+              "情報漏えい",
+              "ファミマ"
+            ],
+            "collected_at": "2026-12-19T01:21:17Z",
+            "category": "incident",
+            "author_handle": "overwhelmed16",
+            "quote_match": true
+          },
+          {
+            "id": "2134075100001640941",
+            "url": "https://x.com/i/status/2134075100001640941",
+            "title": "東京科学大学 個人情報漏えいおそれ",
+            "author": "眠い大学職員 (@StaffSleepy)",
+            "posted_at": "2026-12-18T23:55:27Z",
+            "summary": "情報基盤への不正アクセスによる個人情報漏えいのおそれ（第二報）。",
+            "quote": "情報基盤への不正アクセスによる個人情報漏えいのおそれについて（第二報） | Science Tokyo - 東京科学大学",
+            "tags": [
+              "情報漏えい",
+              "東京科学大学"
+            ],
+            "collected_at": "2026-12-19T01:21:17Z",
+            "category": "incident",
+            "author_handle": "staffsleepy",
+            "quote_match": true
+          },
+          {
+            "id": "2134074563587923974",
+            "url": "https://x.com/i/status/2134074563587923974",
+            "title": "1Password ブラウザ拡張 サイドチャネル漏えい",
+            "author": "ScyScan (@ScyScan)",
+            "posted_at": "2026-12-18T23:53:19Z",
+            "summary": "1Passwordブラウザ拡張が保存メール・名前・カード桁を漏えい。パッチで一部修正済み。",
+            "quote": "1Password's browser extension leaks saved emails, names and card digits to any site you visit while the vault is open, by timing the autofill menu. The #1Password patch closed the card-digit and name…",
+            "tags": [
+              "1Password",
+              "side-channel"
+            ],
+            "collected_at": "2026-12-19T01:21:17Z",
+            "category": "vulnerability",
+            "author_handle": "scyscan",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2134073606787465651",
+            "posted_at": "2026-12-18T23:49:31Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2134075267538956518",
+            "posted_at": "2026-12-18T23:56:07Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2134075350481272926",
+            "posted_at": "2026-12-18T23:56:27Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
