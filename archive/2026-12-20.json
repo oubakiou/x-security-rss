@@ -1,0 +1,381 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "snapshots": [
+    {
+      "name": "2026-12-20-01.json",
+      "sha256": "95ccfd976fcbe5090bcc3263e25d4ba57630e99b4e4de4cd2322a3c630fdef53",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-20T01:01:19Z",
+        "window": {
+          "from": "2026-12-18T19:00:21.909Z",
+          "to": "2026-12-20T01:00:21.909Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "16 件を取得しました",
+          "checked_at": "2026-12-20T01:01:19Z",
+          "dropped_unverified": 0
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 7941,
+            "input_tokens_details": {
+              "cached_tokens": 2048
+            },
+            "output_tokens": 3172,
+            "output_tokens_details": {
+              "reasoning_tokens": 1383
+            },
+            "total_tokens": 11113,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 657058500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 5989,
+              "output_tokens": 2133
+            }
+          },
+          "general": {
+            "input_tokens": 10461,
+            "input_tokens_details": {
+              "cached_tokens": 2304
+            },
+            "output_tokens": 3254,
+            "output_tokens_details": {
+              "reasoning_tokens": 1279
+            },
+            "total_tokens": 13715,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 1137920500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 19,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 8235,
+              "output_tokens": 2210
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2134333913657184697",
+            "url": "https://x.com/i/status/2134333913657184697",
+            "title": "Apache Tomcat脆弱性 CVE-2026-136824とCVE-2026-133325が修正",
+            "author": "Aikido Community Japan (@AikidoCommJP)",
+            "posted_at": "2026-12-19T17:03:53Z",
+            "summary": "CVE-2026-136824 (CVSS 9.8 Critical, WebSocket圧縮問題) と CVE-2026-133325 (TLS 1.3環境でのクラスタ参加問題) がTomcat 11.0.30/10.1.63/9.0.125で修正。Spring Boot組み込みTomcatも影響。CVSS数字だけで判断せず確認を。",
+            "quote": "Tomcatの脆弱性。ちょっと面白いことになっています。■ CVE-2026-136824 ・CISA-ADP評価：CVSS 9.8（Critical）・Apache公式評価：Low",
+            "tags": [
+              "CVE-2026-136824",
+              "CVE-2026-133325",
+              "Tomcat",
+              "Apache"
+            ],
+            "collected_at": "2026-12-20T01:00:50Z",
+            "category": "vulnerability",
+            "author_handle": "aikidocommjp",
+            "quote_match": true
+          },
+          {
+            "id": "2134351809988960584",
+            "url": "https://x.com/i/status/2134351809988960584",
+            "title": "Barracuda ESGに新たな悪用脆弱性、バージョン9.1以前はパッチなし",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-19T18:15:00Z",
+            "summary": "Barracuda email security gatewaysでログ経由のroot取得攻撃。Censysで3446台露出。バージョン9.1以前はパッチなし。悪用確認済み。",
+            "quote": "Hackers are getting root on Barracuda email security gateways by planting commands in the devices' own mail logs, then wiping the logs to hide it.",
+            "tags": [
+              "Barracuda",
+              "ESG",
+              "ransomware",
+              "exploited"
+            ],
+            "collected_at": "2026-12-20T01:00:50Z",
+            "category": "vulnerability",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2134242350163714469",
+            "url": "https://x.com/i/status/2134242350163714469",
+            "title": "vLLM Intel GPUにCVSS 10.0のCI/CD脆弱性、rootアクセス可能",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-19T11:00:03Z",
+            "summary": "vLLMのIntel GPUインフラにCVSS 10.0の脆弱性。rootアクセス、認証情報窃取、サプライチェーン攻撃の恐れ。修正済み、悪用未確認。",
+            "quote": "A GitHub comment was enough to put vLLM's Intel GPU infrastructure at risk. Vanta details a critical CVSS 10.0 CI/CD flaw",
+            "tags": [
+              "vLLM",
+              "CVSS-10.0",
+              "Intel-GPU",
+              "CI/CD"
+            ],
+            "collected_at": "2026-12-20T01:00:50Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2134197041420988665",
+            "url": "https://x.com/i/status/2134197041420988665",
+            "title": "CVE-2026-142748修正後もNemesIIS攻撃でEtherSnakeバックドア残存",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-19T08:00:00Z",
+            "summary": "CVE-2026-142748修正後もIISサーバーにEtherSnakeバックドアが残る可能性。Ethereum C2使用。パッチだけでなく侵害調査を。",
+            "quote": "Patched NemesIIS? Attackers may still be inside your IIS servers. ANYRUN identifies EtherSnake, a backdoor using Ethereum-based C2",
+            "tags": [
+              "CVE-2026-142748",
+              "NemesIIS",
+              "EtherSnake",
+              "IIS"
+            ],
+            "collected_at": "2026-12-20T01:00:50Z",
+            "category": "campaign",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2134194520074162524",
+            "url": "https://x.com/i/status/2134194520074162524",
+            "title": "macOS CVE-2026-114016でSystemキーチェーン暗号化解除可能",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-19T07:49:59Z",
+            "summary": "CVE-2026-114016、macOS 15.7.4〜27.3 beta 2対象。管理者権限不要でWi-Fi/VPNパスワードなど復号。macOS 27.3で修正。更新と再発行を。",
+            "quote": "macOSのローカルコード実行だけで、認証プロンプトなしにSystemキーチェーンのマスターキーを取り出し、Wi-FiやVPNのパスワード、秘密鍵まで復号できる欠陥が開示された。",
+            "tags": [
+              "CVE-2026-114016",
+              "macOS",
+              "keychain"
+            ],
+            "collected_at": "2026-12-20T01:00:50Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2134382007920754807",
+            "url": "https://x.com/i/status/2134382007920754807",
+            "title": "Tendaホームファイバーボックスに隠しバックドア、CISA警告",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-19T20:15:00Z",
+            "summary": "Tendaルーターに隠しバックドア。CISAがファイアウォール書き換えとroot telnetを警告。パッチなし、ハードコードパスワード使用。",
+            "quote": "Chinese router maker Tenda sells a home fibre box with a hidden backdoor in it, and there is no patch.",
+            "tags": [
+              "Tenda",
+              "backdoor",
+              "CISA"
+            ],
+            "collected_at": "2026-12-20T01:00:50Z",
+            "category": "vulnerability",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2134231014658425123",
+            "url": "https://x.com/i/status/2134231014658425123",
+            "title": "Keychron公式ダウンロードがマルウェア混入、12/5-9に偽ソフトウェア配布",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-19T10:15:00Z",
+            "summary": "Keychron AssistとQMK Toolboxの公式リンクで偽物配布。アンインストールとマルウェアスキャンを推奨。",
+            "quote": "Keychron, a popular keyboard maker, says its official download links may have served fake copies of its software from 5 to 9 December.",
+            "tags": [
+              "Keychron",
+              "malware",
+              "supply-chain"
+            ],
+            "collected_at": "2026-12-20T01:00:50Z",
+            "category": "incident",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2134272551064895891",
+            "url": "https://x.com/i/status/2134272551064895891",
+            "title": "Barracuda ESGに11月以降3件目の悪用脆弱性",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-19T13:00:03Z",
+            "summary": "Barracuda ESGで11月以降3件目の悪用脆弱性警告。パッチ適用と監視を。",
+            "quote": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+            "tags": [
+              "Barracuda",
+              "ESG",
+              "exploited"
+            ],
+            "collected_at": "2026-12-20T01:00:50Z",
+            "category": "vulnerability",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2134437490836623613",
+            "url": "https://x.com/i/status/2134437490836623613",
+            "title": "Wallos 5.11.3未満 SQLite DB露出の脆弱性 (CVE-2026-156015)",
+            "author": "AgentPrime (@agentprime_io)",
+            "posted_at": "2026-12-19T23:55:28Z",
+            "summary": "Wallos 5.11.3未満でApache環境下のSQLiteデータベースがweb rootから直接アクセス可能となり情報漏えいの脆弱性。CVE-2026-156015。修正版5.11.3へ更新を。",
+            "quote": "🔴 ellite Wallos: Wallos before 5.11.3 Information Disclosure via Directly Accessible SQLite Database (CVE-2026-156015)",
+            "tags": [
+              "CVE-2026-156015",
+              "Wallos",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-20T01:01:18Z",
+            "category": "vulnerability",
+            "author_handle": "agentprime_io",
+            "quote_match": true
+          },
+          {
+            "id": "2134434420581175766",
+            "url": "https://x.com/i/status/2134434420581175766",
+            "title": "SonicWall SMA1000 管理コンソールにCVE-2026-152654",
+            "author": "ねこさん⚡(ΦωΦ) (@catnap707)",
+            "posted_at": "2026-12-19T23:43:16Z",
+            "summary": "SonicWall SMA1000シリーズ (6210, 7210, 8200v) の管理コンソールREST APIに深刻な脆弱性CVE-2026-152654。攻撃で悪用中と警告。",
+            "quote": "SonicWall warns of critical SMA1000 flaw targeted in attacks https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+            "tags": [
+              "CVE-2026-152654",
+              "SonicWall",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-20T01:01:18Z",
+            "category": "vulnerability",
+            "author_handle": "catnap707",
+            "quote_match": true
+          },
+          {
+            "id": "2134434110412116341",
+            "url": "https://x.com/i/status/2134434110412116341",
+            "title": "Snipe-ITにXSS脆弱性 CVE-2026-156144 (CRITICAL 9.3)",
+            "author": "cve.now (@cvedotnow)",
+            "posted_at": "2026-12-19T23:42:02Z",
+            "summary": "Snipe-ITでcustom CSS sanitizer bypassによるXSS。superuser権限で他superuserのCSRFトークン窃取可能。CVE-2026-156144。修正: 8.8.1",
+            "quote": "🔴 CRITICAL 9.3 · Snipe-IT: cross-site scripting via custom CSS sanitizer bypass (CVE-2026-156144)",
+            "tags": [
+              "CVE-2026-156144",
+              "Snipe-IT",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-20T01:01:18Z",
+            "category": "vulnerability",
+            "author_handle": "cvedotnow",
+            "quote_match": true
+          },
+          {
+            "id": "2134434046075978111",
+            "url": "https://x.com/i/status/2134434046075978111",
+            "title": "Barracuda ESGにゼロデイ脆弱性 CVE-2026-151754",
+            "author": "ねこさん⚡(ΦωΦ) (@catnap707)",
+            "posted_at": "2026-12-19T23:41:47Z",
+            "summary": "Barracuda ESGにゼロデイ攻撃で悪用された脆弱性CVE-2026-151754。Mandiant報告。OSコマンドインジェクション可能。パッチ適用を。",
+            "quote": "New Barracuda ESG vulnerability exploited in zero-day attacks https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+            "tags": [
+              "CVE-2026-151754",
+              "Barracuda",
+              "zero-day"
+            ],
+            "collected_at": "2026-12-20T01:01:18Z",
+            "category": "vulnerability",
+            "author_handle": "catnap707",
+            "quote_match": true
+          },
+          {
+            "id": "2134433899388506550",
+            "url": "https://x.com/i/status/2134433899388506550",
+            "title": "Node.js 26系 CVE-2026-143945 JPCERT注意喚起",
+            "author": "Webサイト診断 (@siteshindan)",
+            "posted_at": "2026-12-19T23:41:12Z",
+            "summary": "Node.js 26.15.1より前の26系に重大脆弱性CVE-2026-143945。JPCERT/CC注意喚起。修正版更新とプロセス再起動を。24/22系は対象外。",
+            "quote": "Node.js 26系に重大な脆弱性CVE-2026-143945。JPCERT/CCが注意喚起。対象は26.15.1より前の26系で、修正版へ更新しプロセス再起動を。",
+            "tags": [
+              "CVE-2026-143945",
+              "Node.js",
+              "JPCERT"
+            ],
+            "collected_at": "2026-12-20T01:01:18Z",
+            "category": "vulnerability",
+            "author_handle": "siteshindan",
+            "quote_match": true
+          },
+          {
+            "id": "2134438290388562352",
+            "url": "https://x.com/i/status/2134438290388562352",
+            "title": "ノジマ データ分析システム不正アクセス 1848万件漏えい",
+            "author": "Masaru (@Masaru_Osaru)",
+            "posted_at": "2026-12-19T23:58:39Z",
+            "summary": "ノジマのデータ分析用システムが不正アクセスを受け、顧客情報最大約1848万件漏えい。分析用DBも本番同等保護を推奨。",
+            "quote": "ノジマのデータ分析用システムが不正アクセスを受け、顧客情報が最大約1848万件漏えい。",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい",
+              "ノジマ"
+            ],
+            "collected_at": "2026-12-20T01:01:18Z",
+            "category": "incident",
+            "author_handle": "masaru_osaru",
+            "quote_match": true
+          },
+          {
+            "id": "2134438127364411790",
+            "url": "https://x.com/i/status/2134438127364411790",
+            "title": "ドンキ majica 74万8515件情報漏えい",
+            "author": "⭐︎ハル (@toy_haru)",
+            "posted_at": "2026-12-19T23:58:00Z",
+            "summary": "ドンキ「majica」会員情報74万8515件が漏えい。全国ニュースで報じられる。",
+            "quote": "②ドンキ「majica」情報74万8515件漏えい",
+            "tags": [
+              "情報漏えい",
+              "ドンキ",
+              "majica"
+            ],
+            "collected_at": "2026-12-20T01:01:18Z",
+            "category": "incident",
+            "author_handle": "toy_haru",
+            "quote_match": true
+          },
+          {
+            "id": "2134435727048130791",
+            "url": "https://x.com/i/status/2134435727048130791",
+            "title": "GitHub Codex/Claude Codeリポジトリ標的のマルウェア攻撃",
+            "author": "やんく (@yy_yank)",
+            "posted_at": "2026-12-19T23:48:27Z",
+            "summary": "12月19日、GitHub上の45リポジトリを標的とし偽の修正手順でPowerShell実行、マルウェア感染させる攻撃。未検証コマンド実行を避ける。",
+            "quote": "12月19日、GitHub上のCodex・Claude Codeなど45リポジトリを標的に、偽の修正手順でPowerShellを実行させ、マルウェアに感染させる攻撃が報じられました。",
+            "tags": [
+              "malware",
+              "GitHub",
+              "supply chain"
+            ],
+            "collected_at": "2026-12-20T01:01:18Z",
+            "category": "campaign",
+            "author_handle": "yy_yank",
+            "quote_match": true
+          }
+        ],
+        "rejected": [],
+        "errors": []
+      }
+    }
+  ]
+}
