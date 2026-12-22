@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "snapshots": [
+    {
+      "name": "2026-12-21-01.json",
+      "sha256": "93d1d42a632b369ac7086c998862122f1882af3fa5bf7f00e25d00e3ce77cb09",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-21T01:19:06Z",
+        "window": {
+          "from": "2026-12-19T19:17:58.182Z",
+          "to": "2026-12-21T01:17:58.182Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "14 件を取得しました",
+          "checked_at": "2026-12-21T01:19:06Z",
+          "dropped_unverified": 4
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 7801,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 3196,
+            "output_tokens_details": {
+              "reasoning_tokens": 1511
+            },
+            "total_tokens": 10997,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 5,
+            "cost_in_usd_ticks": 663972500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 5,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 5849,
+              "output_tokens": 2109
+            }
+          },
+          "general": {
+            "input_tokens": 16451,
+            "input_tokens_details": {
+              "cached_tokens": 2560
+            },
+            "output_tokens": 3812,
+            "output_tokens_details": {
+              "reasoning_tokens": 1562
+            },
+            "total_tokens": 20263,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2274057500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 40,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 14225,
+              "output_tokens": 2803
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2134797559000600805",
+            "url": "https://x.com/i/status/2134797559000600805",
+            "title": "Dell System Updateに9件の脆弱性、CVE-2026-128955はCVSS 9.8",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-20T23:46:15Z",
+            "summary": "Dell System Updateに9件の脆弱性、CVE-2026-128955はCVSS 9.8　認証不要のリモートコード実行や任意ファイル削除の恐れ。パッチ適用を推奨。",
+            "quote": "Dell System Updateに9件の脆弱性、CVE-2026-128955はCVSS 9.8　認証不要のリモートコード実行や任意ファイル削除の恐れ",
+            "tags": [
+              "CVE-2026-128955",
+              "Dell",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-21T01:18:26Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2134777408305963078",
+            "url": "https://x.com/i/status/2134777408305963078",
+            "title": "7-Zip ZSに5件の脆弱性、PoC公開で任意コード実行の恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-20T22:26:11Z",
+            "summary": "7-Zipの派生版「7-Zip ZS」に5件の脆弱性、PoCが公開　任意コード実行やメモリ内の情報漏洩の恐れ。CVE-2026-140112を含む。",
+            "quote": "7-Zipの派生版「7-Zip ZS」に5件の脆弱性、PoCが公開　任意コード実行やメモリ内の情報漏洩の恐れ",
+            "tags": [
+              "CVE-2026-140112",
+              "7-Zip",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-21T01:18:26Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2134776961436471544",
+            "url": "https://x.com/i/status/2134776961436471544",
+            "title": "Microsoft NemesIIS（CVE-2026-142748）が日本で悪用確認",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-20T22:24:24Z",
+            "summary": "更新：Microsoftの重大な脆弱性「NemesIIS（CVE-2026-142748）」が日本国内でも公開2日でサイバー攻撃に悪用。国内被害まとめ。",
+            "quote": "更新：Microsoftの重大な脆弱性「NemesIIS（CVE-2026-142748）」が日本国内でも公開2日でサイバー攻撃に悪用",
+            "tags": [
+              "CVE-2026-142748",
+              "Microsoft",
+              "KEV"
+            ],
+            "collected_at": "2026-12-21T01:18:26Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2134763571301204244",
+            "url": "https://x.com/i/status/2134763571301204244",
+            "title": "Next.jsの脆弱性8件を修正、DoSや情報流出の恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-20T21:31:12Z",
+            "summary": "Next.jsの脆弱性8件を修正、認証不要のDoSや認証情報・暗号鍵流出の恐れ（CVE-2026-154801ほか）。パッチ適用を。",
+            "quote": "Next.jsの脆弱性8件を修正、認証不要のDoSや認証情報・暗号鍵流出の恐れ（CVE-2026-154801ほか）",
+            "tags": [
+              "CVE-2026-154801",
+              "Next.js",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-21T01:18:26Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2134782891972583442",
+            "url": "https://x.com/i/status/2134782891972583442",
+            "title": "サントリー、外部クラウド攻撃で116,677名分個人情報漏洩",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-20T22:47:58Z",
+            "summary": "サントリー、外部クラウドへのサイバー攻撃で延べ116,677名分の個人情報が漏洩　調査完了、認証管理を強化。",
+            "quote": "サントリー、外部クラウドへのサイバー攻撃で延べ116,677名分の個人情報が漏洩　調査完了、認証管理を強化",
+            "tags": [
+              "data breach",
+              "ransomware"
+            ],
+            "collected_at": "2026-12-21T01:18:26Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2134767348733395256",
+            "url": "https://x.com/i/status/2134767348733395256",
+            "title": "セコムグループのパスコにNemesIIS悪用で情報漏洩の恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-20T21:46:12Z",
+            "summary": "セコムグループのパスコにサイバー攻撃、NemesIISの悪用で個人情報漏洩の恐れ　自治体・法人向け2サービスを停止。",
+            "quote": "セコムグループのパスコにサイバー攻撃、NemesIISの悪用で個人情報漏洩の恐れ　自治体・法人向け2サービスを停止",
+            "tags": [
+              "CVE-2026-142748",
+              "incident"
+            ],
+            "collected_at": "2026-12-21T01:18:26Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2134680224767889568",
+            "url": "https://x.com/i/status/2134680224767889568",
+            "title": "Deloitte Breach Affects 390k",
+            "author": "SecurityWeek (@SecurityWeek)",
+            "posted_at": "2026-12-20T16:00:00Z",
+            "summary": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft。",
+            "quote": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+            "tags": [
+              "data breach"
+            ],
+            "collected_at": "2026-12-21T01:18:26Z",
+            "category": "incident",
+            "author_handle": "securityweek",
+            "quote_match": true
+          },
+          {
+            "id": "2134608501674856805",
+            "url": "https://x.com/i/status/2134608501674856805",
+            "title": "Poland ransomware hit fuel giant Orlen",
+            "author": "International Cyber Digest (@IntCyberDigest)",
+            "posted_at": "2026-12-20T11:15:00Z",
+            "summary": "Poland put state institutions on heightened cyber alert after ransomware hit fuel giant Orlen and disrupted payments at 130 stations.",
+            "quote": "Poland put state institutions on heightened cyber alert after ransomware hit fuel giant Orlen and disrupted payments at 130 stations.",
+            "tags": [
+              "ransomware",
+              "Poland"
+            ],
+            "collected_at": "2026-12-21T01:18:26Z",
+            "category": "incident",
+            "author_handle": "intcyberdigest",
+            "quote_match": true
+          },
+          {
+            "id": "2134819780834259157",
+            "url": "https://x.com/i/status/2134819780834259157",
+            "title": "Barracuda ESGにCVE-2026-151754、悪用確認・パッチ適用を",
+            "author": "Nicholas Martin (@ndgmlondon)",
+            "posted_at": "2026-12-21T01:14:33Z",
+            "summary": "Barracuda Email Security Gatewayの重大脆弱性CVE-2026-151754が実際に悪用されている。11月のパッチでは未対応で、BNSF-40690の適用を確認し、侵害の有無をチェックする必要がある。",
+            "quote": "Barracuda ESG critical flaw is exploited; patch and check for compromise (CVE-2026-151754).",
+            "tags": [
+              "CVE-2026-151754",
+              "Barracuda",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-21T01:19:04Z",
+            "category": "vulnerability",
+            "author_handle": "ndgmlondon",
+            "quote_match": true
+          },
+          {
+            "id": "2134819386355552268",
+            "url": "https://x.com/i/status/2134819386355552268",
+            "title": "TOTOLINK A3700RにCVE-2026-156232、未認証ファイルアップロード",
+            "author": "cve.now (@cvedotnow)",
+            "posted_at": "2026-12-21T01:12:59Z",
+            "summary": "TOTOLINK A3700RでUploadCustomModuleの未認証ファイルアップロード脆弱性CVE-2026-156232が公表。ログイン不要で任意ファイルのアップロードが可能。",
+            "quote": "🔴 CRITICAL 9.3 · TOTOLINK A3700R: unauthenticated file upload in UploadCustomModule (CVE-2026-156232)",
+            "tags": [
+              "CVE-2026-156232",
+              "TOTOLINK",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-21T01:19:04Z",
+            "category": "vulnerability",
+            "author_handle": "cvedotnow",
+            "quote_match": true
+          },
+          {
+            "id": "2134820458214420799",
+            "url": "https://x.com/i/status/2134820458214420799",
+            "title": "富士急トラベル、不正アクセスで申込者情報漏えいの可能性",
+            "author": "【公式】 KEYRING｜情報漏洩速報 (@keyring_media)",
+            "posted_at": "2026-12-21T01:17:14Z",
+            "summary": "富士急グループの旅行会社「富士急トラベル」で、旅行予約システムへの不正アクセスにより、申込者名・電話番号などが漏えいした可能性。",
+            "quote": "富士急グループの旅行会社「富士急トラベル」で、旅行予約システムへの不正アクセスにより、申込者名・電話番号などが漏洩した可能性。",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい",
+              "富士急"
+            ],
+            "collected_at": "2026-12-21T01:19:04Z",
+            "category": "incident",
+            "author_handle": "keyring_media",
+            "quote_match": true
+          },
+          {
+            "id": "2134819984559972803",
+            "url": "https://x.com/i/status/2134819984559972803",
+            "title": "津エアポートライン、不正アクセスで317512件漏えいの可能性",
+            "author": "【公式】 KEYRING｜情報漏洩速報 (@keyring_media)",
+            "posted_at": "2026-12-21T01:15:22Z",
+            "summary": "中部国際空港と津を結ぶ高速船の津エアポートラインで、予約システムの委託先への不正アクセスにより、氏名など317,512件が漏えいした可能性。",
+            "quote": "中部国際空港と津を結ぶ高速船の津エアポートラインで、予約システムの委託先への不正アクセスにより、氏名など317,512件が漏洩した可能性。",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-21T01:19:04Z",
+            "category": "incident",
+            "author_handle": "keyring_media",
+            "quote_match": true
+          },
+          {
+            "id": "2134819679252451574",
+            "url": "https://x.com/i/status/2134819679252451574",
+            "title": "SBIネオバンキングシステム、不正アクセスで利用者情報漏えい",
+            "author": "【公式】 KEYRING｜情報漏洩速報 (@keyring_media)",
+            "posted_at": "2026-12-21T01:14:09Z",
+            "summary": "地方銀行などのバンキングアプリを手がけるSBIネオバンキングシステムで、不正アクセスにより利用者の氏名・口座番号などが漏えい。",
+            "quote": "地方銀行などのバンキングアプリを手がけるSBIネオバンキングシステムで、不正アクセスにより利用者の氏名・口座番号などが漏洩。",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい",
+              "SBI"
+            ],
+            "collected_at": "2026-12-21T01:19:04Z",
+            "category": "incident",
+            "author_handle": "keyring_media",
+            "quote_match": true
+          },
+          {
+            "id": "2134818928215879723",
+            "url": "https://x.com/i/status/2134818928215879723",
+            "title": "TrojanPony、AIソフトウェアサプライチェーンを悪用したマルウェア",
+            "author": "Antonio Calderón (@l0rdmalware)",
+            "posted_at": "2026-12-21T01:11:10Z",
+            "summary": "PolySwarmがTrojanPonyを詳細に分析。499の500 forksがMopsStealerローダーを配信し、AIエージェントの偽スキルやNotepad++のDLLサイドローディングを使用。",
+            "quote": "PolySwarm detalla TrojanPony: 499 de 500 forks en GitHub siguieron sirviendo el cargador de MopsStealer tras borrar la cuenta original, usando skills falsas de agentes de IA y DLL sideloading en Note…",
+            "tags": [
+              "malware",
+              "supply chain",
+              "TrojanPony"
+            ],
+            "collected_at": "2026-12-21T01:19:04Z",
+            "category": "campaign",
+            "author_handle": "l0rdmalware",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "general",
+            "reason": "not_cited",
+            "id": "2134819650528331907",
+            "posted_at": "2026-12-21T01:14:02Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2134819097770619014",
+            "posted_at": "2026-12-21T01:11:50Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2134817940071682377",
+            "posted_at": "2026-12-21T01:07:14Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2134820150528331907",
+            "posted_at": "2026-12-21T01:16:01Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
