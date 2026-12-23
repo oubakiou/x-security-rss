@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "date": "2026-12-22",
+  "snapshots": [
+    {
+      "name": "2026-12-22-03.json",
+      "sha256": "072e0405194272ac72f43d4eeb31b28f373b43b4bceb4b607ade0a9fd11ecf12",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-22T03:21:42Z",
+        "window": {
+          "from": "2026-12-20T21:21:03.755Z",
+          "to": "2026-12-22T03:21:03.755Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "3 件を取得しました",
+          "checked_at": "2026-12-22T03:21:42Z",
+          "dropped_unverified": 3
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 5033,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 1251,
+            "output_tokens_details": {
+              "reasoning_tokens": 1043
+            },
+            "total_tokens": 6284,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 5,
+            "cost_in_usd_ticks": 92843500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 5,
+              "x_posts_fetched": 0,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 3081,
+              "output_tokens": 168
+            }
+          },
+          "general": {
+            "input_tokens": 20534,
+            "input_tokens_details": {
+              "cached_tokens": 3328
+            },
+            "output_tokens": 2913,
+            "output_tokens_details": {
+              "reasoning_tokens": 1459
+            },
+            "total_tokens": 23447,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2144556000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 37,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 18308,
+              "output_tokens": 1724
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2135162670110445683",
+            "url": "https://x.com/i/status/2135162670110445683",
+            "title": "アップル、iOS 27.3.1配信開始 不正プログラム実行脆弱性修正",
+            "author": "シーラ・ラパーナ (@Ciela_Lapana919)",
+            "posted_at": "2026-12-21T23:57:04Z",
+            "summary": "アップルがiOS 27.3.1を配信開始。iPhoneで不正プログラムが実行される脆弱性を修正。影響はiOSユーザー全般で、即時アップデート推奨。",
+            "quote": "アップル、「iOS 27.3.1」配信開始　iPhoneで不正プログラムが実行される脆弱性修正",
+            "tags": [
+              "iOS",
+              "patch",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-22T03:21:41Z",
+            "category": "vulnerability",
+            "author_handle": "ciela_lapana919",
+            "quote_match": true
+          },
+          {
+            "id": "2135160387867988378",
+            "url": "https://x.com/i/status/2135160387867988378",
+            "title": "Apache Traffic Server複数脆弱性修正 Security NEXT報道",
+            "author": "nxf (@nxf_owl)",
+            "posted_at": "2026-12-21T23:48:00Z",
+            "summary": "プロキシサーバApache Traffic Serverが複数脆弱性を修正。Security NEXT報道。パッチ適用で影響緩和。",
+            "quote": "【セキュリティ ニュース】プロキシサーバ「Apache Traffic Server」が複数脆弱性を修正（1ページ目 / 全2ページ）：Security NEXT",
+            "tags": [
+              "Apache",
+              "patch",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-22T03:21:41Z",
+            "category": "vulnerability",
+            "author_handle": "nxf_owl",
+            "quote_match": true
+          },
+          {
+            "id": "2135161642287784084",
+            "url": "https://x.com/i/status/2135161642287784084",
+            "title": "ワークスアプリケーションズ不正アクセス 1万54件情報漏えい恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-21T23:52:59Z",
+            "summary": "ワークスアプリケーションズに不正アクセス、延べ1万54件の情報漏えい恐れ。HUE問い合わせ履歴も対象。公式発表に基づく報道。",
+            "quote": "ワークスアプリケーションズに不正アクセス、延べ1万54件の情報漏洩の恐れ　HUEの問い合わせ履歴も対象",
+            "tags": [
+              "data breach",
+              "incident",
+              "software"
+            ],
+            "collected_at": "2026-12-22T03:21:41Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2135162103019508167",
+            "posted_at": "2026-12-21T23:54:49Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2135161759980028170",
+            "posted_at": "2026-12-21T23:53:27Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2135160584626638867",
+            "posted_at": "2026-12-21T23:48:47Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
