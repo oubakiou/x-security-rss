@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "snapshots": [
+    {
+      "name": "2026-12-24-02.json",
+      "sha256": "62c830f0b49014135e7c949c756098eb13846deae2940a2b44ff986e96038d80",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-24T02:42:32Z",
+        "window": {
+          "from": "2026-12-22T20:41:16.946Z",
+          "to": "2026-12-24T02:41:16.946Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "12 件を取得しました",
+          "checked_at": "2026-12-24T02:42:32Z",
+          "dropped_unverified": 5
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 7930,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 3259,
+            "output_tokens_details": {
+              "reasoning_tokens": 1357
+            },
+            "total_tokens": 11189,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 679256000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 5978,
+              "output_tokens": 2216
+            }
+          },
+          "general": {
+            "input_tokens": 15551,
+            "input_tokens_details": {
+              "cached_tokens": 1536
+            },
+            "output_tokens": 4147,
+            "output_tokens_details": {
+              "reasoning_tokens": 1793
+            },
+            "total_tokens": 19698,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2081934500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 36,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 13325,
+              "output_tokens": 3053
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2135811170950873269",
+            "url": "https://x.com/i/status/2135811170950873269",
+            "title": "CISA、Movable TypeとQuantum CatDVの脆弱性をKEV追加",
+            "author": "CISA Cyber (@CISACyber)",
+            "posted_at": "2026-12-23T18:53:59Z",
+            "summary": "CISAがSix Apart Movable TypeのCVE-2026-125615とCVE-2026-144980、Quantum CatDV ServerのCVE-2026-156441とCVE-2026-156442をKEV Catalogに追加。組織はmitigationsを適用して保護を。",
+            "quote": "We added Six Apart Movable Type vulnerabilities CVE-2026-125615 & CVE-2026-144980 and Quantum CatDV Server vulnerabilities CVE-2026-156441 & CVE-2026-156442 to our KEV Catalog.",
+            "tags": [
+              "CVE-2026-125615",
+              "CVE-2026-144980",
+              "CVE-2026-156441",
+              "CVE-2026-156442",
+              "KEV"
+            ],
+            "collected_at": "2026-12-24T02:41:50Z",
+            "category": "vulnerability",
+            "author_handle": "cisacyber",
+            "quote_match": true
+          },
+          {
+            "id": "2135770180999643356",
+            "url": "https://x.com/i/status/2135770180999643356",
+            "title": "MongoDB Ops ManagerにCVSS 9.8の深刻な脆弱性",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-23T16:11:06Z",
+            "summary": "MongoDB Ops ManagerのCVE-2026-155101（CVSS 9.8）で、ログインなしに最高権限adminのパスワードリセットが可能。デフォルト設定が影響を受け、パッチは未公開。",
+            "quote": "Critical #MongoDB Ops Manager flaw (CVE-2026-155101, CVSS 9.8) lets attackers reset even the highest-privileged admin's password without logging in.",
+            "tags": [
+              "CVE-2026-155101",
+              "MongoDB"
+            ],
+            "collected_at": "2026-12-24T02:41:50Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2135869357540671717",
+            "url": "https://x.com/i/status/2135869357540671717",
+            "title": "LinuxカーネルTLS脆弱性CVE-2026-23240のPoC公開",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-23T22:45:12Z",
+            "summary": "LinuxカーネルのTLS脆弱性（CVE-2026-23240、CVSS 9.8）でroot権限昇格の恐れ。Ubuntu 24.04 LTSなどで未修正。PoC公開。",
+            "quote": "LinuxカーネルのTLS脆弱性（CVE-2026-23240）のPoC公開、CVSS 9.8　root権限昇格の恐れ、Ubuntu 24.04 LTSなどで未修正",
+            "tags": [
+              "CVE-2026-23240",
+              "Linux"
+            ],
+            "collected_at": "2026-12-24T02:41:50Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2135858036728377789",
+            "url": "https://x.com/i/status/2135858036728377789",
+            "title": "Apple iOS・macOSに通信傍受の脆弱性CVE-2026-114015",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-23T22:00:12Z",
+            "summary": "AppleのiOS・macOSに通信傍受の脆弱性（CVE-2026-114015、CVSS 8.1）。Claude CodeなどAIエージェント利用者も更新を推奨。",
+            "quote": "AppleのiOS・macOSに通信傍受の脆弱性（CVE-2026-114015、CVSS 8.1）　Claude CodeなどAIエージェントの利用者も更新を",
+            "tags": [
+              "CVE-2026-114015",
+              "iOS",
+              "macOS"
+            ],
+            "collected_at": "2026-12-24T02:41:50Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2135886994878382166",
+            "url": "https://x.com/i/status/2135886994878382166",
+            "title": "EC-CUBE 4系に設定不備悪用の不正アクセス注意",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-23T23:55:17Z",
+            "summary": "EC-CUBEで設定不備を悪用した不正アクセスの報告。4系に注意喚起、3系では認証回避の脆弱性（CVE-2026-154041）。",
+            "quote": "EC-CUBE、設定不備を悪用した不正アクセスの報告　4系に注意喚起、3系では認証回避の脆弱性（CVE-2026-154041）",
+            "tags": [
+              "CVE-2026-154041",
+              "EC-CUBE"
+            ],
+            "collected_at": "2026-12-24T02:41:50Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2135780520189657163",
+            "url": "https://x.com/i/status/2135780520189657163",
+            "title": "WA SyncマルウェアでWhatsAppアカウント乗っ取り",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-23T16:52:11Z",
+            "summary": "WA SyncマルウェアがWhatsApp Webセッション、ブラウザクッキー、パスワードを盗み、信頼できる連絡先に偽請求書を送付。パスワード・OTP不要で乗っ取り。",
+            "quote": "Hackers are hijacking WhatsApp accounts without a password, OTP, or QR scan. New WA Sync malware steals #WhatsApp Web sessions",
+            "tags": [
+              "WhatsApp",
+              "malware"
+            ],
+            "collected_at": "2026-12-24T02:41:50Z",
+            "category": "campaign",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2135887892673167731",
+            "url": "https://x.com/i/status/2135887892673167731",
+            "title": "Grafana SQL ExpressionsにCVE-2026-142621 RCE脆弱性",
+            "author": "NEXSIGHT (@NEXSIGHTNEWS)",
+            "posted_at": "2026-12-23T23:58:51Z",
+            "summary": "Grafanaの「SQL Expressions」に深刻度9.2の脆弱性CVE-2026-142621 — 閲覧権限の利用者だけでサーバーのメモリ破損とコード実行につながるおそれ。パッチ適用を推奨。",
+            "quote": "Grafanaの「SQL Expressions」に深刻度9.2の脆弱性CVE-2026-142621 — 閲覧権限の利用者だけでサーバーのメモリ破損とコード実行につながるおそれ",
+            "tags": [
+              "CVE-2026-142621",
+              "Grafana",
+              "RCE"
+            ],
+            "collected_at": "2026-12-24T02:42:31Z",
+            "category": "vulnerability",
+            "author_handle": "nexsightnews",
+            "quote_match": true
+          },
+          {
+            "id": "2135884663897960551",
+            "url": "https://x.com/i/status/2135884663897960551",
+            "title": "Cisco VPNにCVSS10.0の脆弱性 積極的に悪用中",
+            "author": "SmarterMSP (@SmarterMSP)",
+            "posted_at": "2026-12-23T23:46:01Z",
+            "summary": "A critical Cisco VPN flaw with a CVSS score of 10.0 is being actively exploited, potentially giving attackers root-level access to affected firewalls. パッチ適用を優先。",
+            "quote": "A critical Cisco VPN flaw with a CVSS score of 10.0 is being actively exploited, potentially giving attackers root-level access to affected firewalls.",
+            "tags": [
+              "Cisco",
+              "VPN",
+              "CVSS-10.0"
+            ],
+            "collected_at": "2026-12-24T02:42:31Z",
+            "category": "vulnerability",
+            "author_handle": "smartermsp",
+            "quote_match": true
+          },
+          {
+            "id": "2135887679019786730",
+            "url": "https://x.com/i/status/2135887679019786730",
+            "title": "カバー社 Notion AIで784件情報漏えいの可能性",
+            "author": "とと｜AI実践ラボ (@aitrylab)",
+            "posted_at": "2026-12-23T23:58:00Z",
+            "summary": "ホロライブ運営のカバーが、Notion AIで扱った延べ784件の情報に漏えいの可能性があると公表。対象者には順次連絡。パスワード要求に注意。",
+            "quote": "ホロライブ運営のカバーが、Notion AIで扱った延べ784件の情報に漏えいの可能性があると公表。対象者には順次連絡します。",
+            "tags": [
+              "NotionAI",
+              "情報漏えい",
+              "カバー"
+            ],
+            "collected_at": "2026-12-24T02:42:31Z",
+            "category": "incident",
+            "author_handle": "aitrylab",
+            "quote_match": true
+          },
+          {
+            "id": "2135884818390942035",
+            "url": "https://x.com/i/status/2135884818390942035",
+            "title": "NukeRATに新バージョン 3種確認 持続性強化",
+            "author": "CyberDecoded (@sathishdatwit)",
+            "posted_at": "2026-12-23T23:46:38Z",
+            "summary": "NukeRAT update: ReversingLabs found 3 modified versions, wess, insights and Vikot, adding persistence, credential theft, hidden VNC, a signed driver, UAC bypass and Dropbox C2.",
+            "quote": "NukeRAT update: ReversingLabs found 3 modified versions, wess, insights and Vikot, adding persistence, credential theft, hidden VNC, a signed driver, UAC bypass and Dropbox C2.",
+            "tags": [
+              "NukeRAT",
+              "malware",
+              "RAT"
+            ],
+            "collected_at": "2026-12-24T02:42:31Z",
+            "category": "campaign",
+            "author_handle": "sathishdatwit",
+            "quote_match": true
+          },
+          {
+            "id": "2135887189410214225",
+            "url": "https://x.com/i/status/2135887189410214225",
+            "title": "Steamワークショップにマルウェア投稿 Slay the Spire",
+            "author": "バカニベース騒-SAWAGU- (@kanibase_ktk)",
+            "posted_at": "2026-12-23T23:56:03Z",
+            "summary": "「Slay the Spire」シリーズ，Steamワークショップへのマルウェア投稿を受け，MODの自動審査を導入。新たな投稿ルールも案内。",
+            "quote": "「Slay the Spire」シリーズ，Steamワークショップへのマルウェア投稿を受け，MODの自動審査を導入。新たな投稿ルールも案内",
+            "tags": [
+              "malware",
+              "Steam",
+              "Slay the Spire"
+            ],
+            "collected_at": "2026-12-24T02:42:31Z",
+            "category": "campaign",
+            "author_handle": "kanibase_ktk",
+            "quote_match": true
+          },
+          {
+            "id": "2135887455232659709",
+            "url": "https://x.com/i/status/2135887455232659709",
+            "title": "テレビ朝日 業務システム不正アクセスで個人情報流出恐れ",
+            "author": "銅塀 (@koutei_2)",
+            "posted_at": "2026-12-23T23:57:06Z",
+            "summary": "テレビ朝日、業務システムに不正アクセス　個人情報流出の恐れ。年末年始は不正アクセスに注意。",
+            "quote": "テレビ朝日、業務システムに不正アクセス　個人情報流出の恐れ",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい",
+              "テレビ朝日"
+            ],
+            "collected_at": "2026-12-24T02:42:31Z",
+            "category": "incident",
+            "author_handle": "koutei_2",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2135766467971039498",
+            "posted_at": "2026-12-23T15:56:21Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2135869921112490024",
+            "posted_at": "2026-12-23T22:47:26Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2135882598480224295",
+            "posted_at": "2026-12-23T23:37:48Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2135881454605476341",
+            "posted_at": "2026-12-23T23:33:16Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2135883194696347957",
+            "posted_at": "2026-12-23T23:40:11Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
