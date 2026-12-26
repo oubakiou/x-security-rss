@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "date": "2026-12-25",
+  "snapshots": [
+    {
+      "name": "2026-12-25-02.json",
+      "sha256": "31a3664f2343f371e85b2dcb8b4d24a8f26d6d97b413fc1b8db3fdeab523da4e",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-25T02:37:33Z",
+        "window": {
+          "from": "2026-12-23T20:36:40.195Z",
+          "to": "2026-12-25T02:36:40.195Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "8 件を取得しました",
+          "checked_at": "2026-12-25T02:37:33Z",
+          "dropped_unverified": 2
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 4886,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 1081,
+            "output_tokens_details": {
+              "reasoning_tokens": 873
+            },
+            "total_tokens": 5967,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 2,
+            "cost_in_usd_ticks": 74660000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 2,
+              "x_posts_fetched": 0,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 2934,
+              "output_tokens": 125
+            }
+          },
+          "general": {
+            "input_tokens": 15887,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 3702,
+            "output_tokens_details": {
+              "reasoning_tokens": 1434
+            },
+            "total_tokens": 19589,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2277697500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 40,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 13661,
+              "output_tokens": 2587
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2136249073514709235",
+            "url": "https://x.com/i/status/2136249073514709235",
+            "title": "Cisco ASA/FTDにCVSS 10.0 RCE、CISA KEV登録",
+            "author": "Infosec Jet (@infosec_jet)",
+            "posted_at": "2026-12-24T23:54:03Z",
+            "summary": "CVE-2026-131524 (CVSS 10.0)、Cisco ASA & FTD VPN webサーバーで認証なしRCEが actively exploited。回避策なし、緊急パッチのみ。CISA KEVに追加。",
+            "quote": "CVE-2026-131524 (CVSS 10.0)\nActively exploited unauthenticated RCE in Cisco ASA & FTD VPN web servers.",
+            "tags": [
+              "CVE-2026-131524",
+              "Cisco",
+              "RCE"
+            ],
+            "collected_at": "2026-12-25T02:37:32Z",
+            "category": "vulnerability",
+            "author_handle": "infosec_jet",
+            "quote_match": true
+          },
+          {
+            "id": "2136248109210706063",
+            "url": "https://x.com/i/status/2136248109210706063",
+            "title": "Dell PowerProtect Data Managerに60件脆弱性",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-24T23:50:13Z",
+            "summary": "Dell PowerProtect Data Managerに60件の脆弱性。CVE-2026-151372はCVSS 9.8、認証不要でバックアップ基盤への不正アクセスの恐れ。",
+            "quote": "Dell PowerProtect Data Managerに60件の脆弱性、CVE-2026-151372はCVSS 9.8　認証不要でバックアップ基盤への不正アクセスの恐れ",
+            "tags": [
+              "CVE-2026-151372",
+              "Dell",
+              "PowerProtect"
+            ],
+            "collected_at": "2026-12-25T02:37:32Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2136246250395836715",
+            "url": "https://x.com/i/status/2136246250395836715",
+            "title": "Apache Traffic Serverに39件脆弱性、CVSS 10.0含む",
+            "author": "しーにゃ♪@公式 (@Syynya)",
+            "posted_at": "2026-12-24T23:42:50Z",
+            "summary": "Apache Traffic Serverに39件の脆弱性、2件がCVSS 10.0。アクセス制御回避やHTTPリクエストスマグリングの恐れ。",
+            "quote": "Apache Traffic Serverに39件の脆弱性、2件がCVSS 10.0　アクセス制御回避やHTTPリクエストスマグリングの恐れ",
+            "tags": [
+              "Apache Traffic Server",
+              "CVE"
+            ],
+            "collected_at": "2026-12-25T02:37:32Z",
+            "category": "vulnerability",
+            "author_handle": "syynya",
+            "quote_match": true
+          },
+          {
+            "id": "2136244778652053816",
+            "url": "https://x.com/i/status/2136244778652053816",
+            "title": "Debian anacron backdoor CVE-2026-159651、root権限で隠しペイロード",
+            "author": "Daily CyberSecurity (@Daily_CyberSec)",
+            "posted_at": "2026-12-24T23:36:59Z",
+            "summary": "Debian anacron backdoor CVE-2026-159651でrootとして隠しペイロード実行可能。Ubuntu 26.10にも同梱。バージョン確認と削除を。",
+            "quote": "The Debian anacron backdoor, CVE-2026-159651, can run a hidden payload as root and also ships in Ubuntu 26.10.",
+            "tags": [
+              "CVE-2026-159651",
+              "Debian",
+              "backdoor"
+            ],
+            "collected_at": "2026-12-25T02:37:32Z",
+            "category": "vulnerability",
+            "author_handle": "daily_cybersec",
+            "quote_match": true
+          },
+          {
+            "id": "2136248150730182745",
+            "url": "https://x.com/i/status/2136248150730182745",
+            "title": "ドスパラに不正アクセス、727万人超顧客情報漏えい",
+            "author": "chiyomin 🌹大阪5区 (@chiyomin)",
+            "posted_at": "2026-12-24T23:50:23Z",
+            "summary": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか。銀行口座情報も含まれる可能性。",
+            "quote": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
+            "tags": [
+              "ドスパラ",
+              "情報漏えい",
+              "不正アクセス"
+            ],
+            "collected_at": "2026-12-25T02:37:32Z",
+            "category": "incident",
+            "author_handle": "chiyomin",
+            "quote_match": true
+          },
+          {
+            "id": "2136247602815611090",
+            "url": "https://x.com/i/status/2136247602815611090",
+            "title": "東京ガス顧客情報4.5万件流出、不正アクセスによる",
+            "author": "ねこさん⚡(ΦωΦ) (@catnap707)",
+            "posted_at": "2026-12-24T23:48:12Z",
+            "summary": "東京ガス、顧客情報約4万5000件が流出。住所・電話番号・取引内容など。Miletosサービス経由の不正アクセスが原因。",
+            "quote": "東京ガス、顧客情報約4万5000件が流出　住所・電話番号・取引内容など",
+            "tags": [
+              "東京ガス",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-25T02:37:32Z",
+            "category": "incident",
+            "author_handle": "catnap707",
+            "quote_match": true
+          },
+          {
+            "id": "2136248400374825045",
+            "url": "https://x.com/i/status/2136248400374825045",
+            "title": "PyPI adalflowパッケージ侵害、クレデンシャル窃取マルウェア配信",
+            "author": "Moshe Siman Tov Bustan (@MosheTov)",
+            "posted_at": "2026-12-24T23:51:22Z",
+            "summary": "adalflow Python packageが侵害されcredential stealing malwareを配信。OX Radarが124秒で検知。悪意あるバージョンはPyPIに残存。",
+            "quote": "adalflow Python package was compromised to deliver credential stealing malware",
+            "tags": [
+              "adalflow",
+              "PyPI",
+              "supply chain"
+            ],
+            "collected_at": "2026-12-25T02:37:32Z",
+            "category": "campaign",
+            "author_handle": "moshetov",
+            "quote_match": true
+          },
+          {
+            "id": "2136243044135628852",
+            "url": "https://x.com/i/status/2136243044135628852",
+            "title": "Next.js脆弱性悪用中、15.2.3/14.2.25以上へ更新を",
+            "author": "mitsumonoAI (@mitsumonoai)",
+            "posted_at": "2026-12-24T23:30:05Z",
+            "summary": "1年以上前に修正されたNext.js脆弱性が現在悪用中。ミドルウェアのみのログイン確認はバイパス可能。15系15.2.3、14系14.2.25以上へ更新を。",
+            "quote": "1年以上前に修正されたNext.jsの脆弱性が、いま悪用されています。",
+            "tags": [
+              "Next.js",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-25T02:37:32Z",
+            "category": "vulnerability",
+            "author_handle": "mitsumonoai",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "general",
+            "reason": "not_cited",
+            "id": "2136009649275195394",
+            "posted_at": "2026-12-24T08:02:40Z"
+          },
+          {
+            "search": "general",
+            "reason": "not_cited",
+            "id": "2136173117496287604",
+            "posted_at": "2026-12-24T18:52:14Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
