@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "date": "2026-12-27",
+  "snapshots": [
+    {
+      "name": "2026-12-27-01.json",
+      "sha256": "4db695b5b48f65e0c2660e2e75b24f4912344de14ac970c7ece3de7086f4c051",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-27T01:33:07Z",
+        "window": {
+          "from": "2026-12-25T19:32:04.209Z",
+          "to": "2026-12-27T01:32:04.209Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "9 件を取得しました",
+          "checked_at": "2026-12-27T01:33:07Z",
+          "dropped_unverified": 5
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 8477,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 2787,
+            "output_tokens_details": {
+              "reasoning_tokens": 1278
+            },
+            "total_tokens": 11264,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 662197500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 6525,
+              "output_tokens": 1833
+            }
+          },
+          "general": {
+            "input_tokens": 16561,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 3123,
+            "output_tokens_details": {
+              "reasoning_tokens": 1319
+            },
+            "total_tokens": 19684,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2271647500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 40,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 14335,
+              "output_tokens": 1954
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2136592360268251356",
+            "url": "https://x.com/i/status/2136592360268251356",
+            "title": "iPhone AirDrop PDF送信で本人偽装（CVE-2026-114015）",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-25T22:38:09Z",
+            "summary": "連絡先限定iPhoneへAirDropでPDFをタップなし開かせる攻撃。Apple版BoringSSLの証明書欠陥CVE-2026-114015をiOS 27.3.1で修正。同じApple Account端末間自動受信の差を悪用。",
+            "quote": "連絡先のみに設定したiPhoneへ、近くから所有者本人を装ってAirDropでPDFを送り、タップなしで開かせる手口が公表された。Appleは証明書の欠陥CVE-2026-114015をiOS 27.3.1で修正したが、",
+            "tags": [
+              "CVE-2026-114015",
+              "iOS",
+              "AirDrop"
+            ],
+            "collected_at": "2026-12-27T01:32:34Z",
+            "category": "vulnerability",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2136997996638457968",
+            "url": "https://x.com/i/status/2136997996638457968",
+            "title": "CVE-2026-90128 Linux kernel vdpa/mlx5脆弱性",
+            "author": "Hugo | DevOps | Cybersecurity (@HugoValters)",
+            "posted_at": "2026-12-27T01:30:00Z",
+            "summary": "CVE-2026-90128 Linux kernel vdpa/mlx5の脆弱性。add_direct_chainエラーパスでリストの反復ミスによりMRエントリが不適切に解放される。CVSS 4.1。パッチはレビュー中、追跡と更新を推奨。",
+            "quote": "CVE-2026-90128 Linux kernel vdpa/mlx5: wrong list iterated on add_direct_chain error path, leaving MR entries improperly freed. CVSS 4.1. Patch is under review, so track it and update promptly.",
+            "tags": [
+              "CVE-2026-90128",
+              "Linux",
+              "kernel"
+            ],
+            "collected_at": "2026-12-27T01:33:07Z",
+            "category": "vulnerability",
+            "author_handle": "hugovalters",
+            "quote_match": true
+          },
+          {
+            "id": "2136997140786196760",
+            "url": "https://x.com/i/status/2136997140786196760",
+            "title": "CVE-2026-68820 Windows AFD.sysゼロデイ悪用",
+            "author": "NEWSTECNICAS | Tecnología (@newstecnicas)",
+            "posted_at": "2026-12-27T01:26:36Z",
+            "summary": "CVE-2026-68820 Windows AFD.sysのゼロデイエクスプロイトがLazarusグループにより使用されているとのアラート。",
+            "quote": "Alerta mundial CVE-2026-68820: El exploit zero-day en Windows AFD.sys usado por el grupo Lazarus",
+            "tags": [
+              "CVE-2026-68820",
+              "Windows",
+              "zero-day"
+            ],
+            "collected_at": "2026-12-27T01:33:07Z",
+            "category": "vulnerability",
+            "author_handle": "newstecnicas",
+            "quote_match": true
+          },
+          {
+            "id": "2136993800421826813",
+            "url": "https://x.com/i/status/2136993800421826813",
+            "title": "CVE-2026-125615 Six Apart Movable Type脆弱性",
+            "author": "James T 🔳 (@JamesTervit)",
+            "posted_at": "2026-12-27T01:13:20Z",
+            "summary": "CVE-2026-125615 Six Apart Movable TypeのOSコマンドインジェクション脆弱性。CVSS 9.3、EPSS 82.5%、CISA KEV登録。",
+            "quote": "CVE-2026-125615 [CVSS 9.3 | EPSS 82.5% | T1059] (CISA KEV: Six Apart Movable Type - Six Apart Movable Type OS Command Injection Vulnerabi)",
+            "tags": [
+              "CVE-2026-125615",
+              "Movable Type"
+            ],
+            "collected_at": "2026-12-27T01:33:07Z",
+            "category": "vulnerability",
+            "author_handle": "jamestervit",
+            "quote_match": true
+          },
+          {
+            "id": "2136992441316331948",
+            "url": "https://x.com/i/status/2136992441316331948",
+            "title": "CVE-2026-160415 Volumio脆弱性",
+            "author": "it-oshirase 脆弱性情報キュレーション配信 (@it_oshirase)",
+            "posted_at": "2026-12-27T01:07:56Z",
+            "summary": "CVE-2026-160415 Volumioの脆弱性。CVSS 9.8、高危険度。開発元から修正版公開済み。",
+            "quote": "【脆弱性情報】Volumioの脆弱性 CVE-2026-160415(CVSS 9.8、危険度: 高い) 開発元から修正版が公開されています。",
+            "tags": [
+              "CVE-2026-160415",
+              "Volumio"
+            ],
+            "collected_at": "2026-12-27T01:33:07Z",
+            "category": "vulnerability",
+            "author_handle": "it_oshirase",
+            "quote_match": true
+          },
+          {
+            "id": "2136998657845284888",
+            "url": "https://x.com/i/status/2136998657845284888",
+            "title": "商船三井クルーズ予約システム不正アクセス",
+            "author": "船舶情報 FUNECO (@FunecoJp)",
+            "posted_at": "2026-12-27T01:32:38Z",
+            "summary": "商船三井クルーズの予約システムへの不正アクセスで個人情報漏えいのおそれ。新規予約受付停止、再開は1月中旬以降。",
+            "quote": "【ニュース】商船三井クルーズ、予約システムへの不正アクセスで個人情報漏えいのおそれ　新規予約の受付を停止、再開は1月中旬以降",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-27T01:33:07Z",
+            "category": "incident",
+            "author_handle": "funecojp",
+            "quote_match": true
+          },
+          {
+            "id": "2136997972605014028",
+            "url": "https://x.com/i/status/2136997972605014028",
+            "title": "マイナポータル不正アクセスによる情報漏えい",
+            "author": "公園じいさん🥝 (@kouen_ojisan)",
+            "posted_at": "2026-12-27T01:29:54Z",
+            "summary": "マイナポータルへの不正アクセスで30万人分の情報が漏えいか。マイナンバーは約9000人分。",
+            "quote": "【マイナポータルへの不正アクセスで、３０万人分の情報が漏えいか】マイナンバーは約9000人分",
+            "tags": [
+              "不正アクセス",
+              "マイナポータル"
+            ],
+            "collected_at": "2026-12-27T01:33:07Z",
+            "category": "incident",
+            "author_handle": "kouen_ojisan",
+            "quote_match": true
+          },
+          {
+            "id": "2136997628139470916",
+            "url": "https://x.com/i/status/2136997628139470916",
+            "title": "ベネッセ不正アクセスでデジタルサービス停止",
+            "author": "Paul神田敏晶 Paul Toshiaki kanda (@knnkanda)",
+            "posted_at": "2026-12-27T01:28:32Z",
+            "summary": "ベネッセは不正アクセスで全デジタルサービスを停止。学校向け一部は2027年1月5日ごろまで。",
+            "quote": "ベネッセは不正アクセスで全デジタルサービスを停止、学校向け一部は2027年1月5日ごろまで。",
+            "tags": [
+              "不正アクセス",
+              "ベネッセ"
+            ],
+            "collected_at": "2026-12-27T01:33:07Z",
+            "category": "incident",
+            "author_handle": "knnkanda",
+            "quote_match": true
+          },
+          {
+            "id": "2136998100669509977",
+            "url": "https://x.com/i/status/2136998100669509977",
+            "title": "Yonsei Universityランサムウェア被害",
+            "author": "Undercode News (@undercode_news)",
+            "posted_at": "2026-12-27T01:30:25Z",
+            "summary": "OBSOFTがYonsei Universityを新たなランサムウェア被害者として主張。",
+            "quote": "⚡️ OBSOFT Claims Yonsei University as New #Ransomware Victim + Video",
+            "tags": [
+              "ransomware",
+              "Yonsei University"
+            ],
+            "collected_at": "2026-12-27T01:33:07Z",
+            "category": "incident",
+            "author_handle": "undercode_news",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "trusted",
+            "reason": "before_window",
+            "id": "2136391943601225796",
+            "posted_at": "2026-12-25T09:21:46Z"
+          },
+          {
+            "search": "trusted",
+            "reason": "before_window",
+            "id": "2136483549242884343",
+            "posted_at": "2026-12-25T15:25:46Z"
+          },
+          {
+            "search": "trusted",
+            "reason": "duplicate",
+            "id": "2136782575968330239",
+            "posted_at": "2026-12-26T11:14:00Z"
+          },
+          {
+            "search": "trusted",
+            "reason": "before_window",
+            "id": "2136495685415419917",
+            "posted_at": "2026-12-25T16:14:00Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2136782575968330239",
+            "posted_at": "2026-12-26T11:14:00Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
