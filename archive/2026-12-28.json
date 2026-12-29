@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "snapshots": [
+    {
+      "name": "2026-12-28-02.json",
+      "sha256": "ea7167c6263c15800382f48baeaedb5db61026899044f03387ecc7c7713eeea2",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-28T02:11:46Z",
+        "window": {
+          "from": "2026-12-26T20:10:39.865Z",
+          "to": "2026-12-28T02:10:39.865Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "15 件を取得しました",
+          "checked_at": "2026-12-28T02:11:46Z",
+          "dropped_unverified": 1
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 8158,
+            "input_tokens_details": {
+              "cached_tokens": 3072
+            },
+            "output_tokens": 3113,
+            "output_tokens_details": {
+              "reasoning_tokens": 1524
+            },
+            "total_tokens": 11271,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 2,
+            "cost_in_usd_ticks": 647544000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 2,
+              "x_posts_fetched": 10,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 6206,
+              "output_tokens": 1956
+            }
+          },
+          "general": {
+            "input_tokens": 15366,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 3137,
+            "output_tokens_details": {
+              "reasoning_tokens": 1096
+            },
+            "total_tokens": 18503,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2107060000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 37,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 13140,
+              "output_tokens": 2231
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2137311365388013829",
+            "url": "https://x.com/i/status/2137311365388013829",
+            "title": "Linuxカーネル脆弱性「Dirty Wrap」PoC公開",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-27T22:15:13Z",
+            "summary": "Linuxカーネルの脆弱性「Dirty Wrap（CVE-2026-145930）」のPoC公開、root権限昇格やコンテナ脱出の恐れ。パッチ適用を推奨。",
+            "quote": "Linuxカーネルの脆弱性「Dirty Wrap（CVE-2026-145930）」のPoC公開、root権限昇格やコンテナ脱出の恐れ",
+            "tags": [
+              "CVE-2026-145930",
+              "Linux"
+            ],
+            "collected_at": "2026-12-28T02:11:11Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2137277392016314561",
+            "url": "https://x.com/i/status/2137277392016314561",
+            "title": "Red Hat OpenStack ServicesにCVSS9.9脆弱性",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-27T20:00:13Z",
+            "summary": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ。緊急パッチ適用を。",
+            "quote": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ",
+            "tags": [
+              "CVE-2026-156546",
+              "OpenStack"
+            ],
+            "collected_at": "2026-12-28T02:11:11Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2137249905676882098",
+            "url": "https://x.com/i/status/2137249905676882098",
+            "title": "PHP xmlseclibsに脆弱性（CVE-2026-160417）",
+            "author": "Aikido Community Japan (@AikidoCommJP)",
+            "posted_at": "2026-12-27T18:11:00Z",
+            "summary": "PHPのXML署名ライブラリ xmlseclibs に脆弱性（CVE-2026-160417）。SAML認証偽造の恐れ。3.2.1/5.0.3へ更新を。",
+            "quote": "PHPのXML署名ライブラリ xmlseclibs に脆弱性（CVE-2026-160417）。CVSS 9.1（VulnCheck評価）。",
+            "tags": [
+              "CVE-2026-160417",
+              "PHP"
+            ],
+            "collected_at": "2026-12-28T02:11:11Z",
+            "category": "vulnerability",
+            "author_handle": "aikidocommjp",
+            "quote_match": true
+          },
+          {
+            "id": "2137315136704807336",
+            "url": "https://x.com/i/status/2137315136704807336",
+            "title": "コロナ社メールアドレス8万件漏洩の恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-27T22:30:12Z",
+            "summary": "コロナ、Microsoftの脆弱性「NemesIIS」の悪用とみられるサイバー攻撃でメールアドレス8万4,038件が漏洩の恐れ。パッチ適用を。",
+            "quote": "コロナ、Microsoftの脆弱性「NemesIIS」の悪用とみられるサイバー攻撃でメールアドレス8万4,038件が漏洩の恐れ",
+            "tags": [
+              "CVE-2026-142748",
+              "Microsoft"
+            ],
+            "collected_at": "2026-12-28T02:11:11Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2137338613159604520",
+            "url": "https://x.com/i/status/2137338613159604520",
+            "title": "イケア・ジャパン288万人個人情報漏洩恐れ",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-28T00:03:29Z",
+            "summary": "イケア・ジャパン、国内約288万人の個人情報漏洩の恐れ　商品レビュー管理の委託先にサイバー攻撃。監視強化を。",
+            "quote": "イケア・ジャパン、国内約288万人の個人情報漏洩の恐れ　商品レビュー管理の委託先にサイバー攻撃",
+            "tags": [
+              "data breach"
+            ],
+            "collected_at": "2026-12-28T02:11:11Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2137329728847741061",
+            "url": "https://x.com/i/status/2137329728847741061",
+            "title": "明治安田生命顧客情報漏洩",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-27T23:28:11Z",
+            "summary": "明治安田生命、Miletosへのサイバー攻撃で顧客情報漏洩　経費送金先の口座情報約1,700件も。対策確認を。",
+            "quote": "明治安田生命、Miletosへのサイバー攻撃で顧客情報漏洩　経費送金先の口座情報約1,700件も",
+            "tags": [
+              "data breach"
+            ],
+            "collected_at": "2026-12-28T02:11:11Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2137352892919189637",
+            "url": "https://x.com/i/status/2137352892919189637",
+            "title": "関西テレビ228人個人情報漏洩",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-28T01:00:14Z",
+            "summary": "関西テレビにサイバー攻撃、メディア関係者ら228人の個人情報漏洩　別の社内業務システムでも漏洩の恐れ。",
+            "quote": "関西テレビにサイバー攻撃、メディア関係者ら228人の個人情報漏洩　別の社内業務システムでも漏洩の恐れ",
+            "tags": [
+              "data breach"
+            ],
+            "collected_at": "2026-12-28T02:11:11Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2137307595862077779",
+            "url": "https://x.com/i/status/2137307595862077779",
+            "title": "双日テックイノベーション顧客情報流出",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-27T22:00:14Z",
+            "summary": "双日テックイノベーションにサイバー攻撃、クラウド連携用認証情報の窃取で顧客情報流出　従業員メールも閲覧。",
+            "quote": "双日テックイノベーションにサイバー攻撃、クラウド連携用認証情報の窃取で顧客情報流出",
+            "tags": [
+              "data breach"
+            ],
+            "collected_at": "2026-12-28T02:11:11Z",
+            "category": "incident",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2137337003045994972",
+            "url": "https://x.com/i/status/2137337003045994972",
+            "title": "Debian/Ubuntuのanacronにバックドア発見、CVE-2026-159651",
+            "author": "StableBuild (@StableBuildInc)",
+            "posted_at": "2026-12-27T23:57:05Z",
+            "summary": "Googleがanacronジョブスケジューラにバックドアを発見。Debian testing/unstableとUbuntu 26.10に影響、Debian 12/13は影響なし。CVE-2026-159651。",
+            "quote": "Google found a backdoor in the anacron job scheduler. It affects Debian testing, unstable and Ubuntu 26.10, but not Debian 12 or 13.",
+            "tags": [
+              "CVE-2026-159651",
+              "Debian",
+              "Ubuntu",
+              "backdoor"
+            ],
+            "collected_at": "2026-12-28T02:11:43Z",
+            "category": "vulnerability",
+            "author_handle": "stablebuildinc",
+            "quote_match": true
+          },
+          {
+            "id": "2137336452329467916",
+            "url": "https://x.com/i/status/2137336452329467916",
+            "title": "HAProxyにDoS脆弱性、CVE-2026-145756、QUIC listenerで影響",
+            "author": "cve.now (@cvedotnow)",
+            "posted_at": "2026-12-27T23:54:54Z",
+            "summary": "HAProxyのQUIC listener設定時、リモート未認証攻撃者によるDoS（プロセスクラッシュ）。CVSS HIGH 7.5。修正版: 3.2.27, 3.3.18など。",
+            "quote": "🟠 HIGH 7.5 · HAProxy: reachable assertion (CVE-2026-145756) HAProxy, when a QUIC listener is configured, allows a remote unauthenticated attacker to cause a denial of service (process….",
+            "tags": [
+              "CVE-2026-145756",
+              "HAProxy",
+              "DoS"
+            ],
+            "collected_at": "2026-12-28T02:11:43Z",
+            "category": "vulnerability",
+            "author_handle": "cvedotnow",
+            "quote_match": true
+          },
+          {
+            "id": "2137336873559462345",
+            "url": "https://x.com/i/status/2137336873559462345",
+            "title": "住宅設備大手コロナ、不正アクセス被害でメールアドレス84,038件漏えい恐れ",
+            "author": "バカラ (@C5h2T1vp2gsH9uf)",
+            "posted_at": "2026-12-27T23:56:35Z",
+            "summary": "住宅設備大手コロナが不正アクセス被害。メールアドレス84,038件が漏えいした恐れ。Microsoft製ソフトウェアの脆弱性が悪用されたとみられる。",
+            "quote": "【サイバー攻撃】12月28日報道 住宅設備大手コロナが不正アクセス被害。 メールアドレス84,038件が漏えいした恐れ。Microsoft製ソフトウェアの脆弱性が悪用されたとみられる。",
+            "tags": [
+              "ransomware",
+              "data breach",
+              "コロナ",
+              "CVE-2026-142748"
+            ],
+            "collected_at": "2026-12-28T02:11:43Z",
+            "category": "incident",
+            "author_handle": "c5h2t1vp2gsh9uf",
+            "quote_match": true
+          },
+          {
+            "id": "2137336848565637147",
+            "url": "https://x.com/i/status/2137336848565637147",
+            "title": "英国ボーダフォン、不正アクセスで2万5,000人未満の銀行情報閲覧可能性",
+            "author": "バカラ (@C5h2T1vp2gsH9uf)",
+            "posted_at": "2026-12-27T23:56:29Z",
+            "summary": "英国通信大手ボーダフォンの不正アクセス被害は2万5,000人未満と判明。銀行口座番号やカード情報の一部が閲覧された可能性。",
+            "quote": "【サイバー攻撃続報】12月28日報道 英国通信大手ボーダフォンの不正アクセス被害は2万5,000人未満と判明。 銀行口座番号やカード情報の一部が閲覧された可能性。",
+            "tags": [
+              "data breach",
+              "Vodafone"
+            ],
+            "collected_at": "2026-12-28T02:11:43Z",
+            "category": "incident",
+            "author_handle": "c5h2t1vp2gsh9uf",
+            "quote_match": true
+          },
+          {
+            "id": "2137335581214413182",
+            "url": "https://x.com/i/status/2137335581214413182",
+            "title": "LinuxカーネルにUse-After-Rebirth脆弱性、CVE-2026-143204、GitHubでexploit拡散",
+            "author": "ToolsWatch (@ToolsWatch)",
+            "posted_at": "2026-12-27T23:51:26Z",
+            "summary": "CVE-2026-143204 (Use-After-Rebirth): Exploit trending on GitHub。Linuxに影響、CVSS 7.8。tcp: Do not allow buggy transitions between ehash and lhash2。修正あり。",
+            "quote": "🟠 WARNING · CVE-2026-143204 (Use-After-Rebirth): Exploit trending on GitHub: +30 stars this week. Affects Linux. tcp: Do not allow buggy transitions between ehash and lhash2.",
+            "tags": [
+              "CVE-2026-143204",
+              "Linux",
+              "exploit"
+            ],
+            "collected_at": "2026-12-28T02:11:43Z",
+            "category": "vulnerability",
+            "author_handle": "toolswatch",
+            "quote_match": true
+          },
+          {
+            "id": "2137334762515873854",
+            "url": "https://x.com/i/status/2137334762515873854",
+            "title": "CISA、Movable TypeとQuantum CatDVの4脆弱性をactively exploitedと警告",
+            "author": "moton (@moton)",
+            "posted_at": "2026-12-27T23:48:11Z",
+            "summary": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV。",
+            "quote": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV - https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
+            "tags": [
+              "CISA",
+              "actively exploited",
+              "Movable Type"
+            ],
+            "collected_at": "2026-12-28T02:11:43Z",
+            "category": "vulnerability",
+            "author_handle": "moton",
+            "quote_match": true
+          },
+          {
+            "id": "2137335219451519422",
+            "url": "https://x.com/i/status/2137335219451519422",
+            "title": "WPEverest User Registrationプラグインに悪意コード、CVE-2026-160248",
+            "author": "ToolsWatch (@ToolsWatch)",
+            "posted_at": "2026-12-27T23:50:00Z",
+            "summary": "CVE-2026-160248: WPEverest User Registration & Membership Plugin user-registration.php malicious code。CVSS 5.6、fix now。",
+            "quote": "🔴 ALERT · CVE-2026-160248: Pulse says: fix now. WPEverest User Registration & Membership Plugin user-registration.php malicious code",
+            "tags": [
+              "CVE-2026-160248",
+              "WordPress"
+            ],
+            "collected_at": "2026-12-28T02:11:43Z",
+            "category": "vulnerability",
+            "author_handle": "toolswatch",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2137335234098037204",
+            "posted_at": "2026-12-27T23:50:04Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
