@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "date": "2026-12-29",
+  "snapshots": [
+    {
+      "name": "2026-12-29-04.json",
+      "sha256": "052e8c617f1e7fdff9e43147237a9b1ace5d3ec4dcbd22c0dadb6b0d6aa0caab",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-29T04:15:02Z",
+        "window": {
+          "from": "2026-12-27T22:14:18.792Z",
+          "to": "2026-12-29T04:14:18.792Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "6 件を取得しました",
+          "checked_at": "2026-12-29T04:15:02Z",
+          "dropped_unverified": 2
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 5086,
+            "input_tokens_details": {
+              "cached_tokens": 2048
+            },
+            "output_tokens": 1345,
+            "output_tokens_details": {
+              "reasoning_tokens": 1145
+            },
+            "total_tokens": 6431,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 2,
+            "cost_in_usd_ticks": 75696000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 2,
+              "x_posts_fetched": 0,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 3134,
+              "output_tokens": 189
+            }
+          },
+          "general": {
+            "input_tokens": 17061,
+            "input_tokens_details": {
+              "cached_tokens": 128
+            },
+            "output_tokens": 3186,
+            "output_tokens_details": {
+              "reasoning_tokens": 1358
+            },
+            "total_tokens": 20247,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2291568500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 40,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 14835,
+              "output_tokens": 2181
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2137698434920722820",
+            "url": "https://x.com/i/status/2137698434920722820",
+            "title": "MovableType CVE-2026-139968 CISA KEV登録",
+            "author": "ScyScan (@ScyScan)",
+            "posted_at": "2026-12-28T23:53:18Z",
+            "summary": "CISAがCVE-2026-139968を既知悪用カタログに追加。MovableTypeの9.8深刻度脆弱性で未認証攻撃者がPerlコード実行可能。Six Apartは攻撃観測を報告。12月31日期限。",
+            "quote": "CISA added CVE-2026-139968 to its known-exploited catalog on Dec. 28 with a Dec. 31 deadline. The #MovableType flaw rates 9.8 and lets an unauthenticated attacker run Perl code.",
+            "tags": [
+              "CVE-2026-139968",
+              "MovableType",
+              "CISA",
+              "KEV"
+            ],
+            "collected_at": "2026-12-29T04:15:02Z",
+            "category": "vulnerability",
+            "author_handle": "scyscan",
+            "quote_match": true
+          },
+          {
+            "id": "2137697890512556394",
+            "url": "https://x.com/i/status/2137697890512556394",
+            "title": "HaloPSAゼロデイ攻撃 220超リクエスト",
+            "author": "ScyScan (@ScyScan)",
+            "posted_at": "2026-12-28T23:51:08Z",
+            "summary": "HaloPSA自己ホスト版に対し3IPから220超の悪用リクエスト。Halo2Shellチェーン公開翌日。2脆弱性にCVE付与、修正ビルド2.250.115。",
+            "quote": "Huntress counted more than 220 exploit requests from three IP addresses against unpatched self-hosted HaloPSA servers, a day after the Halo2Shell chain went public.",
+            "tags": [
+              "HaloPSA",
+              "zero-day",
+              "CVE"
+            ],
+            "collected_at": "2026-12-29T04:15:02Z",
+            "category": "vulnerability",
+            "author_handle": "scyscan",
+            "quote_match": true
+          },
+          {
+            "id": "2137698005197500923",
+            "url": "https://x.com/i/status/2137698005197500923",
+            "title": "MySqlConnector複数脆弱性",
+            "author": "nxf (@nxf_owl)",
+            "posted_at": "2026-12-28T23:51:35Z",
+            "summary": ".NET向けDBドライバMySqlConnectorに複数の脆弱性。Security NEXT報道。",
+            "quote": "【セキュリティ ニュース】「.NET」向けDBドライバ「MySqlConnector」に複数の脆弱性（1ページ目 / 全2ページ）：Security NEXT",
+            "tags": [
+              "MySqlConnector",
+              ".NET",
+              "vulnerability"
+            ],
+            "collected_at": "2026-12-29T04:15:02Z",
+            "category": "vulnerability",
+            "author_handle": "nxf_owl",
+            "quote_match": true
+          },
+          {
+            "id": "2137697204869742625",
+            "url": "https://x.com/i/status/2137697204869742625",
+            "title": "イオンネットスーパー不正アクセスで停止",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-28T23:48:24Z",
+            "summary": "イオンネットスーパー不正アクセスでサイト停止。クレカ情報は対象外。",
+            "quote": "イオンネットスーパー、不正アクセスでサイト停止　クレカ情報は対象外(CNET Japan)",
+            "tags": [
+              "不正アクセス",
+              "incident"
+            ],
+            "collected_at": "2026-12-29T04:15:02Z",
+            "category": "incident",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2137698136722411526",
+            "url": "https://x.com/i/status/2137698136722411526",
+            "title": "福島市天地人水道DX 12.9万件漏えい可能性",
+            "author": "yousukezan (@yousukezan)",
+            "posted_at": "2026-12-28T23:52:06Z",
+            "summary": "天地人への不正アクセス、福島市は最大延べ12.9万件。大分県・下関市も漏えいの可能性。",
+            "quote": "天地人への不正アクセス、福島市は最大延べ12.9万件　大分県・下関市も漏えいの可能性(ビジネス＋IT)",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-29T04:15:02Z",
+            "category": "incident",
+            "author_handle": "yousukezan",
+            "quote_match": true
+          },
+          {
+            "id": "2137700025509765419",
+            "url": "https://x.com/i/status/2137700025509765419",
+            "title": "LINE MUSIC不正アクセス 使っていない人も被害",
+            "author": "緑銀河 (@GREENGALAXY77)",
+            "posted_at": "2026-12-28T23:59:37Z",
+            "summary": "LINE MUSICに不正アクセス。“使っていない人”も被害。",
+            "quote": "LINE MUSICに不正アクセス　“使っていない人”も被害(Impress Watch)",
+            "tags": [
+              "不正アクセス",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-29T04:15:02Z",
+            "category": "incident",
+            "author_handle": "greengalaxy77",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "general",
+            "reason": "duplicate",
+            "id": "2137698434920722820",
+            "posted_at": "2026-12-28T23:53:18Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2137697629144268999",
+            "posted_at": "2026-12-28T23:50:05Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
