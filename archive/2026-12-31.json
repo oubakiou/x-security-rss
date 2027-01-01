@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "date": "2026-12-31",
+  "snapshots": [
+    {
+      "name": "2026-12-31-02.json",
+      "sha256": "bf90aa230d0d8584bfb7df3c12ecc7e9e451763853ec36ec7721ad32a68a845f",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2026-12-31T02:46:30Z",
+        "window": {
+          "from": "2026-12-29T20:45:25.464Z",
+          "to": "2026-12-31T02:45:25.464Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "10 件を取得しました",
+          "checked_at": "2026-12-31T02:46:30Z",
+          "dropped_unverified": 5
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 13255,
+            "input_tokens_details": {
+              "cached_tokens": 3072
+            },
+            "output_tokens": 3329,
+            "output_tokens_details": {
+              "reasoning_tokens": 1644
+            },
+            "total_tokens": 16584,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 1216656500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 20,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 8237,
+              "output_tokens": 2031
+            }
+          },
+          "general": {
+            "input_tokens": 22207,
+            "input_tokens_details": {
+              "cached_tokens": 1280
+            },
+            "output_tokens": 2997,
+            "output_tokens_details": {
+              "reasoning_tokens": 1274
+            },
+            "total_tokens": 25204,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2239072500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 38,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 19981,
+              "output_tokens": 2133
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2138355566200181038",
+            "url": "https://x.com/i/status/2138355566200181038",
+            "title": "CISAが8件のCVEをKEVカタログに追加",
+            "author": "CISA Cyber (@CISACyber)",
+            "posted_at": "2026-12-30T19:24:30Z",
+            "summary": "CISAがKnown Exploited Vulnerabilities Catalogに8件のCVEを追加。組織はmitigationsを適用して保護を。",
+            "quote": "🛡️ We added 8 CVEs to our Known Exploited Vulnerabilities Catalog. Visit https://go.dhs.gov/Z3Q & apply mitigations to protect your org.",
+            "tags": [
+              "KEV",
+              "CVE"
+            ],
+            "collected_at": "2026-12-31T02:45:58Z",
+            "category": "vulnerability",
+            "author_handle": "cisacyber",
+            "quote_match": true
+          },
+          {
+            "id": "2138144601936683059",
+            "url": "https://x.com/i/status/2138144601936683059",
+            "title": "CISAが4件の積極悪用脆弱性を警告",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-30T05:26:12Z",
+            "summary": "CISAがW3C侵害に関連するCVSS 10.0含む4件の脆弱性を積極悪用とフラグ。GLPIとCARELも影響。連邦機関は1月1日までにパッチ適用を。",
+            "quote": "🚨 CISA flags 4 vulnerabilities under active exploitation, including a critical flaw behind the W3C breach that exposed credentials, emails, and source code.",
+            "tags": [
+              "CVE",
+              "CISA",
+              "KEV"
+            ],
+            "collected_at": "2026-12-31T02:45:58Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2138291291222114665",
+            "url": "https://x.com/i/status/2138291291222114665",
+            "title": "Ubiquiti UniFi OSで10件の脆弱性修正",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-30T15:09:06Z",
+            "summary": "UbiquitiがUniFi OSの10件のセキュリティ欠陥を修正。認証バイパスや機密データアクセス可能な重大バグを含む。ルーター、ゲートウェイ、ファイアウォールが影響。",
+            "quote": "🚨 Running Ubiquiti UniFi? Patch now. Ubiquiti has fixed 10 security flaws in UniFi OS, including critical bugs that could let attackers bypass authentication or access sensitive data.",
+            "tags": [
+              "Ubiquiti",
+              "UniFi",
+              "patch"
+            ],
+            "collected_at": "2026-12-31T02:45:58Z",
+            "category": "vulnerability",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2138394752995520998",
+            "url": "https://x.com/i/status/2138394752995520998",
+            "title": "glibcに26年前の脆弱性、root権限取得可能",
+            "author": "セキュリティ対策Lab (@securityLab_jp)",
+            "posted_at": "2026-12-30T22:00:13Z",
+            "summary": "Linuxのglibcに26年前から残る脆弱性CVE-2026-136270。AIエージェントがパスワード入力前にroot権限を取得可能。Wakefield社が発見。",
+            "quote": "Linuxのglibcに26年前から残る脆弱性、AIエージェントがパスワード入力前にroot権限を取得（CVE-2026-136270）",
+            "tags": [
+              "CVE-2026-136270",
+              "glibc",
+              "Linux"
+            ],
+            "collected_at": "2026-12-31T02:45:58Z",
+            "category": "vulnerability",
+            "author_handle": "securitylab_jp",
+            "quote_match": true
+          },
+          {
+            "id": "2138239804445999354",
+            "url": "https://x.com/i/status/2138239804445999354",
+            "title": "macOS向け偽Chrome更新マルウェアRPG Stealer",
+            "author": "The Hacker News (@TheHackersNews)",
+            "posted_at": "2026-12-30T11:44:30Z",
+            "summary": "偽のChrome更新でMac画面に何も表示せずログインアカウントにアクセス可能。新マルウェアRPG Stealerがパスワード、暗号通貨、Claude Codeなどを盗む。",
+            "quote": "🚨 A fake Chrome update can let hackers access your logged-in accounts without anything appearing on your Mac’s screen.",
+            "tags": [
+              "macOS",
+              "malware",
+              "RPG Stealer"
+            ],
+            "collected_at": "2026-12-31T02:45:58Z",
+            "category": "campaign",
+            "author_handle": "thehackersnews",
+            "quote_match": true
+          },
+          {
+            "id": "2138423181652226291",
+            "url": "https://x.com/i/status/2138423181652226291",
+            "title": "CISA、VMware vCenterなど8件の actively exploited 脆弱性をKEVに追加",
+            "author": "CyberDecoded (@sathishdatwit)",
+            "posted_at": "2026-12-30T23:53:11Z",
+            "summary": "CISAが2026年12月30日に8件のactively exploited脆弱性をKEVに追加。VMware vCenter CVE-2026-149566、Trellix HX Console 3件、PaperCut NG/MF 4件。パッチ適用と侵害確認を推奨。",
+            "quote": "CISA added 8 actively exploited flaws to KEV on 30 Dec: VMware vCenter CVE-2026-149566, 3 Trellix HX Console and 4 PaperCut NG/MF flaws. Patch and check for compromise.",
+            "tags": [
+              "CVE-2026-149566",
+              "VMware",
+              "PaperCut",
+              "CISA",
+              "KEV"
+            ],
+            "collected_at": "2026-12-31T02:46:29Z",
+            "category": "vulnerability",
+            "author_handle": "sathishdatwit",
+            "quote_match": true
+          },
+          {
+            "id": "2138423120793133371",
+            "url": "https://x.com/i/status/2138423120793133371",
+            "title": "glibcにHighレベルの脆弱性 CVE-2026-136270 が公開",
+            "author": "Kazuki Omo (@omokazuki)",
+            "posted_at": "2026-12-30T23:52:56Z",
+            "summary": "glibcの脆弱性(High: CVE-2026-136270)が公開された。セキュリティパッチの適用を推奨。",
+            "quote": "glibcの脆弱性(High: CVE-2026-136270)",
+            "tags": [
+              "CVE-2026-136270",
+              "glibc",
+              "Linux"
+            ],
+            "collected_at": "2026-12-31T02:46:29Z",
+            "category": "vulnerability",
+            "author_handle": "omokazuki",
+            "quote_match": true
+          },
+          {
+            "id": "2138420039778980186",
+            "url": "https://x.com/i/status/2138420039778980186",
+            "title": "LinuxカーネルにConfusedTCP脆弱性 CVE-2026-157840 が公表",
+            "author": "Yoshiki Kato (@burnworks)",
+            "posted_at": "2026-12-30T23:40:42Z",
+            "summary": "Linuxカーネルに認証なしでリモートからカーネルメモリを破壊できる脆弱性「ConfusedTCP」（CVE-2026-157840）が公表。IPv4/IPv6両対応サーバでカーネルパニックやRCEの可能性あり。パッチ適用を。",
+            "quote": "Linuxカーネルに認証なしでリモートからカーネルメモリを破壊できる脆弱性「ConfusedTCP」（CVE-2026-157840）が公表された",
+            "tags": [
+              "CVE-2026-157840",
+              "Linux",
+              "kernel"
+            ],
+            "collected_at": "2026-12-31T02:46:29Z",
+            "category": "vulnerability",
+            "author_handle": "burnworks",
+            "quote_match": true
+          },
+          {
+            "id": "2138422226185777621",
+            "url": "https://x.com/i/status/2138422226185777621",
+            "title": "マツダ認証サーバーに不正アクセス、最大10,831件の情報漏えい恐れ",
+            "author": "Into the Program｜セキュリティ・AI・Web開発 (@itp_media)",
+            "posted_at": "2026-12-30T23:49:23Z",
+            "summary": "マツダの認証サーバーに不正アクセス。最大10,831件のデータ漏えいのおそれ。公式発表に基づく情報。",
+            "quote": "マツダの認証サーバーに不正アクセス｜最大10,831件に漏えいのおそれ",
+            "tags": [
+              "マツダ",
+              "不正アクセス",
+              "情報漏えい"
+            ],
+            "collected_at": "2026-12-31T02:46:29Z",
+            "category": "incident",
+            "author_handle": "itp_media",
+            "quote_match": true
+          },
+          {
+            "id": "2138422256212881553",
+            "url": "https://x.com/i/status/2138422256212881553",
+            "title": "Vancouver behavioral health group、元従業員によるデータ侵害の可能性",
+            "author": "KOIN News (@KOINNews)",
+            "posted_at": "2026-12-30T23:49:30Z",
+            "summary": "Vancouverのbehavioral health groupが元従業員によるデータ侵害の可能性を発表。公式報道。",
+            "quote": "Vancouver behavioral health group says former employee may be behind data breach",
+            "tags": [
+              "data breach",
+              "Vancouver"
+            ],
+            "collected_at": "2026-12-31T02:46:29Z",
+            "category": "incident",
+            "author_handle": "koinnews",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "trusted",
+            "reason": "before_window",
+            "id": "2137882633942311192",
+            "posted_at": "2026-12-29T12:05:14Z"
+          },
+          {
+            "search": "trusted",
+            "reason": "before_window",
+            "id": "2137818915996832177",
+            "posted_at": "2026-12-29T07:52:02Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2138277426648281317",
+            "posted_at": "2026-12-30T14:14:00Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2138420871156912237",
+            "posted_at": "2026-12-30T23:44:00Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2138421177966120993",
+            "posted_at": "2026-12-30T23:45:13Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
