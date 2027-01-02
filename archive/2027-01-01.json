@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "snapshots": [
+    {
+      "name": "2027-01-01-02.json",
+      "sha256": "2530929e3fa3511f223aed31ab60e2342f90437b94b3f462df63cbcd9b2948eb",
+      "snapshot": {
+        "version": 1,
+        "fetched_at": "2027-01-01T02:46:26Z",
+        "window": {
+          "from": "2026-12-30T20:45:29.347Z",
+          "to": "2027-01-01T02:45:29.347Z"
+        },
+        "model": "grok-4.3",
+        "status": {
+          "ok": true,
+          "message": "6 件を取得しました",
+          "checked_at": "2027-01-01T02:46:26Z",
+          "dropped_unverified": 2
+        },
+        "usage": {
+          "trusted": {
+            "input_tokens": 5124,
+            "input_tokens_details": {
+              "cached_tokens": 2048
+            },
+            "output_tokens": 1266,
+            "output_tokens_details": {
+              "reasoning_tokens": 1074
+            },
+            "total_tokens": 6390,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 3,
+            "cost_in_usd_ticks": 74196000,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 3,
+              "x_posts_fetched": 0,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 3172,
+              "output_tokens": 79
+            }
+          },
+          "general": {
+            "input_tokens": 18059,
+            "input_tokens_details": {
+              "cached_tokens": 2304
+            },
+            "output_tokens": 3167,
+            "output_tokens_details": {
+              "reasoning_tokens": 1250
+            },
+            "total_tokens": 21226,
+            "num_sources_used": 0,
+            "num_server_side_tools_used": 4,
+            "cost_in_usd_ticks": 2280720500,
+            "server_side_tool_usage_details": {
+              "web_search_calls": 0,
+              "x_search_calls": 4,
+              "x_posts_fetched": 40,
+              "x_users_fetched": 0,
+              "code_interpreter_calls": 0,
+              "file_search_calls": 0,
+              "mcp_calls": 0,
+              "document_search_calls": 0,
+              "image_generation_calls": 0
+            },
+            "context_details": {
+              "input_tokens": 15833,
+              "output_tokens": 2026
+            }
+          }
+        },
+        "items": [
+          {
+            "id": "2138786340107956705",
+            "url": "https://x.com/i/status/2138786340107956705",
+            "title": "PaperCut 7件の脆弱性を夜間にパッチ適用",
+            "author": "CISO Marketplace (@CisoMarketplace)",
+            "posted_at": "2026-12-31T23:56:14Z",
+            "summary": "PaperCutがAI生成の多段階攻撃でRCEの可能性がある4件のバグ連鎖を警告後、7件の脆弱性を夜間に修正。v24は修正なし。印刷サーバー向け。",
+            "quote": "PaperCut patched 7 flaws overnight after warning attackers chained up to 4 bugs, aided by AI-generated multi-step attacks, for RCE on print servers.",
+            "tags": [
+              "PaperCut",
+              "patch",
+              "RCE"
+            ],
+            "collected_at": "2027-01-01T02:46:25Z",
+            "category": "vulnerability",
+            "author_handle": "cisomarketplace",
+            "quote_match": true
+          },
+          {
+            "id": "2138786781923262925",
+            "url": "https://x.com/i/status/2138786781923262925",
+            "title": "iPhone数億台に脆弱性リスク、iOS 27.3で修正済み",
+            "author": "来夏｜見直しメモ (@raika_midori)",
+            "posted_at": "2026-12-31T23:58:00Z",
+            "summary": "iPhone 3億5000万台に攻撃リスク。iOS 27.0/27.0.1/27.2/27.2.1対象、27.3で主要脆弱性修正済み。最新27.3.1へアップデート推奨。",
+            "quote": "主要な脆弱性は27.3で修正済み、最新は27.3.1",
+            "tags": [
+              "iPhone",
+              "iOS",
+              "脆弱性"
+            ],
+            "collected_at": "2027-01-01T02:46:25Z",
+            "category": "vulnerability",
+            "author_handle": "raika_midori",
+            "quote_match": true
+          },
+          {
+            "id": "2138787133619875967",
+            "url": "https://x.com/i/status/2138787133619875967",
+            "title": "Rogers 2回目のデータ侵害、顧客情報流出",
+            "author": "CISO Marketplace (@CisoMarketplace)",
+            "posted_at": "2026-12-31T23:59:24Z",
+            "summary": "Rogersが2026年2回目のデータ侵害を公表。ON,NB,NLのインターネット/TV顧客の氏名、住所、メール、電話、口座番号が内部システム侵害で露出。",
+            "quote": "Rogers discloses its second data breach of 2026 — internal system breach exposed names, addresses, emails, phone numbers and account numbers",
+            "tags": [
+              "Rogers",
+              "data breach"
+            ],
+            "collected_at": "2027-01-01T02:46:25Z",
+            "category": "incident",
+            "author_handle": "cisomarketplace",
+            "quote_match": true
+          },
+          {
+            "id": "2138783196242128900",
+            "url": "https://x.com/i/status/2138783196242128900",
+            "title": "ピザハット国内オンライン注文で407万件漏えい",
+            "author": "Adi＠外食テック (@HmnHpns)",
+            "posted_at": "2026-12-31T23:43:45Z",
+            "summary": "ピザハット国内オンライン注文システムへの不正アクセスで、407万4,382件の個人情報漏えい。注文システムと情報管理の課題を指摘。",
+            "quote": "ピザハットは国内オンライン注文に関する不正アクセスで、漏えい対象が407万4,382件と公表。",
+            "tags": [
+              "ピザハット",
+              "不正アクセス",
+              "情報漏えい"
+            ],
+            "collected_at": "2027-01-01T02:46:25Z",
+            "category": "incident",
+            "author_handle": "hmnhpns",
+            "quote_match": true
+          },
+          {
+            "id": "2138783967461457921",
+            "url": "https://x.com/i/status/2138783967461457921",
+            "title": "npm dropper vite-plugin-asset-stampでサプライチェーン攻撃",
+            "author": "CyberDecoded (@sathishdatwit)",
+            "posted_at": "2026-12-31T23:46:49Z",
+            "summary": "vite-plugin-asset-stamp 1.0.0/1.0.1がWindows/macOS/Linux向けネイティブバイナリを配信し、2段階目を取得して永続化。削除とシークレットローテーション推奨。",
+            "quote": "New npm dropper: vite-plugin-asset-stamp 1.0.0 and 1.0.1 ship native binaries for Windows, macOS and Linux, skip CI, fetch second stages and install persistence.",
+            "tags": [
+              "npm",
+              "supply chain",
+              "malware"
+            ],
+            "collected_at": "2027-01-01T02:46:25Z",
+            "category": "campaign",
+            "author_handle": "sathishdatwit",
+            "quote_match": true
+          },
+          {
+            "id": "2138786301801279512",
+            "url": "https://x.com/i/status/2138786301801279512",
+            "title": "Google Gemini 4モデルコードが従業員認証情報で窃取",
+            "author": "CISO Marketplace (@CisoMarketplace)",
+            "posted_at": "2026-12-31T23:56:05Z",
+            "summary": "Google、従業員認証情報関連の脆弱性でGemini 4モデル2つのコードがクリスマス期間にコピーされたと発表。モデル悪用ではなく認証・環境問題。",
+            "quote": "Google says an attacker used a flaw tied to an employee credential to copy code from two Gemini 4 models over Christmas.",
+            "tags": [
+              "Google",
+              "Gemini",
+              "breach"
+            ],
+            "collected_at": "2027-01-01T02:46:25Z",
+            "category": "incident",
+            "author_handle": "cisomarketplace",
+            "quote_match": true
+          }
+        ],
+        "rejected": [
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2138784786407936277",
+            "posted_at": "2026-12-31T23:50:04Z"
+          },
+          {
+            "search": "verify",
+            "reason": "quote_mismatch",
+            "id": "2138786093268914601",
+            "posted_at": "2026-12-31T23:55:16Z"
+          }
+        ],
+        "errors": []
+      }
+    }
+  ]
+}
